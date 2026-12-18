@@ -17,3 +17,12 @@ La licencia MIT cubre el código original del proyecto; no sustituye las licenci
 Las versiones concretas se especifican en `app/build.gradle.kts`, `web/package-lock.json`, `scripts/fetch_webr.sh`, `scripts/r-packages.txt` y los catálogos del código.
 
 Antes de una distribución binaria pública: inventariar todos los componentes realmente incluidos (incluidos transitivos y fuentes), conservar avisos y textos de licencia, verificar obligaciones de código fuente correspondiente y proporcionar los archivos exigidos por las licencias aplicables. Los binarios WASM y los paquetes R requieren especial revisión de sus condiciones GPL u otras licencias. No redistribuir componentes con permisos inciertos. Quarto Lab no es el producto oficial Quarto ni Jupyter.
+
+
+## Inventario comprobado del binario 0.2.0
+
+El script [auditar_licencias_apk.py](scripts/auditar_licencias_apk.py) se ejecutó sobre el APK firmado cuyo SHA-256 es `51afadabc67ed7bb15ff2c881db8c03e0c79c3d4ddef1d20fe620cd83f794384`. El [registro reproducible](docs/inventario-apk-0.2.0.json) identifica 55 paquetes R (huellas de cada archivo, coincidencia exacta con el índice PACKAGES), 23 distribuciones Python con metadatos, 24 bibliotecas nativas visibles en la raíz del APK y 89 archivos de fuentes con extensiones conocidas. La etiqueta de licencia se reproduce de los metadatos; no implica una auditoría terminada. Hay 21 entradas R con GPL o LGPL en su declaración y seis distribuciones Python auxiliares Chaquopy sin campo de licencia declarado.
+
+Pendiente antes de ofrecer el APK anónimo: verificar fuentes exactas de los paquetes R y webR y sus dependencias nativas; recoger avisos y licencias completos, incluidas las fuentes de MathLive/KaTeX y las transitivas de Android/Java/npm; comprobar compatibilidad y código fuente correspondiente según la licencia aplicable. El enlace de una página general del proyecto no reemplaza esa comprobación. Véase [GNU GPL FAQ](https://www.gnu.org/licenses/gpl-faq.html#UnchangedJustBinary). El repositorio público no contiene la clave de firma ni el APK.
+
+Ejecución: `python3 scripts/auditar_licencias_apk.py Quarto-Lab-0.2.0.apk --output inventario.json`.

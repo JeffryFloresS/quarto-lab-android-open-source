@@ -1,0 +1,991 @@
+{
+  "schema": 1,
+  "apk": {
+    "name": "Quarto-Lab-0.2.0.apk",
+    "sha256": "51afadabc67ed7bb15ff2c881db8c03e0c79c3d4ddef1d20fe620cd83f794384",
+    "size_bytes": 228130895
+  },
+  "r_packages": [
+    {
+      "name": "bit",
+      "version": "4.6.0",
+      "license_declared": "GPL-2 | GPL-3",
+      "archive": "bit_4.6.0.tgz",
+      "sha256": "9bb31d547e7fdf83ff1f8fc5aaa820389dd968293da29d12f7a2a7790a3eb058",
+      "size_bytes": 489541,
+      "index_md5_verified": true
+    },
+    {
+      "name": "bit64",
+      "version": "4.8.6",
+      "license_declared": "GPL-2 | GPL-3",
+      "archive": "bit64_4.8.6.tgz",
+      "sha256": "52770de052321f4899c617d210b7baf51a7028ea7b6202e1fbbd86bfa1908e71",
+      "size_bytes": 358043,
+      "index_md5_verified": true
+    },
+    {
+      "name": "boot",
+      "version": "1.3-32",
+      "license_declared": "Unlimited",
+      "archive": "boot_1.3-32.tgz",
+      "sha256": "8ffe8cb4b051ae4d1d01753b25b84e0133cc2311bf68c42afe172e2482d851dd",
+      "size_bytes": 510819,
+      "index_md5_verified": true
+    },
+    {
+      "name": "cli",
+      "version": "3.6.6",
+      "license_declared": "MIT + file LICENSE",
+      "archive": "cli_3.6.6.tgz",
+      "sha256": "efa9c2b12c2da09cccb0a27d2e7a079ebd4c38fc1d03560d599f7634eb7f9932",
+      "size_bytes": 967089,
+      "index_md5_verified": true
+    },
+    {
+      "name": "clipr",
+      "version": "0.8.1",
+      "license_declared": "GPL-3",
+      "archive": "clipr_0.8.1.tgz",
+      "sha256": "f156ca79153f38eb3c7943413858af396cff05577e7bf4893949e6aba5bff811",
+      "size_bytes": 45223,
+      "index_md5_verified": true
+    },
+    {
+      "name": "crayon",
+      "version": "1.5.3",
+      "license_declared": "MIT + file LICENSE",
+      "archive": "crayon_1.5.3.tgz",
+      "sha256": "0b01044f0b8f531516427ee784bf80d0cc1a6993519b93d362d9a1ae193911d5",
+      "size_bytes": 112144,
+      "index_md5_verified": true
+    },
+    {
+      "name": "dplyr",
+      "version": "1.2.1",
+      "license_declared": "MIT + file LICENSE",
+      "archive": "dplyr_1.2.1.tgz",
+      "sha256": "58c606c81e4539318c705f6d40a640b4cc9121e60aac3e3632d0029cf6841d08",
+      "size_bytes": 1130500,
+      "index_md5_verified": true
+    },
+    {
+      "name": "farver",
+      "version": "2.1.2",
+      "license_declared": "MIT + file LICENSE",
+      "archive": "farver_2.1.2.tgz",
+      "sha256": "f7555f2c1926f88d431ff1919c81cff48ff6eadc09de4471610312695be6cea8",
+      "size_bytes": 1317442,
+      "index_md5_verified": true
+    },
+    {
+      "name": "generics",
+      "version": "0.1.4",
+      "license_declared": "MIT + file LICENSE",
+      "archive": "generics_0.1.4.tgz",
+      "sha256": "a9c7ca26beaef02a95fb0c971a9a1a5b8e09db3d99baf17796537d2bf9a396bc",
+      "size_bytes": 75687,
+      "index_md5_verified": true
+    },
+    {
+      "name": "ggplot2",
+      "version": "4.0.3",
+      "license_declared": "MIT + file LICENSE",
+      "archive": "ggplot2_4.0.3.tgz",
+      "sha256": "1a299608d88c92d5741666229c1125848e4c210b0624ebd0012af97957976ae6",
+      "size_bytes": 7481119,
+      "index_md5_verified": true
+    },
+    {
+      "name": "glue",
+      "version": "1.8.1",
+      "license_declared": "MIT + file LICENSE",
+      "archive": "glue_1.8.1.tgz",
+      "sha256": "3b025aa5fd067ad9b87fecd219e561d4537d488b33581af8beabe2b06024d44d",
+      "size_bytes": 152905,
+      "index_md5_verified": true
+    },
+    {
+      "name": "GPArotation",
+      "version": "2026.8-2",
+      "license_declared": "GPL (>= 2)",
+      "archive": "GPArotation_2026.8-2.tgz",
+      "sha256": "c16e8fd738d44f0d3c64acf236d51c99282c46cc600b4c55adcd0b333114ee18",
+      "size_bytes": 1750502,
+      "index_md5_verified": true
+    },
+    {
+      "name": "gtable",
+      "version": "0.3.6",
+      "license_declared": "MIT + file LICENSE",
+      "archive": "gtable_0.3.6.tgz",
+      "sha256": "dae6408ed2ed1d759e50c5fb7e45f81348ff3f4f914cb418ac12bdeaae2ee80b",
+      "size_bytes": 184798,
+      "index_md5_verified": true
+    },
+    {
+      "name": "hms",
+      "version": "1.1.4",
+      "license_declared": "MIT + file LICENSE",
+      "archive": "hms_1.1.4.tgz",
+      "sha256": "dcbf8846b7d9c1cade75c25952c9794a8f1db8a4c06bdee1498940f76a12a739",
+      "size_bytes": 75650,
+      "index_md5_verified": true
+    },
+    {
+      "name": "isoband",
+      "version": "0.3.0",
+      "license_declared": "MIT + file LICENSE",
+      "archive": "isoband_0.3.0.tgz",
+      "sha256": "bc7494f286084e8861331256df0f6ab27e519e1797e807ec100db1116d3e7a8e",
+      "size_bytes": 1627614,
+      "index_md5_verified": true
+    },
+    {
+      "name": "labeling",
+      "version": "0.4.3",
+      "license_declared": "MIT + file LICENSE | Unlimited",
+      "archive": "labeling_0.4.3.tgz",
+      "sha256": "1d89f92c8b15aee3b4f9c8c6c0e7697f79c515558c274279fddfd03a34a6d63d",
+      "size_bytes": 42861,
+      "index_md5_verified": true
+    },
+    {
+      "name": "lattice",
+      "version": "0.23-1",
+      "license_declared": "GPL (>= 2)",
+      "archive": "lattice_0.23-1.tgz",
+      "sha256": "b1f6c45be57330e13595bfeb87550c21e3b09d6ee2a58551c19911d345a72722",
+      "size_bytes": 1046940,
+      "index_md5_verified": true
+    },
+    {
+      "name": "lavaan",
+      "version": "0.7-3",
+      "license_declared": "GPL (>= 2)",
+      "archive": "lavaan_0.7-3.tgz",
+      "sha256": "bd96d108ac57da4ea616cc6c4f0d9b0afebbcaf1a891a91bca95b159e2cdad30",
+      "size_bytes": 2440275,
+      "index_md5_verified": true
+    },
+    {
+      "name": "lifecycle",
+      "version": "1.0.5",
+      "license_declared": "MIT + file LICENSE",
+      "archive": "lifecycle_1.0.5.tgz",
+      "sha256": "c2f8c5905f58b4526c3b68c6163f891b9a12f81d7e50347ad49a70b1f6592527",
+      "size_bytes": 102893,
+      "index_md5_verified": true
+    },
+    {
+      "name": "lme4",
+      "version": "2.0-6",
+      "license_declared": "GPL (>= 2)",
+      "archive": "lme4_2.0-6.tgz",
+      "sha256": "b952a58300df9161b9ccc0d1cc42ee5a6365ffc565764140bf6ac682e8e857a1",
+      "size_bytes": 4985647,
+      "index_md5_verified": true
+    },
+    {
+      "name": "magrittr",
+      "version": "2.0.5",
+      "license_declared": "MIT + file LICENSE",
+      "archive": "magrittr_2.0.5.tgz",
+      "sha256": "ff7c81a6839f611a9a7d16b2e03ba6e99859992128012f8e9d3d7a8ef1ad5588",
+      "size_bytes": 218148,
+      "index_md5_verified": true
+    },
+    {
+      "name": "MASS",
+      "version": "7.3-66",
+      "license_declared": "GPL-2 | GPL-3",
+      "archive": "MASS_7.3-66.tgz",
+      "sha256": "2abe66de8f442fdc0cd221bdb0e774ea17f56ff963dc0275bcfcd2add27ee3b5",
+      "size_bytes": 873258,
+      "index_md5_verified": true
+    },
+    {
+      "name": "Matrix",
+      "version": "1.7-6",
+      "license_declared": "GPL (>= 2) | file LICENCE",
+      "archive": "Matrix_1.7-6.tgz",
+      "sha256": "a6caf93b993de359eab932fff8ac0c39d7e2f372b885458f0f98051a9be82237",
+      "size_bytes": 2934190,
+      "index_md5_verified": true
+    },
+    {
+      "name": "minqa",
+      "version": "1.2.8",
+      "license_declared": "GPL-2",
+      "archive": "minqa_1.2.8.tgz",
+      "sha256": "717a589602cd8600369631ed65de78421b693df66ace2dc1af8ed99607ee4639",
+      "size_bytes": 85538,
+      "index_md5_verified": true
+    },
+    {
+      "name": "mnormt",
+      "version": "2.1.1",
+      "license_declared": "GPL-2 | GPL-3",
+      "archive": "mnormt_2.1.1.tgz",
+      "sha256": "9b97007a9a397266dd66c3c2d53ca2985a6a0cb87bdbc041f6a148caf1e96842",
+      "size_bytes": 123156,
+      "index_md5_verified": true
+    },
+    {
+      "name": "nlme",
+      "version": "3.1-171",
+      "license_declared": "GPL (>= 2)",
+      "archive": "nlme_3.1-171.tgz",
+      "sha256": "367d4c9dc2fcff190a7762b0db9a1b694dc3199258934c0be7071449079c552d",
+      "size_bytes": 1753155,
+      "index_md5_verified": true
+    },
+    {
+      "name": "nloptr",
+      "version": "2.2.1.9000",
+      "license_declared": "LGPL (>= 3)",
+      "archive": "nloptr_2.2.1.9000.tgz",
+      "sha256": "ff7eef53f2ae539a878b12b54ab06f01345b0313297284185c579d4fdb30efa3",
+      "size_bytes": 364263,
+      "index_md5_verified": true
+    },
+    {
+      "name": "numDeriv",
+      "version": "2016.8-1.1",
+      "license_declared": "GPL-2",
+      "archive": "numDeriv_2016.8-1.1.tgz",
+      "sha256": "f5161c0658fcd60e45e70ffe83e2976b182128dcd5c9e4d0fb2a1466bf38a5c6",
+      "size_bytes": 103011,
+      "index_md5_verified": true
+    },
+    {
+      "name": "pbivnorm",
+      "version": "0.6.0",
+      "license_declared": "GPL (>= 2)",
+      "archive": "pbivnorm_0.6.0.tgz",
+      "sha256": "05e4aa4d8bfe45b872d877b554ff2481373a771f4ccd8320051d42c7a7099877",
+      "size_bytes": 16936,
+      "index_md5_verified": true
+    },
+    {
+      "name": "pillar",
+      "version": "1.11.1",
+      "license_declared": "MIT + file LICENSE",
+      "archive": "pillar_1.11.1.tgz",
+      "sha256": "40c9fcfbfd39a0aa3e7ea784b73abcd7a0a1d4677628bb394ab0c56a0aad9be6",
+      "size_bytes": 497042,
+      "index_md5_verified": true
+    },
+    {
+      "name": "pkgconfig",
+      "version": "2.0.3",
+      "license_declared": "MIT + file LICENSE",
+      "archive": "pkgconfig_2.0.3.tgz",
+      "sha256": "fc97bdb16f209e9e79fc8e64234a1bb1263035f5f244ea8b748885b28e3c5d97",
+      "size_bytes": 18480,
+      "index_md5_verified": true
+    },
+    {
+      "name": "psych",
+      "version": "2.6.9",
+      "license_declared": "GPL (>= 2)",
+      "archive": "psych_2.6.9.tgz",
+      "sha256": "086454f92febda2d911afc4b3f610c9d4cbd4b8617c81a8988694f363d72d5d2",
+      "size_bytes": 2132617,
+      "index_md5_verified": true
+    },
+    {
+      "name": "purrr",
+      "version": "1.2.2",
+      "license_declared": "MIT + file LICENSE",
+      "archive": "purrr_1.2.2.tgz",
+      "sha256": "bd87e3e08ace87d8d6be7a47f4d2620843f15beb2f6e54f28eb90b1bdbb731e0",
+      "size_bytes": 447884,
+      "index_md5_verified": true
+    },
+    {
+      "name": "quadprog",
+      "version": "1.5-8",
+      "license_declared": "GPL (>= 2)",
+      "archive": "quadprog_1.5-8.tgz",
+      "sha256": "083c85ecac583b8f287ca9b76bc559a1663f872d0cede3474c992e77c28a29b8",
+      "size_bytes": 28694,
+      "index_md5_verified": true
+    },
+    {
+      "name": "R6",
+      "version": "2.6.1",
+      "license_declared": "MIT + file LICENSE",
+      "archive": "R6_2.6.1.tgz",
+      "sha256": "134d30277b1c64afe9ae31a4a52857822bc21d32db46479eb3ea2f3a7397c8d6",
+      "size_bytes": 67949,
+      "index_md5_verified": true
+    },
+    {
+      "name": "rbibutils",
+      "version": "2.4.1",
+      "license_declared": "GPL-2",
+      "archive": "rbibutils_2.4.1.tgz",
+      "sha256": "f9be998342d3075d87254c78c968a45ea018bbf9c7d7c9de8b57d4554f0f0143",
+      "size_bytes": 1070443,
+      "index_md5_verified": true
+    },
+    {
+      "name": "RColorBrewer",
+      "version": "1.1-3",
+      "license_declared": "Apache License 2.0",
+      "archive": "RColorBrewer_1.1-3.tgz",
+      "sha256": "cf5564fee1b54d547dd5656afbea17e34d48f74ef97b376e495dd4e223ecafc9",
+      "size_bytes": 26996,
+      "index_md5_verified": true
+    },
+    {
+      "name": "Rcpp",
+      "version": "1.1.2",
+      "license_declared": "GPL (>= 2)",
+      "archive": "Rcpp_1.1.2.tgz",
+      "sha256": "87746dcb2b15bb70f944a9585287d5e2876fc7dcb120473d2cb27b9a2ed410b4",
+      "size_bytes": 2087828,
+      "index_md5_verified": true
+    },
+    {
+      "name": "Rdpack",
+      "version": "2.6.6",
+      "license_declared": "GPL (>= 2)",
+      "archive": "Rdpack_2.6.6.tgz",
+      "sha256": "98a070922d7ffc9036152a73f8a0e5feb0915105b3384eb6f777eb2235f7baf0",
+      "size_bytes": 525340,
+      "index_md5_verified": true
+    },
+    {
+      "name": "readr",
+      "version": "2.2.0",
+      "license_declared": "MIT + file LICENSE",
+      "archive": "readr_2.2.0.tgz",
+      "sha256": "e865f2a383b658502f19fc7eedea7010676721dd4068a70c893984b2a5f94acf",
+      "size_bytes": 497640,
+      "index_md5_verified": true
+    },
+    {
+      "name": "reformulas",
+      "version": "0.4.4",
+      "license_declared": "GPL-3",
+      "archive": "reformulas_0.4.4.tgz",
+      "sha256": "aec634511cc48030c90777fa5f04a1cb879a65f73a09f5f0d799fb9d907412dc",
+      "size_bytes": 120851,
+      "index_md5_verified": true
+    },
+    {
+      "name": "rlang",
+      "version": "1.3.0",
+      "license_declared": "MIT + file LICENSE",
+      "archive": "rlang_1.3.0.tgz",
+      "sha256": "c5562dc07b5d3c62fb85ee856a670b83105ba7793c778a30c1d9512d914e208a",
+      "size_bytes": 1140560,
+      "index_md5_verified": true
+    },
+    {
+      "name": "S7",
+      "version": "0.2.2",
+      "license_declared": "MIT + file LICENSE",
+      "archive": "S7_0.2.2.tgz",
+      "sha256": "76b7d1dcbab977c592a2d951a07336f509243c34fa0d56f6c2c56f2b71c3aec4",
+      "size_bytes": 225283,
+      "index_md5_verified": true
+    },
+    {
+      "name": "scales",
+      "version": "1.4.0",
+      "license_declared": "MIT + file LICENSE",
+      "archive": "scales_1.4.0.tgz",
+      "sha256": "1e3fd9c44c6bba3ea2911ee8a2ee9a8cf5a47013a2ca6db8862cb10a1512ba96",
+      "size_bytes": 620880,
+      "index_md5_verified": true
+    },
+    {
+      "name": "stringi",
+      "version": "1.8.9",
+      "license_declared": "file LICENSE",
+      "archive": "stringi_1.8.9.tgz",
+      "sha256": "9dbaf879802701c962215cea056873187e4034ea8aa4d9c3309871c3fa190a1c",
+      "size_bytes": 14091735,
+      "index_md5_verified": true
+    },
+    {
+      "name": "stringr",
+      "version": "1.6.0",
+      "license_declared": "MIT + file LICENSE",
+      "archive": "stringr_1.6.0.tgz",
+      "sha256": "be6e72ef1c8ddecbf44aa42a7ba7c7a333645e218ab57f92992a8a5b7a4030f3",
+      "size_bytes": 279560,
+      "index_md5_verified": true
+    },
+    {
+      "name": "tibble",
+      "version": "3.3.1",
+      "license_declared": "MIT + file LICENSE",
+      "archive": "tibble_3.3.1.tgz",
+      "sha256": "b7f65a179045923b66d9e749aac9c9183b32eef1c4b1a7242eb889f07b948578",
+      "size_bytes": 534486,
+      "index_md5_verified": true
+    },
+    {
+      "name": "tidyr",
+      "version": "1.3.2",
+      "license_declared": "MIT + file LICENSE",
+      "archive": "tidyr_1.3.2.tgz",
+      "sha256": "78ce1111b32640d981f9e5ff92095c7b3d21fb7ef1a39238fb1643f3359ace95",
+      "size_bytes": 1024746,
+      "index_md5_verified": true
+    },
+    {
+      "name": "tidyselect",
+      "version": "1.2.1",
+      "license_declared": "MIT + file LICENSE",
+      "archive": "tidyselect_1.2.1.tgz",
+      "sha256": "df3668720dcce42a097cdef7e92d344dfd069a913647cbc1c0fa19ed0704285b",
+      "size_bytes": 166200,
+      "index_md5_verified": true
+    },
+    {
+      "name": "tzdb",
+      "version": "0.5.0",
+      "license_declared": "MIT + file LICENSE",
+      "archive": "tzdb_0.5.0.tgz",
+      "sha256": "ad6d066b0a31948acc122f8c170f07cb7457c6293c9f8a9734251fddfc8ff93f",
+      "size_bytes": 620281,
+      "index_md5_verified": true
+    },
+    {
+      "name": "utf8",
+      "version": "1.2.6",
+      "license_declared": "Apache License (== 2.0) | file LICENSE",
+      "archive": "utf8_1.2.6.tgz",
+      "sha256": "51702a5960a8e85bca8a9064c37ec2f006f9f2655b1e8f35b7c6ef18362340c3",
+      "size_bytes": 120303,
+      "index_md5_verified": true
+    },
+    {
+      "name": "vctrs",
+      "version": "0.7.3",
+      "license_declared": "MIT + file LICENSE",
+      "archive": "vctrs_0.7.3.tgz",
+      "sha256": "42cc19d325e7de2160490273d97099049f261e8b6c3e6736391d96e43923798d",
+      "size_bytes": 1433335,
+      "index_md5_verified": true
+    },
+    {
+      "name": "viridisLite",
+      "version": "0.4.3",
+      "license_declared": "MIT + file LICENSE",
+      "archive": "viridisLite_0.4.3.tgz",
+      "sha256": "cbb327d9e0efe61bfa40ba89c9af3dc05fc5bd76ea69fc485ef3f64fe1785983",
+      "size_bytes": 1295884,
+      "index_md5_verified": true
+    },
+    {
+      "name": "vroom",
+      "version": "1.7.1.9000",
+      "license_declared": "MIT + file LICENSE",
+      "archive": "vroom_1.7.1.9000.tgz",
+      "sha256": "e012147ccabe8e1dbed5e56fe188e11d4aa23f8c4286fafe877b0af1c81ce177",
+      "size_bytes": 401471,
+      "index_md5_verified": true
+    },
+    {
+      "name": "withr",
+      "version": "3.0.3",
+      "license_declared": "MIT + file LICENSE",
+      "archive": "withr_3.0.3.tgz",
+      "sha256": "65530833ac1e34d41a8e991aab69713aae1a24500af11257b637256af7cc2195",
+      "size_bytes": 185986,
+      "index_md5_verified": true
+    }
+  ],
+  "python_distributions": [
+    {
+      "name": "chaquopy-freetype",
+      "version": "2.9.1",
+      "license_declared": "NO DECLARADA",
+      "license_classifiers": [],
+      "archive": "assets/chaquopy/requirements-common.imy",
+      "license_files": []
+    },
+    {
+      "name": "chaquopy-libcxx",
+      "version": "180000",
+      "license_declared": "NO DECLARADA",
+      "license_classifiers": [],
+      "archive": "assets/chaquopy/requirements-common.imy",
+      "license_files": [
+        "chaquopy_libcxx-180000.dist-info/LICENSE.TXT"
+      ]
+    },
+    {
+      "name": "chaquopy-libgfortran",
+      "version": "4.9",
+      "license_declared": "NO DECLARADA",
+      "license_classifiers": [],
+      "archive": "assets/chaquopy/requirements-common.imy",
+      "license_files": [
+        "chaquopy_libgfortran-4.9.dist-info/LICENSE.txt"
+      ]
+    },
+    {
+      "name": "chaquopy-libjpeg",
+      "version": "1.5.3",
+      "license_declared": "NO DECLARADA",
+      "license_classifiers": [],
+      "archive": "assets/chaquopy/requirements-common.imy",
+      "license_files": [
+        "chaquopy_libjpeg-1.5.3.dist-info/LICENSE.md"
+      ]
+    },
+    {
+      "name": "chaquopy-libpng",
+      "version": "1.6.34",
+      "license_declared": "NO DECLARADA",
+      "license_classifiers": [],
+      "archive": "assets/chaquopy/requirements-common.imy",
+      "license_files": [
+        "chaquopy_libpng-1.6.34.dist-info/LICENSE"
+      ]
+    },
+    {
+      "name": "chaquopy-openblas",
+      "version": "0.2.20",
+      "license_declared": "NO DECLARADA",
+      "license_classifiers": [],
+      "archive": "assets/chaquopy/requirements-common.imy",
+      "license_files": [
+        "chaquopy_openblas-0.2.20.dist-info/LICENSE"
+      ]
+    },
+    {
+      "name": "contourpy",
+      "version": "1.0.5",
+      "license_declared": "BSD-3-Clause",
+      "license_classifiers": [
+        "License :: OSI Approved :: BSD License"
+      ],
+      "archive": "assets/chaquopy/requirements-common.imy",
+      "license_files": [
+        "contourpy-1.0.5.dist-info/LICENSE"
+      ]
+    },
+    {
+      "name": "cycler",
+      "version": "0.12.1",
+      "license_declared": "Copyright (c) 2015, matplotlib project\n        All rights reserved.\n        \n        Redistribution and use in source and binary forms, with or without\n        modification, are permitted provided that the following conditions are met:\n        \n        * Redistributions of source code must retain the above copyright notice, this\n          list of conditions and the following disclaimer.\n        \n        * Redistributions in binary form must reproduce the above copyright notice,\n          this list of conditions and the following disclaimer in the documentation\n          and/or other materials provided with the distribution.\n        \n        * Neither the name of the matplotlib project nor the names of its\n          contributors may be used to endorse or promote products derived from\n          this software without specific prior written permission.\n        \n        THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS \"AS IS\"\n        AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE\n        IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE\n        DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE\n        FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL\n        DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR\n        SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER\n        CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY,\n        OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE\n        OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.",
+      "license_classifiers": [
+        "License :: OSI Approved :: BSD License"
+      ],
+      "archive": "assets/chaquopy/requirements-common.imy",
+      "license_files": [
+        "cycler-0.12.1.dist-info/LICENSE"
+      ]
+    },
+    {
+      "name": "fonttools",
+      "version": "4.65.0",
+      "license_declared": "MIT",
+      "license_classifiers": [],
+      "archive": "assets/chaquopy/requirements-common.imy",
+      "license_files": [
+        "fonttools-4.65.0.dist-info/licenses/LICENSE",
+        "fonttools-4.65.0.dist-info/licenses/LICENSE.external"
+      ]
+    },
+    {
+      "name": "kiwisolver",
+      "version": "1.4.5",
+      "license_declared": "=========================\n         The Kiwi licensing terms\n        =========================\n        Kiwi is licensed under the terms of the Modified BSD License (also known as\n        New or Revised BSD), as follows:        \n        Copyright (c) 2013, Nucleic Development Team        \n        All rights reserved.        \n        Redistribution and use in source and binary forms, with or without\n        modification, are permitted provided that the following conditions are met:        \n        Redistributions of source code must retain the above copyright notice, this\n        list of conditions and the following disclaimer.        \n        Redistributions in binary form must reproduce the above copyright notice, this\n        list of conditions and the following disclaimer in the documentation and/or\n        other materials provided with the distribution.        \n        Neither the name of the Nucleic Development Team nor the names of its\n        contributors may be used to endorse or promote products derived from this\n        software without specific prior written permission.        \n        THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS \"AS IS\" AND\n        ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED\n        WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE\n        DISCLAIMED.  IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE LIABLE\n        FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL\n        DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR\n        SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER\n        CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY,\n        OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE\n        OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.        \n        About Kiwi\n        ----------\n        Chris ",
+      "license_classifiers": [
+        "License :: OSI Approved :: BSD License"
+      ],
+      "archive": "assets/chaquopy/requirements-common.imy",
+      "license_files": [
+        "kiwisolver-1.4.5.dist-info/LICENSE"
+      ]
+    },
+    {
+      "name": "matplotlib",
+      "version": "3.6.0",
+      "license_declared": "PSF",
+      "license_classifiers": [
+        "License :: OSI Approved :: Python Software Foundation License"
+      ],
+      "archive": "assets/chaquopy/requirements-common.imy",
+      "license_files": [
+        "matplotlib-3.6.0.dist-info/LICENSE",
+        "matplotlib-3.6.0.dist-info/LICENSE_AMSFONTS",
+        "matplotlib-3.6.0.dist-info/LICENSE_BAKOMA",
+        "matplotlib-3.6.0.dist-info/LICENSE_CARLOGO",
+        "matplotlib-3.6.0.dist-info/LICENSE_COLORBREWER",
+        "matplotlib-3.6.0.dist-info/LICENSE_COURIERTEN",
+        "matplotlib-3.6.0.dist-info/LICENSE_JSXTOOLS_RESIZE_OBSERVER",
+        "matplotlib-3.6.0.dist-info/LICENSE_QHULL",
+        "matplotlib-3.6.0.dist-info/LICENSE_QT4_EDITOR",
+        "matplotlib-3.6.0.dist-info/LICENSE_SOLARIZED",
+        "matplotlib-3.6.0.dist-info/LICENSE_STIX",
+        "matplotlib-3.6.0.dist-info/LICENSE_YORICK"
+      ]
+    },
+    {
+      "name": "numpy",
+      "version": "1.23.3",
+      "license_declared": "BSD",
+      "license_classifiers": [
+        "License :: OSI Approved :: BSD License"
+      ],
+      "archive": "assets/chaquopy/requirements-common.imy",
+      "license_files": [
+        "numpy-1.23.3.dist-info/LICENSE.txt"
+      ]
+    },
+    {
+      "name": "packaging",
+      "version": "26.4",
+      "license_declared": "Apache-2.0 OR BSD-2-Clause",
+      "license_classifiers": [],
+      "archive": "assets/chaquopy/requirements-common.imy",
+      "license_files": [
+        "packaging-26.4.dist-info/licenses/LICENSE",
+        "packaging-26.4.dist-info/licenses/LICENSE.APACHE",
+        "packaging-26.4.dist-info/licenses/LICENSE.BSD"
+      ]
+    },
+    {
+      "name": "pandas",
+      "version": "1.5.0",
+      "license_declared": "BSD-3-Clause",
+      "license_classifiers": [
+        "License :: OSI Approved :: BSD License"
+      ],
+      "archive": "assets/chaquopy/requirements-common.imy",
+      "license_files": [
+        "pandas-1.5.0.dist-info/LICENSE",
+        "pandas-1.5.0.dist-info/LICENSES/DATEUTIL_LICENSE",
+        "pandas-1.5.0.dist-info/LICENSES/HAVEN_LICENSE",
+        "pandas-1.5.0.dist-info/LICENSES/HAVEN_MIT",
+        "pandas-1.5.0.dist-info/LICENSES/KLIB_LICENSE",
+        "pandas-1.5.0.dist-info/LICENSES/MUSL_LICENSE",
+        "pandas-1.5.0.dist-info/LICENSES/NUMPY_LICENSE",
+        "pandas-1.5.0.dist-info/LICENSES/OTHER",
+        "pandas-1.5.0.dist-info/LICENSES/PACKAGING_LICENSE",
+        "pandas-1.5.0.dist-info/LICENSES/PSF_LICENSE",
+        "pandas-1.5.0.dist-info/LICENSES/PYUPGRADE_LICENSE",
+        "pandas-1.5.0.dist-info/LICENSES/SAS7BDAT_LICENSE",
+        "pandas-1.5.0.dist-info/LICENSES/SCIPY_LICENSE",
+        "pandas-1.5.0.dist-info/LICENSES/ULTRAJSON_LICENSE",
+        "pandas-1.5.0.dist-info/LICENSES/XARRAY_LICENSE"
+      ]
+    },
+    {
+      "name": "patsy",
+      "version": "1.0.3",
+      "license_declared": "2-clause BSD",
+      "license_classifiers": [
+        "License :: OSI Approved :: BSD License"
+      ],
+      "archive": "assets/chaquopy/requirements-common.imy",
+      "license_files": [
+        "patsy-1.0.3.dist-info/licenses/LICENSE.txt"
+      ]
+    },
+    {
+      "name": "pillow",
+      "version": "11.0.0",
+      "license_declared": "MIT-CMU",
+      "license_classifiers": [
+        "License :: OSI Approved :: CMU License (MIT-CMU)"
+      ],
+      "archive": "assets/chaquopy/requirements-common.imy",
+      "license_files": [
+        "pillow-11.0.0.dist-info/LICENSE"
+      ]
+    },
+    {
+      "name": "pyparsing",
+      "version": "3.3.4",
+      "license_declared": "MIT",
+      "license_classifiers": [],
+      "archive": "assets/chaquopy/requirements-common.imy",
+      "license_files": [
+        "pyparsing-3.3.4.dist-info/licenses/LICENSE"
+      ]
+    },
+    {
+      "name": "python-dateutil",
+      "version": "3.0.0",
+      "license_declared": "Dual License",
+      "license_classifiers": [
+        "License :: OSI Approved :: BSD License",
+        "License :: OSI Approved :: Apache Software License"
+      ],
+      "archive": "assets/chaquopy/requirements-common.imy",
+      "license_files": [
+        "python_dateutil-3.0.0.dist-info/licenses/LICENSE"
+      ]
+    },
+    {
+      "name": "pytz",
+      "version": "2026.6",
+      "license_declared": "MIT",
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "archive": "assets/chaquopy/requirements-common.imy",
+      "license_files": [
+        "pytz-2026.6.dist-info/LICENSE.txt"
+      ]
+    },
+    {
+      "name": "scipy",
+      "version": "1.8.1",
+      "license_declared": "BSD",
+      "license_classifiers": [
+        "License :: OSI Approved :: BSD License"
+      ],
+      "archive": "assets/chaquopy/requirements-common.imy",
+      "license_files": [
+        "scipy-1.8.1.dist-info/LICENSE.txt"
+      ]
+    },
+    {
+      "name": "six",
+      "version": "1.17.0",
+      "license_declared": "MIT",
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "archive": "assets/chaquopy/requirements-common.imy",
+      "license_files": [
+        "six-1.17.0.dist-info/LICENSE"
+      ]
+    },
+    {
+      "name": "statsmodels",
+      "version": "0.14.5",
+      "license_declared": "BSD License",
+      "license_classifiers": [
+        "License :: OSI Approved :: BSD License"
+      ],
+      "archive": "assets/chaquopy/requirements-common.imy",
+      "license_files": [
+        "statsmodels-0.14.5.dist-info/LICENSE.txt",
+        "statsmodels-0.14.5.dist-info/licenses/LICENSE.txt"
+      ]
+    },
+    {
+      "name": "tzdata",
+      "version": "2026.6",
+      "license_declared": "Apache-2.0",
+      "license_classifiers": [],
+      "archive": "assets/chaquopy/requirements-common.imy",
+      "license_files": [
+        "tzdata-2026.6.dist-info/licenses/LICENSE",
+        "tzdata-2026.6.dist-info/licenses/licenses/LICENSE_APACHE"
+      ]
+    }
+  ],
+  "native_libraries": [
+    {
+      "path": "assets/chaquopy/bootstrap-native/arm64-v8a/_bz2.cpython-310.so",
+      "sha256": "00efae065ae467427045cd6b34a5821e7534e0b06c561606d9a98a267aaaa951"
+    },
+    {
+      "path": "assets/chaquopy/bootstrap-native/arm64-v8a/_ctypes.cpython-310.so",
+      "sha256": "d6e1e45d5579380764b3c5b2bec99b30edf2f7988176c2831cedb5fec1f1799c"
+    },
+    {
+      "path": "assets/chaquopy/bootstrap-native/arm64-v8a/_datetime.cpython-310.so",
+      "sha256": "c0a0add8b529db3a506f2678bf5cc4be358e84b522931f3780637b86e508fc17"
+    },
+    {
+      "path": "assets/chaquopy/bootstrap-native/arm64-v8a/_lzma.cpython-310.so",
+      "sha256": "28b9ab6e80056a3286452db8645fd0802c48552156c7ac039d8ede33e60273da"
+    },
+    {
+      "path": "assets/chaquopy/bootstrap-native/arm64-v8a/_random.cpython-310.so",
+      "sha256": "e45b6fbb986bd986c7d4d6de03d467f01ee78d6c1d74fe92f32a8c8bdc99b437"
+    },
+    {
+      "path": "assets/chaquopy/bootstrap-native/arm64-v8a/_sha512.cpython-310.so",
+      "sha256": "a525c0ff080bc4928a9a27e065dfd4d08ee5df01c596ff09f904abfb1885502c"
+    },
+    {
+      "path": "assets/chaquopy/bootstrap-native/arm64-v8a/_struct.cpython-310.so",
+      "sha256": "228fa035afca66923ce3c376fdc4e31594b5b608ce6adc460b2c99ef32bdae57"
+    },
+    {
+      "path": "assets/chaquopy/bootstrap-native/arm64-v8a/binascii.cpython-310.so",
+      "sha256": "719476a5265a768c3234827d42f3d6ef5268f4ba4098406eca812d35759ef62d"
+    },
+    {
+      "path": "assets/chaquopy/bootstrap-native/arm64-v8a/java/chaquopy.so",
+      "sha256": "16b2376bc6973cbdc96b00920ba5b9b731444f13693b899e5c3b973c2144e322"
+    },
+    {
+      "path": "assets/chaquopy/bootstrap-native/arm64-v8a/math.cpython-310.so",
+      "sha256": "b6772170ded622f56ceb452c08f98498ea9e757c69faa9f41858c3c16584c30a"
+    },
+    {
+      "path": "assets/chaquopy/bootstrap-native/arm64-v8a/mmap.cpython-310.so",
+      "sha256": "cea9bc90b4c47451fb4e47a8589ba528a701609abb8bd18709f92de587ecdbb1"
+    },
+    {
+      "path": "assets/chaquopy/bootstrap-native/arm64-v8a/zlib.cpython-310.so",
+      "sha256": "191be830df35502cb7f9eb2fe116e2c9266dfdc6673181d11b42416fe4c7bd08"
+    },
+    {
+      "path": "assets/web/webr/libRblas.so",
+      "sha256": "5060c070575f163489faf36314ee73ba4c10969673e02895db6145fec11b0487"
+    },
+    {
+      "path": "assets/web/webr/libRlapack.so",
+      "sha256": "b25f6a1c0e079bba6d2d42d6599c9d78bcac0810d53bf1d019b6383a8cd122c3"
+    },
+    {
+      "path": "lib/arm64-v8a/libandroidx.graphics.path.so",
+      "sha256": "41e9a793c43a0f4fddb19e33f346bace464f30f888ba7b9eaf96294ea115bfb6"
+    },
+    {
+      "path": "lib/arm64-v8a/libchaquopy_java.so",
+      "sha256": "e09f5aa3787ebfa71b7b44e947b8f99918b6f895af45e95f3e58880f11476323"
+    },
+    {
+      "path": "lib/arm64-v8a/libcrypto_chaquopy.so",
+      "sha256": "766c1744b32da624ca78d3996806b43631f28222576ba80bb5688e5c3041f0be"
+    },
+    {
+      "path": "lib/arm64-v8a/libcrypto_python.so",
+      "sha256": "e13734377377603cda9c2ea6d6171fc4d639d8a0768050a8a22cdaa3b40f0ece"
+    },
+    {
+      "path": "lib/arm64-v8a/libpython3.10.so",
+      "sha256": "0937b88461e63fcfcc54ac6d70d23bda0dfd382d2f2bed7395888546e1364ae9"
+    },
+    {
+      "path": "lib/arm64-v8a/libpython3.so",
+      "sha256": "9b5fcf7a0971d186528687401713651c5a1ae3e8dcd80e69af13d5506aaa96bc"
+    },
+    {
+      "path": "lib/arm64-v8a/libsqlite3_chaquopy.so",
+      "sha256": "1e348dceef9c46754e6be14f2a58e6d34441afb03974b36fa0710f8ee50ebf2d"
+    },
+    {
+      "path": "lib/arm64-v8a/libsqlite3_python.so",
+      "sha256": "e8c9c26012244a175013d17188a65300abedb946bd959b5b59fc19b63dfb92b9"
+    },
+    {
+      "path": "lib/arm64-v8a/libssl_chaquopy.so",
+      "sha256": "024d7a7696e789443642645df35929994aa8a4a3cb4d46b2fe7415d64f9a2282"
+    },
+    {
+      "path": "lib/arm64-v8a/libssl_python.so",
+      "sha256": "c54e3be0d21c43d908b0891d8c8775785f4045c168d21105b7284f8895383944"
+    }
+  ],
+  "license_files": [],
+  "font_files": [
+    "assets/web/app/assets/KaTeX_AMS-Regular-BQhdFMY1.woff2",
+    "assets/web/app/assets/KaTeX_AMS-Regular-DMm9YOAa.woff",
+    "assets/web/app/assets/KaTeX_AMS-Regular-DRggAlZN.ttf",
+    "assets/web/app/assets/KaTeX_Caligraphic-Bold-ATXxdsX0.ttf",
+    "assets/web/app/assets/KaTeX_Caligraphic-Bold-BEiXGLvX.woff",
+    "assets/web/app/assets/KaTeX_Caligraphic-Bold-Dq_IR9rO.woff2",
+    "assets/web/app/assets/KaTeX_Caligraphic-Regular-CTRA-rTL.woff",
+    "assets/web/app/assets/KaTeX_Caligraphic-Regular-Di6jR-x-.woff2",
+    "assets/web/app/assets/KaTeX_Caligraphic-Regular-wX97UBjC.ttf",
+    "assets/web/app/assets/KaTeX_Fraktur-Bold-BdnERNNW.ttf",
+    "assets/web/app/assets/KaTeX_Fraktur-Bold-BsDP51OF.woff",
+    "assets/web/app/assets/KaTeX_Fraktur-Bold-CL6g_b3V.woff2",
+    "assets/web/app/assets/KaTeX_Fraktur-Regular-CB_wures.ttf",
+    "assets/web/app/assets/KaTeX_Fraktur-Regular-CTYiF6lA.woff2",
+    "assets/web/app/assets/KaTeX_Fraktur-Regular-Dxdc4cR9.woff",
+    "assets/web/app/assets/KaTeX_Main-Bold-Cx986IdX.woff2",
+    "assets/web/app/assets/KaTeX_Main-Bold-Jm3AIy58.woff",
+    "assets/web/app/assets/KaTeX_Main-Bold-waoOVXN0.ttf",
+    "assets/web/app/assets/KaTeX_Main-BoldItalic-DxDJ3AOS.woff2",
+    "assets/web/app/assets/KaTeX_Main-BoldItalic-DzxPMmG6.ttf",
+    "assets/web/app/assets/KaTeX_Main-BoldItalic-SpSLRI95.woff",
+    "assets/web/app/assets/KaTeX_Main-Italic-3WenGoN9.ttf",
+    "assets/web/app/assets/KaTeX_Main-Italic-BMLOBm91.woff",
+    "assets/web/app/assets/KaTeX_Main-Italic-NWA7e6Wa.woff2",
+    "assets/web/app/assets/KaTeX_Main-Regular-B22Nviop.woff2",
+    "assets/web/app/assets/KaTeX_Main-Regular-Dr94JaBh.woff",
+    "assets/web/app/assets/KaTeX_Main-Regular-ypZvNtVU.ttf",
+    "assets/web/app/assets/KaTeX_Math-BoldItalic-B3XSjfu4.ttf",
+    "assets/web/app/assets/KaTeX_Math-BoldItalic-CZnvNsCZ.woff2",
+    "assets/web/app/assets/KaTeX_Math-BoldItalic-iY-2wyZ7.woff",
+    "assets/web/app/assets/KaTeX_Math-Italic-DA0__PXp.woff",
+    "assets/web/app/assets/KaTeX_Math-Italic-flOr_0UB.ttf",
+    "assets/web/app/assets/KaTeX_Math-Italic-t53AETM-.woff2",
+    "assets/web/app/assets/KaTeX_SansSerif-Bold-CFMepnvq.ttf",
+    "assets/web/app/assets/KaTeX_SansSerif-Bold-D1sUS0GD.woff2",
+    "assets/web/app/assets/KaTeX_SansSerif-Bold-DbIhKOiC.woff",
+    "assets/web/app/assets/KaTeX_SansSerif-Italic-C3H0VqGB.woff2",
+    "assets/web/app/assets/KaTeX_SansSerif-Italic-DN2j7dab.woff",
+    "assets/web/app/assets/KaTeX_SansSerif-Italic-YYjJ1zSn.ttf",
+    "assets/web/app/assets/KaTeX_SansSerif-Regular-BNo7hRIc.ttf",
+    "assets/web/app/assets/KaTeX_SansSerif-Regular-CS6fqUqJ.woff",
+    "assets/web/app/assets/KaTeX_SansSerif-Regular-DDBCnlJ7.woff2",
+    "assets/web/app/assets/KaTeX_Script-Regular-C5JkGWo-.ttf",
+    "assets/web/app/assets/KaTeX_Script-Regular-D3wIWfF6.woff2",
+    "assets/web/app/assets/KaTeX_Script-Regular-D5yQViql.woff",
+    "assets/web/app/assets/KaTeX_Size1-Regular-C195tn64.woff",
+    "assets/web/app/assets/KaTeX_Size1-Regular-Dbsnue_I.ttf",
+    "assets/web/app/assets/KaTeX_Size1-Regular-mCD8mA8B.woff2",
+    "assets/web/app/assets/KaTeX_Size2-Regular-B7gKUWhC.ttf",
+    "assets/web/app/assets/KaTeX_Size2-Regular-Dy4dx90m.woff2",
+    "assets/web/app/assets/KaTeX_Size2-Regular-oD1tc_U0.woff",
+    "assets/web/app/assets/KaTeX_Size3-Regular-CTq5MqoE.woff",
+    "assets/web/app/assets/KaTeX_Size3-Regular-DgpXs0kz.ttf",
+    "assets/web/app/assets/KaTeX_Size4-Regular-BF-4gkZK.woff",
+    "assets/web/app/assets/KaTeX_Size4-Regular-DWFBv043.ttf",
+    "assets/web/app/assets/KaTeX_Size4-Regular-Dl5lxZxV.woff2",
+    "assets/web/app/assets/KaTeX_Typewriter-Regular-C0xS9mPB.woff",
+    "assets/web/app/assets/KaTeX_Typewriter-Regular-CO6r4hn1.woff2",
+    "assets/web/app/assets/KaTeX_Typewriter-Regular-D3Ib7_Hf.ttf",
+    "assets/web/app/mathlive-fonts/KaTeX_AMS-Regular.woff2",
+    "assets/web/app/mathlive-fonts/KaTeX_Caligraphic-Bold.woff2",
+    "assets/web/app/mathlive-fonts/KaTeX_Caligraphic-Regular.woff2",
+    "assets/web/app/mathlive-fonts/KaTeX_Fraktur-Bold.woff2",
+    "assets/web/app/mathlive-fonts/KaTeX_Fraktur-Regular.woff2",
+    "assets/web/app/mathlive-fonts/KaTeX_Main-Bold.woff2",
+    "assets/web/app/mathlive-fonts/KaTeX_Main-BoldItalic.woff2",
+    "assets/web/app/mathlive-fonts/KaTeX_Main-Italic.woff2",
+    "assets/web/app/mathlive-fonts/KaTeX_Main-Regular.woff2",
+    "assets/web/app/mathlive-fonts/KaTeX_Math-BoldItalic.woff2",
+    "assets/web/app/mathlive-fonts/KaTeX_Math-Italic.woff2",
+    "assets/web/app/mathlive-fonts/KaTeX_SansSerif-Bold.woff2",
+    "assets/web/app/mathlive-fonts/KaTeX_SansSerif-Italic.woff2",
+    "assets/web/app/mathlive-fonts/KaTeX_SansSerif-Regular.woff2",
+    "assets/web/app/mathlive-fonts/KaTeX_Script-Regular.woff2",
+    "assets/web/app/mathlive-fonts/KaTeX_Size1-Regular.woff2",
+    "assets/web/app/mathlive-fonts/KaTeX_Size2-Regular.woff2",
+    "assets/web/app/mathlive-fonts/KaTeX_Size3-Regular.woff2",
+    "assets/web/app/mathlive-fonts/KaTeX_Size4-Regular.woff2",
+    "assets/web/app/mathlive-fonts/KaTeX_Typewriter-Regular.woff2",
+    "assets/web/webr/vfs/usr/share/fonts/NotoSans-Bold.ttf",
+    "assets/web/webr/vfs/usr/share/fonts/NotoSans-BoldItalic.ttf",
+    "assets/web/webr/vfs/usr/share/fonts/NotoSans-Italic.ttf",
+    "assets/web/webr/vfs/usr/share/fonts/NotoSans-Regular.ttf",
+    "assets/web/webr/vfs/usr/share/fonts/NotoSansMono-Bold.ttf",
+    "assets/web/webr/vfs/usr/share/fonts/NotoSansMono-Regular.ttf",
+    "assets/web/webr/vfs/usr/share/fonts/NotoSerif-Bold.ttf",
+    "assets/web/webr/vfs/usr/share/fonts/NotoSerif-BoldItalic.ttf",
+    "assets/web/webr/vfs/usr/share/fonts/NotoSerif-Italic.ttf",
+    "assets/web/webr/vfs/usr/share/fonts/NotoSerif-Regular.ttf"
+  ],
+  "webr": {
+    "version": "0.6.1-android1",
+    "wasm_sha256": "1d7a9c7727086ced734b07a1aca6b6b2c2aeec5b43079106815ddafa89eaec79"
+  },
+  "limitations": [
+    "No acredita licencias de Java/Android, npm ni dependencias transitivas enlazadas en binarios nativos o WASM.",
+    "Los campos License son declaraciones de metadatos; verificar textos, fuentes correspondientes y obligaciones.",
+    "No se inspeccionan datos de usuarios ni credenciales. No se distribuye el APK ni se ejecuta código del APK."
+  ]
+}
