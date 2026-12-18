@@ -1,0 +1,165 @@
+{
+  "schema": 1,
+  "apk_sha256": "51afadabc67ed7bb15ff2c881db8c03e0c79c3d4ddef1d20fe620cd83f794384",
+  "plugin_version": "17.2.0",
+  "plugin_tag_commit": "1f63c93d8beaf7062fbe51888ab9235475df3bb8",
+  "limitation": "Las recetas coinciden por versión declarada; no acreditan commit exacto, revisión de wheel, parches, toolchain o correspondencia del binario.",
+  "recipes": [
+    {
+      "name": "chaquopy-freetype",
+      "apk_version": "2.9.1",
+      "tag_recipe_version": "2.9.1",
+      "tag_recipe_blob": "111c58cc9ed187d35bd15d02917587a69dcab45e",
+      "matching_candidate_commit": "1f63c93d8beaf7062fbe51888ab9235475df3bb8",
+      "matching_candidate_blob": "111c58cc9ed187d35bd15d02917587a69dcab45e",
+      "matching_candidate_url": "https://github.com/chaquo/chaquopy/blob/1f63c93d8beaf7062fbe51888ab9235475df3bb8/server/pypi/packages/chaquopy-freetype/meta.yaml",
+      "source_declaration": [
+        "source:",
+        "  url: https://download.savannah.gnu.org/releases/freetype/freetype-2.9.1.tar.gz"
+      ]
+    },
+    {
+      "name": "chaquopy-libcxx",
+      "apk_version": "180000",
+      "tag_recipe_version": "180000",
+      "tag_recipe_blob": "ce9b5926a639c995baea9dbdcadf7d4070c0fd4c",
+      "matching_candidate_commit": "1f63c93d8beaf7062fbe51888ab9235475df3bb8",
+      "matching_candidate_blob": "ce9b5926a639c995baea9dbdcadf7d4070c0fd4c",
+      "matching_candidate_url": "https://github.com/chaquo/chaquopy/blob/1f63c93d8beaf7062fbe51888ab9235475df3bb8/server/pypi/packages/chaquopy-libcxx/meta.yaml",
+      "source_declaration": [
+        "source: null"
+      ]
+    },
+    {
+      "name": "chaquopy-libgfortran",
+      "apk_version": "4.9",
+      "tag_recipe_version": "4.9",
+      "tag_recipe_blob": "8eaaf85b68512551e19d18aa87759352b9d379d6",
+      "matching_candidate_commit": "1f63c93d8beaf7062fbe51888ab9235475df3bb8",
+      "matching_candidate_blob": "8eaaf85b68512551e19d18aa87759352b9d379d6",
+      "matching_candidate_url": "https://github.com/chaquo/chaquopy/blob/1f63c93d8beaf7062fbe51888ab9235475df3bb8/server/pypi/packages/chaquopy-libgfortran/meta.yaml",
+      "source_declaration": [
+        "source: null"
+      ]
+    },
+    {
+      "name": "chaquopy-libjpeg",
+      "apk_version": "1.5.3",
+      "tag_recipe_version": "1.5.3",
+      "tag_recipe_blob": "c1212b5e87cf8e185935ea1abe3264eebdc4c963",
+      "matching_candidate_commit": "1f63c93d8beaf7062fbe51888ab9235475df3bb8",
+      "matching_candidate_blob": "c1212b5e87cf8e185935ea1abe3264eebdc4c963",
+      "matching_candidate_url": "https://github.com/chaquo/chaquopy/blob/1f63c93d8beaf7062fbe51888ab9235475df3bb8/server/pypi/packages/chaquopy-libjpeg/meta.yaml",
+      "source_declaration": [
+        "source:",
+        "  url: https://downloads.sourceforge.net/project/libjpeg-turbo/1.5.3/libjpeg-turbo-1.5.3.tar.gz"
+      ]
+    },
+    {
+      "name": "chaquopy-libpng",
+      "apk_version": "1.6.34",
+      "tag_recipe_version": "1.6.34",
+      "tag_recipe_blob": "5f7240fb1ab5e6b4fac1d1b3d3367e4d1fbdb7d1",
+      "matching_candidate_commit": "1f63c93d8beaf7062fbe51888ab9235475df3bb8",
+      "matching_candidate_blob": "5f7240fb1ab5e6b4fac1d1b3d3367e4d1fbdb7d1",
+      "matching_candidate_url": "https://github.com/chaquo/chaquopy/blob/1f63c93d8beaf7062fbe51888ab9235475df3bb8/server/pypi/packages/chaquopy-libpng/meta.yaml",
+      "source_declaration": [
+        "source:",
+        "  url: ftp://ftp-osl.osuosl.org/pub/libpng/src/libpng16/libpng-1.6.34.tar.gz"
+      ]
+    },
+    {
+      "name": "chaquopy-openblas",
+      "apk_version": "0.2.20",
+      "tag_recipe_version": "0.3.33",
+      "tag_recipe_blob": "6bc46d2a7584980b60f9021bcc3b82d1a9154fd1",
+      "matching_candidate_commit": "8f747038abb722b8545ee6c63d5992d140ddd9fa",
+      "matching_candidate_blob": "24aad2f3db8110a6a5b00cd00851083353c03759",
+      "matching_candidate_url": "https://github.com/chaquo/chaquopy/blob/8f747038abb722b8545ee6c63d5992d140ddd9fa/server/pypi/packages/chaquopy-openblas/meta.yaml",
+      "source_declaration": [
+        "source:",
+        "  url: https://github.com/xianyi/OpenBLAS/archive/v0.2.20.tar.gz"
+      ]
+    },
+    {
+      "name": "contourpy",
+      "apk_version": "1.0.5",
+      "tag_recipe_version": "1.0.7",
+      "tag_recipe_blob": "2e943155199f3c563c9ea6532992dff258d1dcbd",
+      "matching_candidate_commit": "8f747038abb722b8545ee6c63d5992d140ddd9fa",
+      "matching_candidate_blob": "05a14ca9226a2b12062fde0e301044a3c2cf9350",
+      "matching_candidate_url": "https://github.com/chaquo/chaquopy/blob/8f747038abb722b8545ee6c63d5992d140ddd9fa/server/pypi/packages/contourpy/meta.yaml",
+      "source_declaration": []
+    },
+    {
+      "name": "matplotlib",
+      "apk_version": "3.6.0",
+      "tag_recipe_version": "3.8.4",
+      "tag_recipe_blob": "60428c84b95b84beb2fcc307a35a282c9239c6cb",
+      "matching_candidate_commit": "8f747038abb722b8545ee6c63d5992d140ddd9fa",
+      "matching_candidate_blob": "0394360ff3abc67dc27a6b467122b13a5baca49e",
+      "matching_candidate_url": "https://github.com/chaquo/chaquopy/blob/8f747038abb722b8545ee6c63d5992d140ddd9fa/server/pypi/packages/matplotlib/meta.yaml",
+      "source_declaration": []
+    },
+    {
+      "name": "numpy",
+      "apk_version": "1.23.3",
+      "tag_recipe_version": "1.26.2",
+      "tag_recipe_blob": "5d5eb1cc6441c6ba42464bc1f68decd0d409ff00",
+      "matching_candidate_commit": "52cef014c17ff8e87b7afc8ad5e80143b8f87111",
+      "matching_candidate_blob": "36af2d2e1fe06d489385e0851e24bd9fd5ad2061",
+      "matching_candidate_url": "https://github.com/chaquo/chaquopy/blob/52cef014c17ff8e87b7afc8ad5e80143b8f87111/server/pypi/packages/numpy/meta.yaml",
+      "source_declaration": []
+    },
+    {
+      "name": "pandas",
+      "apk_version": "1.5.0",
+      "tag_recipe_version": "2.1.3",
+      "tag_recipe_blob": "7a7d558daabafb730f63f6d6ba7e66a8065200f6",
+      "matching_candidate_commit": "65b88819b9801e74d4fba9d0153264956a6f9dbe",
+      "matching_candidate_blob": "226b0c3b984df0840c4caabeda446001e23fa6dd",
+      "matching_candidate_url": "https://github.com/chaquo/chaquopy/blob/65b88819b9801e74d4fba9d0153264956a6f9dbe/server/pypi/packages/pandas/meta.yaml",
+      "source_declaration": []
+    },
+    {
+      "name": "pillow",
+      "apk_version": "11.0.0",
+      "tag_recipe_version": "11.0.0",
+      "tag_recipe_blob": "27913b2b30ac7b2bfe344672f06321e30c0a282d",
+      "matching_candidate_commit": "1f63c93d8beaf7062fbe51888ab9235475df3bb8",
+      "matching_candidate_blob": "27913b2b30ac7b2bfe344672f06321e30c0a282d",
+      "matching_candidate_url": "https://github.com/chaquo/chaquopy/blob/1f63c93d8beaf7062fbe51888ab9235475df3bb8/server/pypi/packages/pillow/meta.yaml",
+      "source_declaration": []
+    },
+    {
+      "name": "scipy",
+      "apk_version": "1.8.1",
+      "tag_recipe_version": "1.8.1",
+      "tag_recipe_blob": "3ec2105723060c5c92d12cbb372ba684654b90d1",
+      "matching_candidate_commit": "1f63c93d8beaf7062fbe51888ab9235475df3bb8",
+      "matching_candidate_blob": "3ec2105723060c5c92d12cbb372ba684654b90d1",
+      "matching_candidate_url": "https://github.com/chaquo/chaquopy/blob/1f63c93d8beaf7062fbe51888ab9235475df3bb8/server/pypi/packages/scipy/meta.yaml",
+      "source_declaration": []
+    },
+    {
+      "name": "statsmodels",
+      "apk_version": "0.14.5",
+      "tag_recipe_version": "0.14.5",
+      "tag_recipe_blob": "83539fb96d812af30f395d842113e2ae418be07b",
+      "matching_candidate_commit": "1f63c93d8beaf7062fbe51888ab9235475df3bb8",
+      "matching_candidate_blob": "83539fb96d812af30f395d842113e2ae418be07b",
+      "matching_candidate_url": "https://github.com/chaquo/chaquopy/blob/1f63c93d8beaf7062fbe51888ab9235475df3bb8/server/pypi/packages/statsmodels/meta.yaml",
+      "source_declaration": []
+    },
+    {
+      "name": "kiwisolver",
+      "apk_version": "1.4.5",
+      "tag_recipe_version": "1.4.7",
+      "tag_recipe_blob": "2dd77d3e43b24dc3845dbcdd3940c52184b210dc",
+      "matching_candidate_commit": "292149c40235170d261af1c5fd83c9dea0bba96a",
+      "matching_candidate_blob": "9b5d1f4a2ed436e76d0693bd10b63831a3c95e71",
+      "matching_candidate_url": "https://github.com/chaquo/chaquopy/blob/292149c40235170d261af1c5fd83c9dea0bba96a/server/pypi/packages/kiwisolver/meta.yaml",
+      "source_declaration": []
+    }
+  ]
+}
