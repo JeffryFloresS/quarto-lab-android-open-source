@@ -1,0 +1,93 @@
+{
+  "mode": "webr",
+  "rows": [
+    {
+      "name": "pcre2",
+      "version": "10.39",
+      "url": "https://github.com/PhilipHazel/pcre2/releases/download/pcre2-10.39/pcre2-10.39.tar.gz",
+      "recipe_role": "default",
+      "archive": "pcre2-10.39.tar.gz",
+      "sha256": "0781bd2536ef5279b1943471fdcdbd9961a2845e1d2c9ad849b9bd98ba1a9bd4",
+      "bytes": 2309964,
+      "notice_paths": [
+        "pcre2-10.39/LICENCE",
+        "pcre2-10.39/cmake/COPYING-CMAKE-SCRIPTS",
+        "pcre2-10.39/COPYING"
+      ],
+      "status": "candidate_recovered"
+    },
+    {
+      "name": "xz",
+      "version": "5.2.5",
+      "url": "https://tukaani.org/xz/xz-5.2.5.tar.gz/download",
+      "recipe_role": "default",
+      "archive": "xz-5.2.5.tar.gz",
+      "sha256": "f6f4910fd033078738bd82bfba4f49219d03b17eb0794eb91efbae419f4aba10",
+      "bytes": 1791345,
+      "notice_paths": [
+        "xz-5.2.5/COPYING",
+        "xz-5.2.5/COPYING.GPLv2",
+        "xz-5.2.5/COPYING.GPLv3",
+        "xz-5.2.5/COPYING.LGPLv2.1"
+      ],
+      "status": "candidate_recovered"
+    },
+    {
+      "name": "gdal",
+      "version": "3.8.1",
+      "url": "https://github.com/OSGeo/gdal/releases/download/v3.8.1/gdal-3.8.1.tar.gz",
+      "recipe_role": "VFS data path",
+      "archive": "gdal-3.8.1.tar.gz",
+      "sha256": "75b0019c8f47bb5f1c2be2182340fc2f45ab1c684204c2aa4971d6127d819f2d",
+      "bytes": 14086137,
+      "notice_paths": [
+        "gdal-3.8.1/third_party/LercLib/LICENSE",
+        "gdal-3.8.1/third_party/LercLib/NOTICE",
+        "gdal-3.8.1/third_party/fast_float/LICENSE-MIT",
+        "gdal-3.8.1/ogr/ogrsf_frmts/shape/COPYING",
+        "gdal-3.8.1/ogr/ogrsf_frmts/geojson/libjson/COPYING",
+        "gdal-3.8.1/ogr/ogrsf_frmts/flatgeobuf/flatbuffers/LICENSE",
+        "gdal-3.8.1/ogr/ogrsf_frmts/flatgeobuf/LICENSE",
+        "gdal-3.8.1/ogr/ogrsf_frmts/pmtiles/pmtiles/LICENSE",
+        "gdal-3.8.1/alg/internal_libqhull/COPYING.txt",
+        "gdal-3.8.1/frmts/gif/giflib/COPYING",
+        "gdal-3.8.1/frmts/pcraster/libcsf/COPYING",
+        "gdal-3.8.1/frmts/grib/degrib/LICENSE.TXT",
+        "gdal-3.8.1/frmts/mrf/LERCV1/NOTICE",
+        "gdal-3.8.1/frmts/mrf/LERCV1/LICENSE.TXT",
+        "gdal-3.8.1/frmts/png/libpng/LICENSE",
+        "gdal-3.8.1/cmake/modules/Copyright.txt",
+        "gdal-3.8.1/port/LICENCE_minizip",
+        "gdal-3.8.1/LICENSE.TXT"
+      ],
+      "status": "candidate_recovered"
+    },
+    {
+      "name": "proj",
+      "version": "9.2.0",
+      "url": "https://github.com/OSGeo/PROJ/releases/download/9.2.0/proj-9.2.0.tar.gz",
+      "recipe_role": "VFS data path",
+      "archive": "proj-9.2.0.tar.gz",
+      "sha256": "dea816f5aa732ae6b2ee3977b9bdb28b1d848cf56a1aad8faf6708b89f0ed50e",
+      "bytes": 5521397,
+      "notice_paths": [
+        "proj-9.2.0/COPYING"
+      ],
+      "status": "candidate_recovered"
+    },
+    {
+      "name": "udunits",
+      "version": "2.2.28",
+      "url": "https://downloads.unidata.ucar.edu/udunits/2.2.28/udunits-2.2.28.tar.gz",
+      "recipe_role": "VFS data path",
+      "archive": "udunits-2.2.28.tar.gz",
+      "sha256": "590baec83161a3fd62c00efa66f6113cec8a7c461e3f61a5182167e0cc5d579e",
+      "bytes": 1224503,
+      "notice_paths": [
+        "udunits-2.2.28/COPYRIGHT"
+      ],
+      "status": "candidate_recovered"
+    }
+  ],
+  "limitation": "Version-matched upstream candidates only; no proof of exact build input or corresponding source."
+}

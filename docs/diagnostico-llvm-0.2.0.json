@@ -1,0 +1,101 @@
+{
+  "expected_revision": "d8003a456d14a3deb8054cdaa529ffbf02d9b262",
+  "revision": "d8003a456d14a3deb8054cdaa529ffbf02d9b262",
+  "expected_tree": "e4af973fdec66e0ca51072c68b1a85a1b24297e0",
+  "tree": "e4af973fdec66e0ca51072c68b1a85a1b24297e0",
+  "rows": [
+    {
+      "path": "libcxx/LICENSE.TXT",
+      "expected_blob": "e159d283443f92ac78b964d2bcce8f95d5d445",
+      "tree_blob": "e159d283443f92ac78b964d2bccebe8f95d5d445",
+      "computed_blob": "e159d283443f92ac78b964d2bccebe8f95d5d445",
+      "sha256": "539dd7aed86e8a4f12cbdd0e6c50c189c7d74847e4fecc64ce2c6ee3a01da38b",
+      "bytes": 16703,
+      "artifact_file": "libcxx_LICENSE.TXT.observed",
+      "matches": false
+    },
+    {
+      "path": "libcxxabi/LICENSE.TXT",
+      "expected_blob": "b75c0441bcd5be32b5a07e2a1ffc7e67b6d99f16",
+      "tree_blob": "b75c0441bcd5be32b5a07e2a1ffc7e67b6d99f16",
+      "computed_blob": "b75c0441bcd5be32b5a07e2a1ffc7e67b6d99f16",
+      "sha256": "e2b35be49f7284a45b7baca8fc7b3ab7440e7902392b2528a457816b5bb2a15c",
+      "bytes": 16706,
+      "artifact_file": "libcxxabi_LICENSE.TXT.observed",
+      "matches": true
+    },
+    {
+      "path": "libunwind/LICENSE.TXT",
+      "expected_blob": "1e3120621caeb62648745a42f7a9a25d1e2731ab",
+      "tree_blob": "1e3120621caeb62648745a42f7a9a25d1e2731ab",
+      "computed_blob": "1e3120621caeb62648745a42f7a9a25d1e2731ab",
+      "sha256": "b5efebcaca80879234098e52d1725e6d9eb8fb96a19fce625d39184b705f7b6d",
+      "bytes": 16706,
+      "artifact_file": "libunwind_LICENSE.TXT.observed",
+      "matches": true
+    },
+    {
+      "path": "llvm/LICENSE.TXT",
+      "expected_blob": "fa6ac540007032cbd0ec772a1c72e6cb5527a4fe",
+      "tree_blob": "fa6ac540007032cbd0ec772a1c72e6cb5527a4fe",
+      "computed_blob": "fa6ac540007032cbd0ec772a1c72e6cb5527a4fe",
+      "sha256": "8d85c1057d742e597985c7d4e6320b015a9139385cff4cbae06ffc0ebe89afee",
+      "bytes": 15141,
+      "artifact_file": "llvm_LICENSE.TXT.observed",
+      "matches": true
+    },
+    {
+      "path": "libcxx/include/__config",
+      "expected_blob": "adff13e714cb642a1ef7a9749942ef42d90e1aa0",
+      "tree_blob": "adff13e714cb642a1ef7a9749942ef42d90e1aa0",
+      "computed_blob": "adff13e714cb642a1ef7a9749942ef42d90e1aa0",
+      "sha256": "c961699cce41b0f7bfdf25dd8bd31818a7a91ad9595552d9c26c5bb15399d9e7",
+      "bytes": 64673,
+      "artifact_file": "libcxx_include___config.observed",
+      "matches": true
+    }
+  ],
+  "all_match": false,
+  "limitation": "Only selected objects; not corresponding source proof. Preserve mismatch as evidence.",
+  "independent_local_recheck": {
+    "rows": [
+      {
+        "path": "libcxx/LICENSE.TXT",
+        "computed_blob_local": "e159d283443f92ac78b964d2bccebe8f95d5d445",
+        "sha256_local": "539dd7aed86e8a4f12cbdd0e6c50c189c7d74847e4fecc64ce2c6ee3a01da38b",
+        "expected_equals_tree_equals_local": false,
+        "runner_matches_flag": false
+      },
+      {
+        "path": "libcxxabi/LICENSE.TXT",
+        "computed_blob_local": "b75c0441bcd5be32b5a07e2a1ffc7e67b6d99f16",
+        "sha256_local": "e2b35be49f7284a45b7baca8fc7b3ab7440e7902392b2528a457816b5bb2a15c",
+        "expected_equals_tree_equals_local": true,
+        "runner_matches_flag": true
+      },
+      {
+        "path": "libunwind/LICENSE.TXT",
+        "computed_blob_local": "1e3120621caeb62648745a42f7a9a25d1e2731ab",
+        "sha256_local": "b5efebcaca80879234098e52d1725e6d9eb8fb96a19fce625d39184b705f7b6d",
+        "expected_equals_tree_equals_local": true,
+        "runner_matches_flag": true
+      },
+      {
+        "path": "llvm/LICENSE.TXT",
+        "computed_blob_local": "fa6ac540007032cbd0ec772a1c72e6cb5527a4fe",
+        "sha256_local": "8d85c1057d742e597985c7d4e6320b015a9139385cff4cbae06ffc0ebe89afee",
+        "expected_equals_tree_equals_local": true,
+        "runner_matches_flag": true
+      },
+      {
+        "path": "libcxx/include/__config",
+        "computed_blob_local": "adff13e714cb642a1ef7a9749942ef42d90e1aa0",
+        "sha256_local": "c961699cce41b0f7bfdf25dd8bd31818a7a91ad9595552d9c26c5bb15399d9e7",
+        "expected_equals_tree_equals_local": true,
+        "runner_matches_flag": true
+      }
+    ],
+    "all_five_match": false,
+    "limitation": "Runner exit code and first matches flag inconsistent with equal digests in diagnostic artifact; full source archive not recovered. Do not overwrite runner record."
+  }
+}
