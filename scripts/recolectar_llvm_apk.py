@@ -58,9 +58,13 @@ def download_git(path):
         if git("rev-parse","FETCH_HEAD^{tree}").decode().strip()!=TREE:
             raise ValueError("Fetched tree differs")
         for name,expected in BLOBS.items():
-            data=git("cat-file","blob",f"FETCH_HEAD:{name}")
-            if blob_sha(data)!=expected:
-                raise ValueError("Git object mismatch: "+name)
+            obj=git("rev-parse",f"FETCH_HEAD:{name}").decode().strip()
+            data=git("cat-file","blob",obj)
+            actual=blob_sha(data)
+            independent=subprocess.check_output(["git","-C",tmp,"hash-object","--stdin"],input=data).decode().strip()
+            print(f"{name}: tree={obj}, calculated={actual}, git_hash_object={independent}, expected={expected}",flush=True)
+            if not (obj==actual==independent==expected):
+                raise ValueError(f"Git object mismatch: {name}: {obj}, {actual}, {independent} != {expected}")
         git("archive","--format=tar.gz",f"--prefix=llvm-project-{REV}/",
             f"--output={path.resolve()}","FETCH_HEAD")
 
