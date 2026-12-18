@@ -1,0 +1,264 @@
+{
+  "schema": 1,
+  "verified_candidates": 7,
+  "total": 7,
+  "rows": [
+    {
+      "name": "freetype",
+      "version": "2.9.1",
+      "attempts": [],
+      "status": "verified_candidate",
+      "url": "https://download.savannah.gnu.org/releases/freetype/freetype-2.9.1.tar.gz",
+      "archive": "freetype-2.9.1.tar.gz",
+      "sha256": "ec391504e55498adceb30baceebd147a6e963f636eb617424bcfc47a169898ce",
+      "bytes": 2533956,
+      "roots": [
+        "freetype-2.9.1"
+      ],
+      "members": 778,
+      "notice_candidates": [
+        {
+          "path": "freetype-2.9.1/docs/LICENSE.TXT",
+          "sha256": "fd056de4196903a676208ef58cfddafc7d583d1f28fa2e44c309cf84a59e62fb",
+          "bytes": 1743
+        },
+        {
+          "path": "freetype-2.9.1/docs/FTL.TXT",
+          "sha256": "08c135755dd589039470f1fdbb400daaabaaa50d0b366d19cebff4d22986baa1",
+          "bytes": 6743
+        }
+      ]
+    },
+    {
+      "name": "libjpeg-turbo",
+      "version": "1.5.3",
+      "attempts": [],
+      "status": "verified_candidate",
+      "url": "https://downloads.sourceforge.net/project/libjpeg-turbo/1.5.3/libjpeg-turbo-1.5.3.tar.gz",
+      "archive": "libjpeg-turbo-1.5.3.tar.gz",
+      "sha256": "b24890e2bb46e12e72a79f7e965f409f4e16466d00e1dd15d93d73ee6b592523",
+      "bytes": 1658672,
+      "roots": [
+        "libjpeg-turbo-1.5.3"
+      ],
+      "members": 447,
+      "notice_candidates": [
+        {
+          "path": "libjpeg-turbo-1.5.3/LICENSE.md",
+          "sha256": "5c08657eda60b7946a913ee22ac73603335a468a6aa95204506a1586a8d677ee",
+          "bytes": 5343
+        },
+        {
+          "path": "libjpeg-turbo-1.5.3/release/License.rtf",
+          "sha256": "d26120ab237f87dea10aa4fa7fd4243cadffd26e54eb2f3903d5fb0f8ed336b2",
+          "bytes": 2178
+        }
+      ]
+    },
+    {
+      "name": "libpng",
+      "version": "1.6.34",
+      "attempts": [],
+      "status": "verified_candidate",
+      "url": "https://github.com/glennrp/libpng/archive/refs/tags/v1.6.34.tar.gz",
+      "archive": "libpng-1.6.34.tar.gz",
+      "sha256": "e45ce5f68b1d80e2cb9a2b601605b374bdf51e1798ef1c2c2bd62131dfcf9eef",
+      "bytes": 1146972,
+      "roots": [
+        "libpng-1.6.34"
+      ],
+      "members": 444,
+      "notice_candidates": [
+        {
+          "path": "libpng-1.6.34/LICENSE",
+          "sha256": "a247c24f82bacf0403fe2f3d5550493a91cdb575fe7036b764bda8cacf3efd9c",
+          "bytes": 4995
+        },
+        {
+          "path": "libpng-1.6.34/contrib/gregbook/COPYING",
+          "sha256": "d6cb0e9e560f51085556949a84af12b79a00f10ab8b66c752537faf7cd665572",
+          "bytes": 18097
+        },
+        {
+          "path": "libpng-1.6.34/contrib/gregbook/LICENSE",
+          "sha256": "b6a03c1803eb58ffb1f1278d5c7d4096c4c116e66dce8a7553e8c77d163c3438",
+          "bytes": 2373
+        }
+      ]
+    },
+    {
+      "name": "OpenBLAS",
+      "version": "0.2.20",
+      "attempts": [],
+      "status": "verified_candidate",
+      "url": "https://github.com/xianyi/OpenBLAS/archive/v0.2.20.tar.gz",
+      "archive": "OpenBLAS-0.2.20.tar.gz",
+      "sha256": "5ef38b15d9c652985774869efd548b8e3e972e1e99475c673b25537ed7bcf394",
+      "bytes": 11637301,
+      "roots": [
+        "OpenBLAS-0.2.20"
+      ],
+      "members": 8909,
+      "notice_candidates": [
+        {
+          "path": "OpenBLAS-0.2.20/LICENSE",
+          "sha256": "190b5a9c8d9723fe958ad33916bd7346d96fab3c5ea90832bb02d854f620fcff",
+          "bytes": 1548
+        },
+        {
+          "path": "OpenBLAS-0.2.20/ctest/LICENSE",
+          "sha256": "c1ceeff23f242ddac805ba9d332f58b559454ec00447e65540c0e818f7de69da",
+          "bytes": 963
+        },
+        {
+          "path": "OpenBLAS-0.2.20/lapack-netlib/LAPACKE/LICENSE",
+          "sha256": "871f415ebd2fd06c7ab8cc3c0016aa2d26b918622345116e2d0c740b688d4843",
+          "bytes": 1545
+        },
+        {
+          "path": "OpenBLAS-0.2.20/lapack-netlib/LICENSE",
+          "sha256": "30a07acae968c7b9d880c928fcea6b81eea57daa2d03d9fe9c6f6335ca059e09",
+          "bytes": 2266
+        },
+        {
+          "path": "OpenBLAS-0.2.20/reference/LICENSE",
+          "sha256": "c1ceeff23f242ddac805ba9d332f58b559454ec00447e65540c0e818f7de69da",
+          "bytes": 963
+        },
+        {
+          "path": "OpenBLAS-0.2.20/relapack/LICENSE",
+          "sha256": "abd17b9664b38cfab093e7cca625ac08d3a686fc63142ea58c27bae15969dd3a",
+          "bytes": 1079
+        },
+        {
+          "path": "OpenBLAS-0.2.20/test/LICENSE",
+          "sha256": "c1ceeff23f242ddac805ba9d332f58b559454ec00447e65540c0e818f7de69da",
+          "bytes": 963
+        }
+      ]
+    },
+    {
+      "name": "CPython",
+      "version": "3.10.22",
+      "attempts": [],
+      "status": "verified_candidate",
+      "url": "https://www.python.org/ftp/python/3.10.22/Python-3.10.22.tgz",
+      "archive": "CPython-3.10.22.tar.gz",
+      "sha256": "9448b34d16f8e3db0964ac3ed9fb283197747543c2c021f283ffd2c8b7287357",
+      "bytes": 25970247,
+      "roots": [
+        "Python-3.10.22"
+      ],
+      "members": 4287,
+      "notice_candidates": [
+        {
+          "path": "Python-3.10.22/Doc/copyright.rst",
+          "sha256": "9e5e6634a7f5444dd83da55ccb265bac825abf72ecddccf7e394f284636bd9df",
+          "bytes": 451
+        },
+        {
+          "path": "Python-3.10.22/Doc/license.rst",
+          "sha256": "2ea354015794cca2332d7efdd2ddb6f107beb15f87987c0c6ba417ff7cb7824c",
+          "bytes": 48847
+        },
+        {
+          "path": "Python-3.10.22/LICENSE",
+          "sha256": "3b2f81fe21d181c499c59a256c8e1968455d6689d269aa85373bfb6af41da3bf",
+          "bytes": 13936
+        },
+        {
+          "path": "Python-3.10.22/Mac/BuildScript/resources/License.rtf",
+          "sha256": "ab6df6040a4e24babad38f98454eb3263722fa6a1c441bfaa271798efbe55f27",
+          "bytes": 15068
+        },
+        {
+          "path": "Python-3.10.22/Modules/_ctypes/darwin/LICENSE",
+          "sha256": "8088ec43d0290e44628a5c2c84c1ca37983080d47e0bb6e0c89aa695b12630ec",
+          "bytes": 1408
+        },
+        {
+          "path": "Python-3.10.22/Modules/_ctypes/libffi_osx/LICENSE",
+          "sha256": "40a537c7d74baeed3831304e92d1664ababd7ad8a3cf29f11a257c9e47145248",
+          "bytes": 1060
+        },
+        {
+          "path": "Python-3.10.22/Modules/expat/COPYING",
+          "sha256": "31b15de82aa19a845156169a17a5488bf597e561b2c318d159ed583139b25e87",
+          "bytes": 1144
+        },
+        {
+          "path": "Python-3.10.22/Tools/msi/bundle/bootstrap/LICENSE.txt",
+          "sha256": "cb95daf98edda8e08a242e1060691b6941f0911692bf468a3f9c5e4b58c09b8f",
+          "bytes": 3273
+        }
+      ]
+    },
+    {
+      "name": "OpenSSL",
+      "version": "3.5.9",
+      "attempts": [],
+      "status": "verified_candidate",
+      "url": "https://github.com/openssl/openssl/releases/download/openssl-3.5.9/openssl-3.5.9.tar.gz",
+      "archive": "OpenSSL-3.5.9.tar.gz",
+      "sha256": "603f5602e2eef00d77fbd429d34dcd5822bb301757a1bc9cdb24c670f1eb859a",
+      "bytes": 53279637,
+      "roots": [
+        "openssl-3.5.9"
+      ],
+      "members": 5779,
+      "notice_candidates": [
+        {
+          "path": "openssl-3.5.9/LICENSE.txt",
+          "sha256": "7d5450cb2d142651b8afa315b5f238efc805dad827d91ba367d8516bc9d49e7a",
+          "bytes": 10175
+        },
+        {
+          "path": "openssl-3.5.9/external/perl/Text-Template-1.56/LICENSE",
+          "sha256": "9837f05336ef3cbacb6a96e1672a0426d81ad01191f214b8d48e22ca62338181",
+          "bytes": 18412
+        },
+        {
+          "path": "openssl-3.5.9/util/perl/OpenSSL/copyright.pm",
+          "sha256": "04213b69dbebc8ba0dd8a6216af1d9422f9b63619c1cf2f1d8aa107b83bbb608",
+          "bytes": 1145
+        }
+      ]
+    },
+    {
+      "name": "SQLite",
+      "version": "3.53.4",
+      "attempts": [],
+      "status": "verified_candidate",
+      "url": "https://www.sqlite.org/2026/sqlite-src-3530400.zip",
+      "archive": "SQLite-3.53.4.zip",
+      "sha256": "d18fa15aec74d8c17e1463f861095adc01b5ad190256acb4f91d22f0368d232b",
+      "bytes": 14557315,
+      "roots": [
+        "sqlite-src-3530400"
+      ],
+      "members": 2208,
+      "notice_candidates": [
+        {
+          "path": "sqlite-src-3530400/LICENSE.md",
+          "sha256": "ee6af51062b30d532991face5164136ae6f84e265ecf8abe89dc69dac45ca1e7",
+          "bytes": 3850
+        },
+        {
+          "path": "sqlite-src-3530400/autosetup/LICENSE",
+          "sha256": "679b9208e67df09977456d1d2ae4d885b9badf02c47b45a28cf95ee27c14cb18",
+          "bytes": 1737
+        },
+        {
+          "path": "sqlite-src-3530400/autoconf/tea/license.terms",
+          "sha256": "66e056b6e8687f32af30d5187611b98b12a8f46f07aaf62f43585f276e8f0ac9",
+          "bytes": 257
+        }
+      ]
+    }
+  ],
+  "pending_toolchain": [
+    "libc++_shared: NDK r27-beta1 11883388",
+    "libgfortran: NDK r18b 5063045; GCC 4.9"
+  ],
+  "limitation": "Coincidencia de nombre y versión del archivo fuente candidato; no acredita parches, revisión de wheel o toolchain exactos."
+}
