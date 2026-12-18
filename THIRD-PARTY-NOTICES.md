@@ -26,3 +26,12 @@ El script [auditar_licencias_apk.py](scripts/auditar_licencias_apk.py) se ejecut
 Pendiente antes de ofrecer el APK anónimo: verificar fuentes exactas de los paquetes R y webR y sus dependencias nativas; recoger avisos y licencias completos, incluidas las fuentes de MathLive/KaTeX y las transitivas de Android/Java/npm; comprobar compatibilidad y código fuente correspondiente según la licencia aplicable. El enlace de una página general del proyecto no reemplaza esa comprobación. Véase [GNU GPL FAQ](https://www.gnu.org/licenses/gpl-faq.html#UnchangedJustBinary). El repositorio público no contiene la clave de firma ni el APK.
 
 Ejecución: `python3 scripts/auditar_licencias_apk.py Quarto-Lab-0.2.0.apk --output inventario.json`.
+
+
+## Fuentes candidatas de R: versiones recuperadas
+
+El [manifiesto de procedencia](docs/fuentes-r-0.2.0.json) registra los archivos fuente candidatos recuperados para los 55 paquetes R del APK, además de R 4.6.0 y webR 0.6.1. Se comprobó por DESCRIPTION el nombre, versión y coincidencia del campo License con el binario. Dos paquetes de desarrollo se localizaron mediante commits anteriores a la fecha de construcción que declaran la versión exacta. Los archivos, de 95.631.918 bytes en conjunto, se conservaron en un artefacto privado; el manifiesto registra las URL y las huellas verificadas.
+
+Este resultado **no demuestra** que los archivos sean el código fuente correspondiente completo de los binarios Wasm. En particular, falta comprobar los commits de construcción usados por r-wasm, las modificaciones y las herramientas/dependencias de la compilación, y las obligaciones de distribución de los otros componentes. El [recolector](scripts/recolectar_fuentes_r.py) no ejecuta ni extrae archivos descargados. No se ofrece el APK como descarga pública hasta resolver la auditoría.
+
+Referencias: [CRAN Sources](https://cran.r-project.org/sources.html), [Building R Packages](https://docs.r-wasm.org/webr/v0.6.0/building.html).

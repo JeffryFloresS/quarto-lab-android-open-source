@@ -1,0 +1,738 @@
+{
+  "schema": 1,
+  "apk_sha256": "51afadabc67ed7bb15ff2c881db8c03e0c79c3d4ddef1d20fe620cd83f794384",
+  "packages": [
+    {
+      "name": "bit",
+      "version": "4.6.0",
+      "binary_sha256": "9bb31d547e7fdf83ff1f8fc5aaa820389dd968293da29d12f7a2a7790a3eb058",
+      "source_candidate_url": "https://cran.r-project.org/src/contrib/bit_4.6.0.tar.gz",
+      "source_sha256": "48fe21c5d04c7b724d695eeb60074395c0c631a7fb234e2075de92471445de08",
+      "size_bytes": 304585,
+      "source_license_declared": "GPL-2 | GPL-3",
+      "notice_paths": [],
+      "status": "version_matched_upstream_candidate_not_correspondence_verified"
+    },
+    {
+      "name": "bit64",
+      "version": "4.8.6",
+      "binary_sha256": "52770de052321f4899c617d210b7baf51a7028ea7b6202e1fbbd86bfa1908e71",
+      "source_candidate_url": "https://cran.r-project.org/src/contrib/bit64_4.8.6.tar.gz",
+      "source_sha256": "a5fcec17ba772a561a7375ca8fd966bdd5f20dd4e89b4dae07d7da933d554b45",
+      "size_bytes": 179374,
+      "source_license_declared": "GPL-2 | GPL-3",
+      "notice_paths": [],
+      "status": "version_matched_upstream_candidate_not_correspondence_verified"
+    },
+    {
+      "name": "boot",
+      "version": "1.3-32",
+      "binary_sha256": "8ffe8cb4b051ae4d1d01753b25b84e0133cc2311bf68c42afe172e2482d851dd",
+      "source_candidate_url": "https://cran.r-project.org/src/contrib/boot_1.3-32.tar.gz",
+      "source_sha256": "3a05aced6fea42a5c310c5c6ab7a2019f69f757f5e77c4961183977747136c97",
+      "size_bytes": 238282,
+      "source_license_declared": "Unlimited",
+      "notice_paths": [],
+      "status": "version_matched_upstream_candidate_not_correspondence_verified"
+    },
+    {
+      "name": "cli",
+      "version": "3.6.6",
+      "binary_sha256": "efa9c2b12c2da09cccb0a27d2e7a079ebd4c38fc1d03560d599f7634eb7f9932",
+      "source_candidate_url": "https://cran.r-project.org/src/contrib/cli_3.6.6.tar.gz",
+      "source_sha256": "b2b58d6dd82f5798b335e39c00591686a01fd3e94399ef898e146173e36f18f9",
+      "size_bytes": 644134,
+      "source_license_declared": "MIT + file LICENSE",
+      "notice_paths": [
+        "cli/LICENSE.note",
+        "cli/LICENSE"
+      ],
+      "status": "version_matched_upstream_candidate_not_correspondence_verified"
+    },
+    {
+      "name": "clipr",
+      "version": "0.8.1",
+      "binary_sha256": "f156ca79153f38eb3c7943413858af396cff05577e7bf4893949e6aba5bff811",
+      "source_candidate_url": "https://cran.r-project.org/src/contrib/clipr_0.8.1.tar.gz",
+      "source_sha256": "06e87a9c387da33f4ce8de91d037c090b924689b5ff487d3c0c7506bd4c3f1b6",
+      "size_bytes": 20835,
+      "source_license_declared": "GPL-3",
+      "notice_paths": [],
+      "status": "version_matched_upstream_candidate_not_correspondence_verified"
+    },
+    {
+      "name": "crayon",
+      "version": "1.5.3",
+      "binary_sha256": "0b01044f0b8f531516427ee784bf80d0cc1a6993519b93d362d9a1ae193911d5",
+      "source_candidate_url": "https://cran.r-project.org/src/contrib/crayon_1.5.3.tar.gz",
+      "source_sha256": "3e74a0685541efb5ea763b92cfd5c859df71c46b0605967a0b5dbb7326e9da69",
+      "size_bytes": 40396,
+      "source_license_declared": "MIT + file LICENSE",
+      "notice_paths": [
+        "crayon/LICENSE"
+      ],
+      "status": "version_matched_upstream_candidate_not_correspondence_verified"
+    },
+    {
+      "name": "dplyr",
+      "version": "1.2.1",
+      "binary_sha256": "58c606c81e4539318c705f6d40a640b4cc9121e60aac3e3632d0029cf6841d08",
+      "source_candidate_url": "https://cran.r-project.org/src/contrib/dplyr_1.2.1.tar.gz",
+      "source_sha256": "18d66fe2f24cda8b619c177326d39dd015229ab99695fa67d3fa31e4569390e0",
+      "size_bytes": 923509,
+      "source_license_declared": "MIT + file LICENSE",
+      "notice_paths": [
+        "dplyr/LICENSE"
+      ],
+      "status": "version_matched_upstream_candidate_not_correspondence_verified"
+    },
+    {
+      "name": "farver",
+      "version": "2.1.2",
+      "binary_sha256": "f7555f2c1926f88d431ff1919c81cff48ff6eadc09de4471610312695be6cea8",
+      "source_candidate_url": "https://cran.r-project.org/src/contrib/farver_2.1.2.tar.gz",
+      "source_sha256": "528823b95daab4566137711f1c842027a952bea1b2ae6ff098e2ca512b17fe25",
+      "size_bytes": 1275981,
+      "source_license_declared": "MIT + file LICENSE",
+      "notice_paths": [
+        "farver/LICENSE.note",
+        "farver/LICENSE"
+      ],
+      "status": "version_matched_upstream_candidate_not_correspondence_verified"
+    },
+    {
+      "name": "generics",
+      "version": "0.1.4",
+      "binary_sha256": "a9c7ca26beaef02a95fb0c971a9a1a5b8e09db3d99baf17796537d2bf9a396bc",
+      "source_candidate_url": "https://cran.r-project.org/src/contrib/generics_0.1.4.tar.gz",
+      "source_sha256": "bbe95a097792d38fc3b7e677738af1b95b66ea5e5017e33b8beac6a6088d0801",
+      "size_bytes": 47224,
+      "source_license_declared": "MIT + file LICENSE",
+      "notice_paths": [
+        "generics/LICENSE"
+      ],
+      "status": "version_matched_upstream_candidate_not_correspondence_verified"
+    },
+    {
+      "name": "ggplot2",
+      "version": "4.0.3",
+      "binary_sha256": "1a299608d88c92d5741666229c1125848e4c210b0624ebd0012af97957976ae6",
+      "source_candidate_url": "https://cran.r-project.org/src/contrib/Archive/ggplot2/ggplot2_4.0.3.tar.gz",
+      "source_sha256": "690224bd61642b6222adb109470988e87f786e193cca77a15c0923cf9da73fa5",
+      "size_bytes": 6327703,
+      "source_license_declared": "MIT + file LICENSE",
+      "notice_paths": [
+        "ggplot2/LICENSE"
+      ],
+      "status": "version_matched_upstream_candidate_not_correspondence_verified"
+    },
+    {
+      "name": "glue",
+      "version": "1.8.1",
+      "binary_sha256": "3b025aa5fd067ad9b87fecd219e561d4537d488b33581af8beabe2b06024d44d",
+      "source_candidate_url": "https://cran.r-project.org/src/contrib/glue_1.8.1.tar.gz",
+      "source_sha256": "1c55905d3efc3d5c199ceb0bd12218e97f0d4c64df6038ff41ecef415478a122",
+      "size_bytes": 129786,
+      "source_license_declared": "MIT + file LICENSE",
+      "notice_paths": [
+        "glue/LICENSE"
+      ],
+      "status": "version_matched_upstream_candidate_not_correspondence_verified"
+    },
+    {
+      "name": "GPArotation",
+      "version": "2026.8-2",
+      "binary_sha256": "c16e8fd738d44f0d3c64acf236d51c99282c46cc600b4c55adcd0b333114ee18",
+      "source_candidate_url": "https://cran.r-project.org/src/contrib/GPArotation_2026.8-2.tar.gz",
+      "source_sha256": "db2d5d47cc976a90513835d829394b1113dfa610bbc7b77b791532559049104f",
+      "size_bytes": 1666019,
+      "source_license_declared": "GPL (>= 2)",
+      "notice_paths": [],
+      "status": "version_matched_upstream_candidate_not_correspondence_verified"
+    },
+    {
+      "name": "gtable",
+      "version": "0.3.6",
+      "binary_sha256": "dae6408ed2ed1d759e50c5fb7e45f81348ff3f4f914cb418ac12bdeaae2ee80b",
+      "source_candidate_url": "https://cran.r-project.org/src/contrib/gtable_0.3.6.tar.gz",
+      "source_sha256": "d305a5fa11278b649d2d8edc5288bf28009be888a42be58ff8714018e49de0ef",
+      "size_bytes": 148148,
+      "source_license_declared": "MIT + file LICENSE",
+      "notice_paths": [
+        "gtable/LICENSE"
+      ],
+      "status": "version_matched_upstream_candidate_not_correspondence_verified"
+    },
+    {
+      "name": "hms",
+      "version": "1.1.4",
+      "binary_sha256": "dcbf8846b7d9c1cade75c25952c9794a8f1db8a4c06bdee1498940f76a12a739",
+      "source_candidate_url": "https://cran.r-project.org/src/contrib/hms_1.1.4.tar.gz",
+      "source_sha256": "efc525f797b62b3740d06c6fa8202593ab5aa4fc1edeefb76b6eb9be89e87b94",
+      "size_bytes": 44793,
+      "source_license_declared": "MIT + file LICENSE",
+      "notice_paths": [
+        "hms/LICENSE"
+      ],
+      "status": "version_matched_upstream_candidate_not_correspondence_verified"
+    },
+    {
+      "name": "isoband",
+      "version": "0.3.0",
+      "binary_sha256": "bc7494f286084e8861331256df0f6ab27e519e1797e807ec100db1116d3e7a8e",
+      "source_candidate_url": "https://cran.r-project.org/src/contrib/isoband_0.3.0.tar.gz",
+      "source_sha256": "fe8d3d58ca75bbee32f389152ac0058818f3f76f09c9867949531de7abc424ac",
+      "size_bytes": 1593511,
+      "source_license_declared": "MIT + file LICENSE",
+      "notice_paths": [
+        "isoband/LICENSE"
+      ],
+      "status": "version_matched_upstream_candidate_not_correspondence_verified"
+    },
+    {
+      "name": "labeling",
+      "version": "0.4.3",
+      "binary_sha256": "1d89f92c8b15aee3b4f9c8c6c0e7697f79c515558c274279fddfd03a34a6d63d",
+      "source_candidate_url": "https://cran.r-project.org/src/contrib/labeling_0.4.3.tar.gz",
+      "source_sha256": "c62f4fc2cc74377d7055903c5f1913b7295f7587456fe468592738a483e264f2",
+      "size_bytes": 10167,
+      "source_license_declared": "MIT + file LICENSE | Unlimited",
+      "notice_paths": [
+        "labeling/LICENSE"
+      ],
+      "status": "version_matched_upstream_candidate_not_correspondence_verified"
+    },
+    {
+      "name": "lattice",
+      "version": "0.23-1",
+      "binary_sha256": "b1f6c45be57330e13595bfeb87550c21e3b09d6ee2a58551c19911d345a72722",
+      "source_candidate_url": "https://cran.r-project.org/src/contrib/lattice_0.23-1.tar.gz",
+      "source_sha256": "34e9b2fc023582c4246959b543c331233c62118efd922bcc1ba72b4888adc590",
+      "size_bytes": 682686,
+      "source_license_declared": "GPL (>= 2)",
+      "notice_paths": [
+        "lattice/LICENSE.note"
+      ],
+      "status": "version_matched_upstream_candidate_not_correspondence_verified"
+    },
+    {
+      "name": "lavaan",
+      "version": "0.7-3",
+      "binary_sha256": "bd96d108ac57da4ea616cc6c4f0d9b0afebbcaf1a891a91bca95b159e2cdad30",
+      "source_candidate_url": "https://cran.r-project.org/src/contrib/Archive/lavaan/lavaan_0.7-3.tar.gz",
+      "source_sha256": "c1e9ecbd01dde0ada6bda11f0f9e84babfefebf06d1ab5887b4bd8d24ebb6787",
+      "size_bytes": 1670600,
+      "source_license_declared": "GPL (>= 2)",
+      "notice_paths": [],
+      "status": "version_matched_upstream_candidate_not_correspondence_verified"
+    },
+    {
+      "name": "lifecycle",
+      "version": "1.0.5",
+      "binary_sha256": "c2f8c5905f58b4526c3b68c6163f891b9a12f81d7e50347ad49a70b1f6592527",
+      "source_candidate_url": "https://cran.r-project.org/src/contrib/lifecycle_1.0.5.tar.gz",
+      "source_sha256": "61841e3e6edba056a88355a3f1d6698ab8d5d9cb3c05f2af0ec5a44ab516f8ee",
+      "size_bytes": 107137,
+      "source_license_declared": "MIT + file LICENSE",
+      "notice_paths": [
+        "lifecycle/LICENSE"
+      ],
+      "status": "version_matched_upstream_candidate_not_correspondence_verified"
+    },
+    {
+      "name": "lme4",
+      "version": "2.0-6",
+      "binary_sha256": "b952a58300df9161b9ccc0d1cc42ee5a6365ffc565764140bf6ac682e8e857a1",
+      "source_candidate_url": "https://cran.r-project.org/src/contrib/Archive/lme4/lme4_2.0-6.tar.gz",
+      "source_sha256": "3e503bc10626ad62804c80a82237147b1296d93c18d88946554c29075af917f7",
+      "size_bytes": 4266192,
+      "source_license_declared": "GPL (>= 2)",
+      "notice_paths": [
+        "lme4/LICENSE.note"
+      ],
+      "status": "version_matched_upstream_candidate_not_correspondence_verified"
+    },
+    {
+      "name": "magrittr",
+      "version": "2.0.5",
+      "binary_sha256": "ff7c81a6839f611a9a7d16b2e03ba6e99859992128012f8e9d3d7a8ef1ad5588",
+      "source_candidate_url": "https://cran.r-project.org/src/contrib/magrittr_2.0.5.tar.gz",
+      "source_sha256": "3f5b5b1d4e6d12807a95c50b6c88cb1d8af2c5eb5213f08bfe58f278eca2ed23",
+      "size_bytes": 281813,
+      "source_license_declared": "MIT + file LICENSE",
+      "notice_paths": [
+        "magrittr/LICENSE"
+      ],
+      "status": "version_matched_upstream_candidate_not_correspondence_verified"
+    },
+    {
+      "name": "MASS",
+      "version": "7.3-66",
+      "binary_sha256": "2abe66de8f442fdc0cd221bdb0e774ea17f56ff963dc0275bcfcd2add27ee3b5",
+      "source_candidate_url": "https://cran.r-project.org/src/contrib/MASS_7.3-66.tar.gz",
+      "source_sha256": "59c619c70bfca653f1c74aef880e69405daefd0134e716a1862ecc5334b4e155",
+      "size_bytes": 510345,
+      "source_license_declared": "GPL-2 | GPL-3",
+      "notice_paths": [
+        "MASS/LICENCE.note"
+      ],
+      "status": "version_matched_upstream_candidate_not_correspondence_verified"
+    },
+    {
+      "name": "Matrix",
+      "version": "1.7-6",
+      "binary_sha256": "a6caf93b993de359eab932fff8ac0c39d7e2f372b885458f0f98051a9be82237",
+      "source_candidate_url": "https://cran.r-project.org/src/contrib/Archive/Matrix/Matrix_1.7-6.tar.gz",
+      "source_sha256": "694239dbe47e659d6d39a49af95157f46bd94977c283df00c4e8a016601cf143",
+      "size_bytes": 2527103,
+      "source_license_declared": "GPL (>= 2) | file LICENCE",
+      "notice_paths": [
+        "Matrix/inst/doc/SuiteSparse/CAMD/Doc/License.txt",
+        "Matrix/inst/doc/SuiteSparse/LICENSE.txt",
+        "Matrix/inst/doc/SuiteSparse/CHOLMOD/SuiteSparse_metis/LICENSE.txt",
+        "Matrix/inst/doc/SuiteSparse/CHOLMOD/Doc/License.txt",
+        "Matrix/inst/doc/SuiteSparse/COLAMD/Doc/License.txt",
+        "Matrix/inst/doc/SuiteSparse/CCOLAMD/Doc/License.txt",
+        "Matrix/inst/doc/SuiteSparse/CXSparse/Doc/License.txt",
+        "Matrix/inst/doc/SuiteSparse/AMD/Doc/License.txt",
+        "Matrix/LICENCE"
+      ],
+      "status": "version_matched_upstream_candidate_not_correspondence_verified"
+    },
+    {
+      "name": "minqa",
+      "version": "1.2.8",
+      "binary_sha256": "717a589602cd8600369631ed65de78421b693df66ace2dc1af8ed99607ee4639",
+      "source_candidate_url": "https://cran.r-project.org/src/contrib/minqa_1.2.8.tar.gz",
+      "source_sha256": "5941e4b9b01978fc6d9fe24e6ca60cca66883fe9fa6ff3cbfa32aa1ac9db5467",
+      "size_bytes": 54644,
+      "source_license_declared": "GPL-2",
+      "notice_paths": [],
+      "status": "version_matched_upstream_candidate_not_correspondence_verified"
+    },
+    {
+      "name": "mnormt",
+      "version": "2.1.1",
+      "binary_sha256": "9b97007a9a397266dd66c3c2d53ca2985a6a0cb87bdbc041f6a148caf1e96842",
+      "source_candidate_url": "https://cran.r-project.org/src/contrib/Archive/mnormt/mnormt_2.1.1.tar.gz",
+      "source_sha256": "95fca70378af0afd5a388982ba5528f5b27e02157eeb9940a0a9762d11511308",
+      "size_bytes": 65806,
+      "source_license_declared": "GPL-2 | GPL-3",
+      "notice_paths": [
+        "mnormt/COPYING",
+        "mnormt/inst/notice-Genz"
+      ],
+      "status": "version_matched_upstream_candidate_not_correspondence_verified"
+    },
+    {
+      "name": "nlme",
+      "version": "3.1-171",
+      "binary_sha256": "367d4c9dc2fcff190a7762b0db9a1b694dc3199258934c0be7071449079c552d",
+      "source_candidate_url": "https://cran.r-project.org/src/contrib/Archive/nlme/nlme_3.1-171.tar.gz",
+      "source_sha256": "481dc8277dd0e0f2717ffb36edfb08141621470de173894fb1153464383ba0d3",
+      "size_bytes": 854224,
+      "source_license_declared": "GPL (>= 2)",
+      "notice_paths": [
+        "nlme/LICENSE.note"
+      ],
+      "status": "version_matched_upstream_candidate_not_correspondence_verified"
+    },
+    {
+      "name": "nloptr",
+      "version": "2.2.1.9000",
+      "binary_sha256": "ff7eef53f2ae539a878b12b54ab06f01345b0313297284185c579d4fdb30efa3",
+      "source_candidate_url": "https://github.com/astamm/nloptr/archive/5fd8ea7e4e93c71beea99fc125ee523e99cdf502.tar.gz",
+      "source_candidate_commit": "5fd8ea7e4e93c71beea99fc125ee523e99cdf502",
+      "source_sha256": "8e44a9affd819abf98f8e19ad2b494ae5daf7dc0ae2cc5125907c84b380427f5",
+      "size_bytes": 2239526,
+      "source_license_declared": "LGPL (>= 3)",
+      "notice_paths": [
+        "nloptr-5fd8ea7e4e93c71beea99fc125ee523e99cdf502/LICENSE.md"
+      ],
+      "status": "version_matched_upstream_candidate_not_correspondence_verified"
+    },
+    {
+      "name": "numDeriv",
+      "version": "2016.8-1.1",
+      "binary_sha256": "f5161c0658fcd60e45e70ffe83e2976b182128dcd5c9e4d0fb2a1466bf38a5c6",
+      "source_candidate_url": "https://cran.r-project.org/src/contrib/numDeriv_2016.8-1.1.tar.gz",
+      "source_sha256": "d8c4d19ff9aeb31b0c628bd4a16378e51c1c9a3813b525469a31fe89af00b345",
+      "size_bytes": 76053,
+      "source_license_declared": "GPL-2",
+      "notice_paths": [],
+      "status": "version_matched_upstream_candidate_not_correspondence_verified"
+    },
+    {
+      "name": "pbivnorm",
+      "version": "0.6.0",
+      "binary_sha256": "05e4aa4d8bfe45b872d877b554ff2481373a771f4ccd8320051d42c7a7099877",
+      "source_candidate_url": "https://cran.r-project.org/src/contrib/pbivnorm_0.6.0.tar.gz",
+      "source_sha256": "07c37d507cb8f8d2d9ae51a9a6d44dfbebd8a53e93c242c4378eaddfb1cc5f16",
+      "size_bytes": 8594,
+      "source_license_declared": "GPL (>= 2)",
+      "notice_paths": [],
+      "status": "version_matched_upstream_candidate_not_correspondence_verified"
+    },
+    {
+      "name": "pillar",
+      "version": "1.11.1",
+      "binary_sha256": "40c9fcfbfd39a0aa3e7ea784b73abcd7a0a1d4677628bb394ab0c56a0aad9be6",
+      "source_candidate_url": "https://cran.r-project.org/src/contrib/pillar_1.11.1.tar.gz",
+      "source_sha256": "056ce154238c9b5b8d5dcbcb52e1bc51d33870ce08c8a9ca9496478bd59f4653",
+      "size_bytes": 409508,
+      "source_license_declared": "MIT + file LICENSE",
+      "notice_paths": [
+        "pillar/LICENSE"
+      ],
+      "status": "version_matched_upstream_candidate_not_correspondence_verified"
+    },
+    {
+      "name": "pkgconfig",
+      "version": "2.0.3",
+      "binary_sha256": "fc97bdb16f209e9e79fc8e64234a1bb1263035f5f244ea8b748885b28e3c5d97",
+      "source_candidate_url": "https://cran.r-project.org/src/contrib/pkgconfig_2.0.3.tar.gz",
+      "source_sha256": "330fef440ffeb842a7dcfffc8303743f1feae83e8d6131078b5a44ff11bc3850",
+      "size_bytes": 6080,
+      "source_license_declared": "MIT + file LICENSE",
+      "notice_paths": [
+        "pkgconfig/LICENSE"
+      ],
+      "status": "version_matched_upstream_candidate_not_correspondence_verified"
+    },
+    {
+      "name": "psych",
+      "version": "2.6.9",
+      "binary_sha256": "086454f92febda2d911afc4b3f610c9d4cbd4b8617c81a8988694f363d72d5d2",
+      "source_candidate_url": "https://cran.r-project.org/src/contrib/psych_2.6.9.tar.gz",
+      "source_sha256": "81cfacc5254b139323275a35cf0238dbefd23783b6deb3f4e01a40b0f2b2147f",
+      "size_bytes": 1187983,
+      "source_license_declared": "GPL (>= 2)",
+      "notice_paths": [],
+      "status": "version_matched_upstream_candidate_not_correspondence_verified"
+    },
+    {
+      "name": "purrr",
+      "version": "1.2.2",
+      "binary_sha256": "bd87e3e08ace87d8d6be7a47f4d2620843f15beb2f6e54f28eb90b1bdbb731e0",
+      "source_candidate_url": "https://cran.r-project.org/src/contrib/Archive/purrr/purrr_1.2.2.tar.gz",
+      "source_sha256": "ac3bc0fc0e789510042522e6c4294336c71447be8f6921b5ef78b9a9fb86617d",
+      "size_bytes": 278508,
+      "source_license_declared": "MIT + file LICENSE",
+      "notice_paths": [
+        "purrr/LICENSE"
+      ],
+      "status": "version_matched_upstream_candidate_not_correspondence_verified"
+    },
+    {
+      "name": "quadprog",
+      "version": "1.5-8",
+      "binary_sha256": "083c85ecac583b8f287ca9b76bc559a1663f872d0cede3474c992e77c28a29b8",
+      "source_candidate_url": "https://cran.r-project.org/src/contrib/quadprog_1.5-8.tar.gz",
+      "source_sha256": "22128dd6b08d3516c44ff89276719ad4fe46b36b23fdd585274fa3a93e7a49cd",
+      "size_bytes": 36141,
+      "source_license_declared": "GPL (>= 2)",
+      "notice_paths": [],
+      "status": "version_matched_upstream_candidate_not_correspondence_verified"
+    },
+    {
+      "name": "R6",
+      "version": "2.6.1",
+      "binary_sha256": "134d30277b1c64afe9ae31a4a52857822bc21d32db46479eb3ea2f3a7397c8d6",
+      "source_candidate_url": "https://cran.r-project.org/src/contrib/R6_2.6.1.tar.gz",
+      "source_sha256": "59c6eba8b1b912eb7e104f65053235604be853425ee67c152ac4e86a1f2073b4",
+      "size_bytes": 64507,
+      "source_license_declared": "MIT + file LICENSE",
+      "notice_paths": [
+        "R6/LICENSE"
+      ],
+      "status": "version_matched_upstream_candidate_not_correspondence_verified"
+    },
+    {
+      "name": "rbibutils",
+      "version": "2.4.1",
+      "binary_sha256": "f9be998342d3075d87254c78c968a45ea018bbf9c7d7c9de8b57d4554f0f0143",
+      "source_candidate_url": "https://cran.r-project.org/src/contrib/rbibutils_2.4.1.tar.gz",
+      "source_sha256": "da313d920a0f35ffdf30a54929ba8904b2b5a0d7f11a519db8674148129c8f32",
+      "size_bytes": 1191704,
+      "source_license_declared": "GPL-2",
+      "notice_paths": [],
+      "status": "version_matched_upstream_candidate_not_correspondence_verified"
+    },
+    {
+      "name": "RColorBrewer",
+      "version": "1.1-3",
+      "binary_sha256": "cf5564fee1b54d547dd5656afbea17e34d48f74ef97b376e495dd4e223ecafc9",
+      "source_candidate_url": "https://cran.r-project.org/src/contrib/RColorBrewer_1.1-3.tar.gz",
+      "source_sha256": "4f42f5423c45688b39f492c7892d93f37b4541831c8ffb140364d2bd89031ac0",
+      "size_bytes": 11638,
+      "source_license_declared": "Apache License 2.0",
+      "notice_paths": [
+        "RColorBrewer/inst/COPYING"
+      ],
+      "status": "version_matched_upstream_candidate_not_correspondence_verified"
+    },
+    {
+      "name": "Rcpp",
+      "version": "1.1.2",
+      "binary_sha256": "87746dcb2b15bb70f944a9585287d5e2876fc7dcb120473d2cb27b9a2ed410b4",
+      "source_candidate_url": "https://cran.r-project.org/src/contrib/Rcpp_1.1.2.tar.gz",
+      "source_sha256": "2746cf2fb188e5f0a84dbf5c8f68915b54564ed33e5754572f174e7b32e7f4f3",
+      "size_bytes": 1892159,
+      "source_license_declared": "GPL (>= 2)",
+      "notice_paths": [],
+      "status": "version_matched_upstream_candidate_not_correspondence_verified"
+    },
+    {
+      "name": "Rdpack",
+      "version": "2.6.6",
+      "binary_sha256": "98a070922d7ffc9036152a73f8a0e5feb0915105b3384eb6f777eb2235f7baf0",
+      "source_candidate_url": "https://cran.r-project.org/src/contrib/Rdpack_2.6.6.tar.gz",
+      "source_sha256": "b4e19d22bd5a2ec79cdb08ba209e79c66ea16dbc2fd2e7db8bca46412651cbdb",
+      "size_bytes": 378731,
+      "source_license_declared": "GPL (>= 2)",
+      "notice_paths": [],
+      "status": "version_matched_upstream_candidate_not_correspondence_verified"
+    },
+    {
+      "name": "readr",
+      "version": "2.2.0",
+      "binary_sha256": "e865f2a383b658502f19fc7eedea7010676721dd4068a70c893984b2a5f94acf",
+      "source_candidate_url": "https://cran.r-project.org/src/contrib/readr_2.2.0.tar.gz",
+      "source_sha256": "8025d797c183e12ad5ebe4af891dbcb5a8e9bd53aa4765006eb25a07f9a9f473",
+      "size_bytes": 295630,
+      "source_license_declared": "MIT + file LICENSE",
+      "notice_paths": [
+        "readr/LICENSE"
+      ],
+      "status": "version_matched_upstream_candidate_not_correspondence_verified"
+    },
+    {
+      "name": "reformulas",
+      "version": "0.4.4",
+      "binary_sha256": "aec634511cc48030c90777fa5f04a1cb879a65f73a09f5f0d799fb9d907412dc",
+      "source_candidate_url": "https://cran.r-project.org/src/contrib/reformulas_0.4.4.tar.gz",
+      "source_sha256": "6a76d85eb4e19325aef87510180175f8cd7b5904a7075c89aff073765529e2f7",
+      "size_bytes": 85205,
+      "source_license_declared": "GPL-3",
+      "notice_paths": [],
+      "status": "version_matched_upstream_candidate_not_correspondence_verified"
+    },
+    {
+      "name": "rlang",
+      "version": "1.3.0",
+      "binary_sha256": "c5562dc07b5d3c62fb85ee856a670b83105ba7793c778a30c1d9512d914e208a",
+      "source_candidate_url": "https://cran.r-project.org/src/contrib/rlang_1.3.0.tar.gz",
+      "source_sha256": "80aa537d49e72265f443a15e8936128af583caa5e572086518b503cbf064279c",
+      "size_bytes": 784080,
+      "source_license_declared": "MIT + file LICENSE",
+      "notice_paths": [
+        "rlang/LICENSE.note",
+        "rlang/LICENSE"
+      ],
+      "status": "version_matched_upstream_candidate_not_correspondence_verified"
+    },
+    {
+      "name": "S7",
+      "version": "0.2.2",
+      "binary_sha256": "76b7d1dcbab977c592a2d951a07336f509243c34fa0d56f6c2c56f2b71c3aec4",
+      "source_candidate_url": "https://cran.r-project.org/src/contrib/Archive/S7/S7_0.2.2.tar.gz",
+      "source_sha256": "6f33245dde05b74265b1c4d379e034bc3a8923d41e7b52e6e75a75ce97d42af7",
+      "size_bytes": 184632,
+      "source_license_declared": "MIT + file LICENSE",
+      "notice_paths": [
+        "S7/LICENSE"
+      ],
+      "status": "version_matched_upstream_candidate_not_correspondence_verified"
+    },
+    {
+      "name": "scales",
+      "version": "1.4.0",
+      "binary_sha256": "1e3fd9c44c6bba3ea2911ee8a2ee9a8cf5a47013a2ca6db8862cb10a1512ba96",
+      "source_candidate_url": "https://cran.r-project.org/src/contrib/scales_1.4.0.tar.gz",
+      "source_sha256": "d55ef5f08c92652d7a95cfa27584024723ab17873f1b2577dd488cb7c883ceee",
+      "size_bytes": 328671,
+      "source_license_declared": "MIT + file LICENSE",
+      "notice_paths": [
+        "scales/LICENSE"
+      ],
+      "status": "version_matched_upstream_candidate_not_correspondence_verified"
+    },
+    {
+      "name": "stringi",
+      "version": "1.8.9",
+      "binary_sha256": "9dbaf879802701c962215cea056873187e4034ea8aa4d9c3309871c3fa190a1c",
+      "source_candidate_url": "https://cran.r-project.org/src/contrib/stringi_1.8.9.tar.gz",
+      "source_sha256": "427fcebd281d7ea850becce75e0807576dd394a723a814b2d487419b93275a33",
+      "size_bytes": 11907881,
+      "source_license_declared": "file LICENSE",
+      "notice_paths": [
+        "stringi/src/icu74/data/LICENSE",
+        "stringi/src/icu74/LICENSE",
+        "stringi/LICENSE"
+      ],
+      "status": "version_matched_upstream_candidate_not_correspondence_verified"
+    },
+    {
+      "name": "stringr",
+      "version": "1.6.0",
+      "binary_sha256": "be6e72ef1c8ddecbf44aa42a7ba7c7a333645e218ab57f92992a8a5b7a4030f3",
+      "source_candidate_url": "https://cran.r-project.org/src/contrib/stringr_1.6.0.tar.gz",
+      "source_sha256": "24f2fc5df980a7eb888659e22b9744d2316c558624015c7a7cd8c3ce3e370064",
+      "size_bytes": 195833,
+      "source_license_declared": "MIT + file LICENSE",
+      "notice_paths": [
+        "stringr/LICENSE"
+      ],
+      "status": "version_matched_upstream_candidate_not_correspondence_verified"
+    },
+    {
+      "name": "tibble",
+      "version": "3.3.1",
+      "binary_sha256": "b7f65a179045923b66d9e749aac9c9183b32eef1c4b1a7242eb889f07b948578",
+      "source_candidate_url": "https://cran.r-project.org/src/contrib/tibble_3.3.1.tar.gz",
+      "source_sha256": "fb309f8a1939021b237c7e85ff7ad6e8ff5acd57a6230d220a452094b492b28f",
+      "size_bytes": 557135,
+      "source_license_declared": "MIT + file LICENSE",
+      "notice_paths": [
+        "tibble/LICENSE"
+      ],
+      "status": "version_matched_upstream_candidate_not_correspondence_verified"
+    },
+    {
+      "name": "tidyr",
+      "version": "1.3.2",
+      "binary_sha256": "78ce1111b32640d981f9e5ff92095c7b3d21fb7ef1a39238fb1643f3359ace95",
+      "source_candidate_url": "https://cran.r-project.org/src/contrib/tidyr_1.3.2.tar.gz",
+      "source_sha256": "04c0e6daf0af682af73763a42c027d7171761cdbdbf9ff7a77a0e421343d665a",
+      "size_bytes": 809031,
+      "source_license_declared": "MIT + file LICENSE",
+      "notice_paths": [
+        "tidyr/LICENSE"
+      ],
+      "status": "version_matched_upstream_candidate_not_correspondence_verified"
+    },
+    {
+      "name": "tidyselect",
+      "version": "1.2.1",
+      "binary_sha256": "df3668720dcce42a097cdef7e92d344dfd069a913647cbc1c0fa19ed0704285b",
+      "source_candidate_url": "https://cran.r-project.org/src/contrib/tidyselect_1.2.1.tar.gz",
+      "source_sha256": "169e97ba0bbfbcdf4a80534322751f87a04370310c40e27f04aac6525d45903c",
+      "size_bytes": 103591,
+      "source_license_declared": "MIT + file LICENSE",
+      "notice_paths": [
+        "tidyselect/LICENSE"
+      ],
+      "status": "version_matched_upstream_candidate_not_correspondence_verified"
+    },
+    {
+      "name": "tzdb",
+      "version": "0.5.0",
+      "binary_sha256": "ad6d066b0a31948acc122f8c170f07cb7457c6293c9f8a9734251fddfc8ff93f",
+      "source_candidate_url": "https://cran.r-project.org/src/contrib/tzdb_0.5.0.tar.gz",
+      "source_sha256": "380d5237dbfa722fddb7d1d9ad8520a2b26331dbbb77d51850ded332fcf347db",
+      "size_bytes": 600718,
+      "source_license_declared": "MIT + file LICENSE",
+      "notice_paths": [
+        "tzdb/LICENSE.note",
+        "tzdb/LICENSE",
+        "tzdb/inst/tzdata/LICENSE"
+      ],
+      "status": "version_matched_upstream_candidate_not_correspondence_verified"
+    },
+    {
+      "name": "utf8",
+      "version": "1.2.6",
+      "binary_sha256": "51702a5960a8e85bca8a9064c37ec2f006f9f2655b1e8f35b7c6ef18362340c3",
+      "source_candidate_url": "https://cran.r-project.org/src/contrib/utf8_1.2.6.tar.gz",
+      "source_sha256": "4589f8b72291329e70b7f3a8c20f2feb4e7764eebad2e6976bc9a3eee7686ce9",
+      "size_bytes": 243856,
+      "source_license_declared": "Apache License (== 2.0) | file LICENSE",
+      "notice_paths": [
+        "utf8/src/utf8lite/tests/wcwidth9/LICENSE",
+        "utf8/src/utf8lite/LICENSE",
+        "utf8/src/utf8lite/LICENSE.Unicode",
+        "utf8/LICENSE"
+      ],
+      "status": "version_matched_upstream_candidate_not_correspondence_verified"
+    },
+    {
+      "name": "vctrs",
+      "version": "0.7.3",
+      "binary_sha256": "42cc19d325e7de2160490273d97099049f261e8b6c3e6736391d96e43923798d",
+      "source_candidate_url": "https://cran.r-project.org/src/contrib/Archive/vctrs/vctrs_0.7.3.tar.gz",
+      "source_sha256": "b45078413e06ac624dddb7221a3a43908b405c8abec09822cb86638d30b0435b",
+      "size_bytes": 1083213,
+      "source_license_declared": "MIT + file LICENSE",
+      "notice_paths": [
+        "vctrs/LICENSE.note",
+        "vctrs/LICENSE"
+      ],
+      "status": "version_matched_upstream_candidate_not_correspondence_verified"
+    },
+    {
+      "name": "viridisLite",
+      "version": "0.4.3",
+      "binary_sha256": "cbb327d9e0efe61bfa40ba89c9af3dc05fc5bd76ea69fc485ef3f64fe1785983",
+      "source_candidate_url": "https://cran.r-project.org/src/contrib/viridisLite_0.4.3.tar.gz",
+      "source_sha256": "433be9bde66234dc76301fb4ffbbc9fc74bab5c14f4548d8ef2fc0065e121ef5",
+      "size_bytes": 1269031,
+      "source_license_declared": "MIT + file LICENSE",
+      "notice_paths": [
+        "viridisLite/LICENSE"
+      ],
+      "status": "version_matched_upstream_candidate_not_correspondence_verified"
+    },
+    {
+      "name": "vroom",
+      "version": "1.7.1.9000",
+      "binary_sha256": "e012147ccabe8e1dbed5e56fe188e11d4aa23f8c4286fafe877b0af1c81ce177",
+      "source_candidate_url": "https://github.com/tidyverse/vroom/archive/56e0ce23bd40de8acc3daacc0e85924b7c18d766.tar.gz",
+      "source_candidate_commit": "56e0ce23bd40de8acc3daacc0e85924b7c18d766",
+      "source_sha256": "74db7f0a7c49de44c5f4e28017a0a1d1ff3a89bfe09e12846f63c288d4604401",
+      "size_bytes": 2691896,
+      "source_license_declared": "MIT + file LICENSE",
+      "notice_paths": [
+        "vroom-56e0ce23bd40de8acc3daacc0e85924b7c18d766/LICENSE",
+        "vroom-56e0ce23bd40de8acc3daacc0e85924b7c18d766/LICENSE.md",
+        "vroom-56e0ce23bd40de8acc3daacc0e85924b7c18d766/src/mio/LICENSE",
+        "vroom-56e0ce23bd40de8acc3daacc0e85924b7c18d766/src/mio/third_party/LICENSE.md",
+        "vroom-56e0ce23bd40de8acc3daacc0e85924b7c18d766/src/spdlog/LICENSE",
+        "vroom-56e0ce23bd40de8acc3daacc0e85924b7c18d766/src/spdlog/include/spdlog/fmt/bundled/LICENSE.rst"
+      ],
+      "status": "version_matched_upstream_candidate_not_correspondence_verified"
+    },
+    {
+      "name": "withr",
+      "version": "3.0.3",
+      "binary_sha256": "65530833ac1e34d41a8e991aab69713aae1a24500af11257b637256af7cc2195",
+      "source_candidate_url": "https://cran.r-project.org/src/contrib/withr_3.0.3.tar.gz",
+      "source_sha256": "d86c6454164fc85678bfc85e2a6cce42f7461d45fa9a87de71f376e7956c991e",
+      "size_bytes": 103968,
+      "source_license_declared": "MIT + file LICENSE",
+      "notice_paths": [
+        "withr/LICENSE"
+      ],
+      "status": "version_matched_upstream_candidate_not_correspondence_verified"
+    }
+  ],
+  "core": [
+    {
+      "archive": "R-4.6.0.tar.gz",
+      "url": "https://cran.r-project.org/src/base/R-4/R-4.6.0.tar.gz",
+      "sha256": "b8dc9b4543660c7b596b87938df532394350360976527d344228ee0ed12e45ec",
+      "size_bytes": 40916004,
+      "status": "upstream_candidate_not_correspondence_verified"
+    },
+    {
+      "archive": "webr-0.6.1-source.tar.gz",
+      "url": "https://github.com/r-wasm/webr/archive/refs/tags/v0.6.1.tar.gz",
+      "sha256": "1a83e4444a3caf98a316b2daf6c269ccb79e19eed5af33eb148ea61b79f7c9b6",
+      "size_bytes": 1075414,
+      "status": "upstream_candidate_not_correspondence_verified"
+    }
+  ],
+  "limitations": [
+    "Archives are upstream candidates, not proof of exact webR build source.",
+    "Review r-wasm toolchain, patches, build recipes, native libraries, and all license texts before distribution."
+  ]
+}
