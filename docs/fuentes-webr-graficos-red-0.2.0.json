@@ -1,0 +1,127 @@
+{
+  "mode": "webr",
+  "rows": [
+    {
+      "name": "cairo",
+      "version": "1.14.12",
+      "url": "https://cairographics.org/releases/cairo-1.14.12.tar.xz",
+      "recipe_role": "optional graphics",
+      "archive": "cairo-1.14.12.tar.xz",
+      "sha256": "8c90f00c500b2299c0a323dd9beead2a00353752b2092ead558139bd67f7bf16",
+      "bytes": 36251896,
+      "notice_paths": [
+        "cairo-1.14.12/COPYING-MPL-1.1",
+        "cairo-1.14.12/test/COPYING",
+        "cairo-1.14.12/COPYING-LGPL-2.1",
+        "cairo-1.14.12/COPYING",
+        "cairo-1.14.12/util/cairo-script/COPYING",
+        "cairo-1.14.12/util/COPYING",
+        "cairo-1.14.12/util/cairo-trace/COPYING-GPL-3",
+        "cairo-1.14.12/util/cairo-trace/COPYING",
+        "cairo-1.14.12/perf/COPYING"
+      ],
+      "status": "candidate_recovered"
+    },
+    {
+      "name": "pixman",
+      "version": "0.38.4",
+      "url": "https://cairographics.org/releases/pixman-0.38.4.tar.gz",
+      "recipe_role": "optional graphics",
+      "archive": "pixman-0.38.4.tar.gz",
+      "sha256": "da66d6fd6e40aee70f7bd02e4f8f76fc3f006ec879d346bae6a723025cfbdde7",
+      "bytes": 897926,
+      "notice_paths": [
+        "pixman-0.38.4/COPYING"
+      ],
+      "status": "candidate_recovered"
+    },
+    {
+      "name": "fontconfig",
+      "version": "2.15.0",
+      "url": "https://www.freedesktop.org/software/fontconfig/release/fontconfig-2.15.0.tar.xz",
+      "recipe_role": "optional graphics",
+      "archive": "fontconfig-2.15.0.tar.xz",
+      "sha256": "63a0658d0e06e0fa886106452b58ef04f21f58202ea02a94c39de0d3335d7c0e",
+      "bytes": 1447820,
+      "notice_paths": [
+        "fontconfig-2.15.0/COPYING"
+      ],
+      "status": "candidate_recovered"
+    },
+    {
+      "name": "glib",
+      "version": "2.56.4",
+      "url": "https://download.gnome.org/sources/glib/2.56/glib-2.56.4.tar.xz",
+      "recipe_role": "optional graphics",
+      "archive": "glib-2.56.4.tar.xz",
+      "sha256": "27f703d125efb07f8a743666b580df0b4095c59fc8750e8890132c91d437504c",
+      "bytes": 7029768,
+      "notice_paths": [
+        "glib-2.56.4/glib/pcre/COPYING",
+        "glib-2.56.4/gmodule/COPYING",
+        "glib-2.56.4/docs/reference/COPYING",
+        "glib-2.56.4/COPYING"
+      ],
+      "status": "candidate_recovered"
+    },
+    {
+      "name": "pango",
+      "version": "1.40.14",
+      "url": "https://download.gnome.org/sources/pango/1.40/pango-1.40.14.tar.xz",
+      "recipe_role": "optional graphics",
+      "archive": "pango-1.40.14.tar.xz",
+      "sha256": "90af1beaa7bf9e4c52db29ec251ec4fd0a8f2cc185d521ad1f88d01b3a6a17e3",
+      "bytes": 858388,
+      "notice_paths": [
+        "pango-1.40.14/COPYING"
+      ],
+      "status": "candidate_recovered"
+    },
+    {
+      "name": "curl",
+      "version": "8.14.1",
+      "url": "https://curl.se/download/curl-8.14.1.tar.gz",
+      "recipe_role": "optional network",
+      "archive": "curl-8.14.1.tar.gz",
+      "sha256": "6766ada7101d292b42b8b15681120acd68effa4a9660935853cf6d61f0d984d4",
+      "bytes": 4250332,
+      "notice_paths": [
+        "curl-8.14.1/COPYING"
+      ],
+      "status": "candidate_recovered"
+    },
+    {
+      "name": "openssl",
+      "version": "3.5.1",
+      "url": "https://github.com/openssl/openssl/archive/refs/tags/openssl-3.5.1.tar.gz",
+      "recipe_role": "optional network",
+      "archive": "openssl-3.5.1.tar.gz",
+      "sha256": "24e3a8a1e832e29255b55d06fcc473b9f56e60555b504bf4422ca64a0d0c1426",
+      "bytes": 53338138,
+      "notice_paths": [
+        "openssl-openssl-3.5.1/LICENSE.txt",
+        "openssl-openssl-3.5.1/external/perl/Text-Template-1.56/LICENSE",
+        "openssl-openssl-3.5.1/util/perl/OpenSSL/copyright.pm"
+      ],
+      "status": "candidate_recovered"
+    },
+    {
+      "name": "nghttp2",
+      "version": "1.65.0",
+      "url": "https://github.com/nghttp2/nghttp2/releases/download/v1.65.0/nghttp2-1.65.0.tar.gz",
+      "recipe_role": "optional network",
+      "archive": "nghttp2-1.65.0.tar.gz",
+      "sha256": "8ca4f2a77ba7aac20aca3e3517a2c96cfcf7c6b064ab7d4a0809e7e4e9eb9914",
+      "bytes": 2538524,
+      "notice_paths": [
+        "nghttp2-1.65.0/tests/munit/COPYING",
+        "nghttp2-1.65.0/doc/_exts/rubydomain/LICENSE.rubydomain",
+        "nghttp2-1.65.0/third-party/mruby/LICENSE",
+        "nghttp2-1.65.0/third-party/mruby/mrbgems/mruby-set/LICENSE",
+        "nghttp2-1.65.0/COPYING"
+      ],
+      "status": "candidate_recovered"
+    }
+  ],
+  "limitation": "Version-matched upstream candidates only; no proof of exact build input or corresponding source."
+}
