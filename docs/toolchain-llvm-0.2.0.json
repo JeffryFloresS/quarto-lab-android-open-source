@@ -46,5 +46,23 @@
   "ndk_release_tag": "r27-beta1",
   "ndk_release_declared_version": "27.0.11718014-beta1",
   "ndk_release_url": "https://github.com/android/ndk/releases/tag/r27-beta1",
-  "limitation": "El número de compilación de la nota ELF no es el mismo que el que declara la publicación r27-beta1. La revisión LLVM y _LIBCPP_VERSION coinciden con evidencias del APK, pero no acreditan el toolchain exacto, opciones, libcxxabi/libunwind efectivamente enlazados ni fuente correspondiente completa. La recuperación del tarball está pendiente."
+  "limitation": "El número de compilación de la nota ELF no es el mismo que el que declara la publicación r27-beta1. La revisión LLVM y _LIBCPP_VERSION coinciden con evidencias del APK, pero no acreditan el toolchain exacto, opciones, libcxxabi/libunwind efectivamente enlazados ni fuente correspondiente completa. La recuperación del tarball está pendiente.",
+  "recovery": {
+    "codeload_first_run": {
+      "id": 50230966434,
+      "status": "failure",
+      "reason": "Explicit root directory not accepted by validator"
+    },
+    "codeload_second_run": {
+      "id": 50231348759,
+      "status": "failure",
+      "reason": "libcxx/LICENSE.TXT Git blob hash mismatch; no verified archive"
+    },
+    "git_retry": {
+      "id": 50231816349,
+      "status": "in_progress",
+      "commit": "f9ff509cc4939268b3e0541febda42bc937b74bd",
+      "reason": "Fetch pinned commit, verify tree and selected raw blobs; verify archive again"
+    }
+  }
 }

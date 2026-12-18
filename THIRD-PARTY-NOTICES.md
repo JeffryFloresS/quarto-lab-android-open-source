@@ -83,3 +83,7 @@ El [cotejo tipográfico](docs/tipografias-apk-0.2.0.json) inspecciona APK y ZIP 
 
 [Registro candidato LLVM](docs/toolchain-llvm-0.2.0.json): se localizó el commit oficial d8003a456d14a3deb8054cdaa529ffbf02d9b262, indicado en .comment de libc++_shared.so, cuyo __config declara _LIBCPP_VERSION 180000, coincidente con versión de Chaquopy. Se conservan textos de licencia de libcxx, libcxxabi, libunwind y LLVM de esa revisión como candidatos. La publicación oficial NDK r27-beta1 declara 27.0.11718014-beta1, mientras el ELF registra build 11883388; no equiparar esas revisiones de toolchain. Recuperación del archivo candidato LLVM iniciada en CI privada, no prueba fuente correspondiente completa. libgfortran y los parches de toolchain siguen pendientes.
 
+
+### Seguimiento de recuperación LLVM
+
+La primera ejecución privada 50230966434 rechazó la entrada explícita de directorio raíz del tar; corregido y probado. La segunda 50231348759 detectó una discrepancia de blob Git en libcxx/LICENSE.TXT: no se acepta ese tar como fuente verificada. El blob oficial se comprobó independientemente mediante respuesta base64 de GitHub y git hash-object. Se inicia recuperación por Git en 50231816349, que exige commit, árbol, cinco blobs y archivo final coincidentes. Tres pruebas locales pasan, incluida recuperación Git de un repositorio fixture. Se preservan los archivos de licencia oficiales candidatos desde respuestas base64, no textos normalizados. La fuente LLVM completa todavía no está acreditada.
