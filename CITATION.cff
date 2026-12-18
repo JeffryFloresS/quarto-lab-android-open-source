@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Si utiliza o mejora este software, cite el proyecto original y conserve los avisos de licencia."
+title: "Quarto Lab Android"
+type: software
+authors:
+  - family-names: "Flores Salgado"
+    given-names: "Jeffry Joel"
+version: "0.2.0"
+date-released: "2026-12-17"
+url: "https://estadigrafa-ucr.onrender.com/apk/"
+license: MIT

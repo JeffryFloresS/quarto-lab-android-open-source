@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#1C1F24" />
+  <title>Quarto Lab</title>
+</head>
+<body>
+  <header class="top">
+    <button id="back" title="Volver">←</button>
+    <span id="title" class="title"></span>
+    <span id="st-py" class="kstat">Py</span>
+    <span id="st-r" class="kstat">R</span>
+    <button id="save" title="Guardar">Guardar</button>
+    <button id="more" title="Más">⋮</button>
+    <div id="menu" class="menu" hidden>
+      <button data-act="export-qmd">Exportar .qmd</button>
+      <button data-act="export-ipynb">Exportar .ipynb</button>
+      <button data-act="export-html">Exportar HTML</button>
+      <button data-act="fm">Editar encabezado YAML</button>
+      <button data-act="clear">Limpiar salidas</button>
+      <button data-act="reset">Reiniciar Python y R</button>
+    </div>
+  </header>
+  <main id="cells"></main>
+  <div id="ribbon" class="ribbon"></div>
+  <footer class="bottom">
+    <button id="add-md">+ Texto</button>
+    <button id="add-py">+ Python</button>
+    <button id="add-r">+ R</button>
+    <button id="runall" class="primary">▶ Todo</button>
+  </footer>
+  <dialog id="snipdlg">
+    <input id="snipq" placeholder="Buscar snippet…" />
+    <ul id="sniplist"></ul>
+    <form method="dialog"><button>Cerrar</button></form>
+  </dialog>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,88 @@
+---
+title: "Matemáticas con la cinta de opciones"
+---
+
+# Cómo usar la cinta
+
+Toca dos veces una celda de texto para editarla: abajo aparece la **cinta de opciones** con las pestañas *Inicio*, *Insertar*, *Ecuación*, *Símbolos*, *Mat. avanzada* y *Teoremas*. Las plantillas dejan campos resaltados; pasa de uno a otro con **⇥** (o la tecla Tab). Con **✓** terminas la edición.
+
+Formato: **negrita**, *cursiva*, [subrayado]{.underline}, ~~tachado~~, ==resaltado==, H~2~O, x^2^ y [color]{style="color:#e5534b"}.
+
+# Definiciones y teoremas
+
+::: {#def-limite}
+## Límite
+Sea $f$ definida cerca de $a$. Decimos que $\lim_{x\to a} f(x) = L$ si
+$$
+\begin{aligned}
+&\forall \varepsilon > 0,\ \exists \delta > 0 : \\
+&0 < \abs{x - a} < \delta \implies \abs{f(x) - L} < \varepsilon
+\end{aligned}
+$$ {#eq-limite}
+:::
+
+::: {#thm-tfc}
+## Teorema fundamental del cálculo
+Si $f$ es continua en $[a,b]$ y $F' = f$, entonces
+$$
+\int_a^b f(x)\,\dd x = F(b) - F(a)
+$$ {#eq-tfc}
+:::
+
+::: {.proof}
+Se sigue del teorema del valor medio aplicado en cada subintervalo de una partición.
+:::
+
+La @def-limite usa la condición @eq-limite, y el @thm-tfc se resume en @eq-tfc.
+
+# Álgebra lineal
+
+$$
+\left\{
+\begin{alignedat}{3}
+2x &{}+{}& 3y &{}={}& 5 \\
+x &{}-{}& y &{}={}& 1
+\end{alignedat}
+\right.
+\qquad\Longleftrightarrow\qquad
+\begin{bmatrix} 2 & 3 \\ 1 & -1 \end{bmatrix}
+\begin{bmatrix} x \\ y \end{bmatrix}
+=
+\begin{bmatrix} 5 \\ 1 \end{bmatrix}
+$$
+
+$$
+\det A = \begin{vmatrix} a & b \\ c & d \end{vmatrix} = ad - bc,
+\qquad
+A^{-1} = \frac{1}{\det A}\begin{pmatrix} d & -b \\ -c & a \end{pmatrix}
+$$
+
+# Probabilidad y estadística
+
+Si $X_1,\dots,X_n \iid \Normal(\mu,\sigma^2)$, entonces
+$$
+\bar X \sim \Normal\!\left(\mu, \frac{\sigma^2}{n}\right),
+\qquad
+\frac{\bar X - \mu}{S/\sqrt n} \sim t_{n-1}.
+$$ {#eq-t}
+
+| Estadístico | Distribución | Uso |
+|:---|:---:|:---|
+| $Z$ | $\Normal(0,1)$ | $\sigma$ conocida |
+| $T$ | $t_{n-1}$ | $\sigma$ desconocida |
+| $\chi^2$ | $\chi^2_{n-1}$ | varianza |
+
+: Estadísticos de prueba usuales
+
+::: {.callout-tip}
+## Consejo
+En la pestaña *Ecuación* está el **Editor visual**: escribes la fórmula con un teclado matemático y se guarda como LaTeX.
+:::
+
+- [x] Ecuaciones numeradas y referencias cruzadas
+- [x] Teoremas, definiciones y demostraciones
+- [ ] Tu próximo apunte
+
+Una nota al pie[^1].
+
+[^1]: Todo se dibuja sin conexión con KaTeX.

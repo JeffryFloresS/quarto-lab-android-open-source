@@ -1,0 +1,62 @@
+---
+title: "Laboratorio de paquetes descargables"
+---
+
+# Preparación
+
+En Ajustes → Catálogo de paquetes, instala mpmath y SymPy y descarga moments, nortest y pracma. Reabre este cuaderno para cargar los paquetes R. Una vez descargados, prueba las celdas sin conexión. Si un paquete no está disponible, no sigas hasta revisar su estado.
+
+## Python: precisión y matemáticas simbólicas
+
+```{python}
+import mpmath as mp
+mp.mp.dps = 35
+print(mp.sqrt(2))
+```
+
+```{python}
+import sympy as sp
+x = sp.symbols("x")
+print(sp.diff(x**3 + 2*x, x))
+print(sp.integrate(x**2, (x, 0, 2)))
+assert sp.integrate(x**2, (x, 0, 2)) == sp.Rational(8, 3)
+```
+
+## R: asimetría
+
+Anticipa el signo de la asimetría en una muestra que incluye un valor extremo. Compara una muestra simétrica con otra que tenga cola a la derecha.
+
+```{r}
+library(moments)
+simetrica <- c(-2,-1,0,1,2)
+asimetrica <- c(0,0,1,1,8)
+c(simetrica = skewness(simetrica), derecha = skewness(asimetrica))
+stopifnot(abs(skewness(simetrica)) < 1e-10, skewness(asimetrica) > 0)
+```
+
+## R: normalidad
+
+La prueba de Anderson–Darling contrasta la normalidad. Utilizamos datos didácticos; no rechazar la hipótesis nula no demuestra que la población sea normal.
+
+```{r}
+library(nortest)
+datos <- c(-2,-1,0,0.2,1,2,3,4)
+ad.test(datos)
+```
+
+## R: integración numérica
+
+La regla trapezoidal integra exactamente una función afín. Verifica el área bajo la recta y = x entre 0 y 2.
+
+```{r}
+library(pracma)
+area <- trapz(0:2,c(0,1,2))
+print(area)
+stopifnot(abs(area-2)<1e-10)
+```
+
+## Reflexión
+
+¿Qué cambiaría al aplicar la regla trapezoidal a una función cuadrática? Compara con el resultado simbólico de SymPy, 8/3. Explica la diferencia entre resultado exacto y aproximación numérica.
+
+Recursos: [Catálogo didáctico](https://estadigrafa-ucr.onrender.com/recursos/) · [Descargas de Quarto Lab](https://estadigrafa-ucr.onrender.com/apk/).

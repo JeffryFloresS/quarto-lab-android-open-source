@@ -1,0 +1,50 @@
+---
+title: "Prueba integrada: Python, R y distribución normal"
+format: html
+---
+
+# Objetivo
+
+Comprueba sin conexión que ambos motores calculan la misma probabilidad y pueden intercambiar datos. Ejecuta las celdas en orden. No contiene datos personales.
+
+```{python}
+from statistics import NormalDist
+import math
+import pandas as pd
+import qlab
+p = NormalDist(170, 6).cdf(176) - NormalDist(170, 6).cdf(164)
+assert abs(p - 0.6826894921370859) < 1e-12
+print("Python:", p)
+qlab.share(pd.DataFrame({"x": [164, 170, 176]}), "prueba_307_py")
+```
+
+```{r}
+p <- pnorm(176, 170, 6) - pnorm(164, 170, 6)
+stopifnot(abs(p - 0.6826894921370859) < 1e-12)
+print(p)
+d <- qlab_get("prueba_307_py")
+stopifnot(identical(as.numeric(d$x), c(164, 170, 176)))
+qlab_share(data.frame(z = (d$x - 170)/6), "prueba_307_r")
+```
+
+```{python}
+d = pd.read_csv("prueba_307_r.csv")
+assert d["z"].tolist() == [-1, 0, 1]
+import matplotlib.pyplot as plt
+plt.plot([164,170,176], d["z"], "o-")
+plt.xlabel("x")
+plt.ylabel("z")
+plt.grid()
+plt.show()
+print("Intercambio Python-R-Python correcto")
+```
+
+```{r}
+library(ggplot2)
+ggplot(data.frame(x=c(164,170,176),z=c(-1,0,1)),aes(x,z)) +
+  geom_point() + geom_line() + labs(x="x",y="z")
+```
+
+# Interpretación
+
+La probabilidad de estar a una desviación estándar de la media es aproximadamente 68,27 %. Explica por qué los valores z son −1, 0 y 1. Exporta el cuaderno a QMD e IPYNB, vuelve a importarlos y comprueba que los motores de cada celda se conservan.

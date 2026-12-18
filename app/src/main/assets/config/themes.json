@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "themes": [
+    {
+      "id": "ucr-dark", "name": "UCR Oscuro", "mode": "dark",
+      "palette": { "background": "#121417", "surface": "#1C1F24", "primary": "#4FA3E0", "onPrimary": "#0B1E2D",
+                   "onSurface": "#E6E8EB", "muted": "#8A9099", "border": "#2A2F36", "error": "#EF6B6B" },
+      "typography": { "uiFont": "system-ui", "codeFont": "monospace", "baseSizeSp": 15, "codeSizeSp": 13, "lineHeight": 1.5 },
+      "cells": {
+        "markdown": { "background": "transparent", "borderRadiusDp": 8 },
+        "code": { "background": "#181B20", "borderColor": "#2A2F36", "accentByEngine": { "python": "#F2C14E", "r": "#4FA3E0" } },
+        "output": { "background": "#15171B", "maxHeightDp": 480 }
+      },
+      "syntax": { "keyword": "#C792EA", "string": "#C3E88D", "number": "#F78C6C", "comment": "#6A737D", "function": "#82AAFF" }
+    },
+    {
+      "id": "papel", "name": "Papel (claro)", "mode": "light",
+      "palette": { "background": "#FAFAF7", "surface": "#FFFFFF", "primary": "#1F5FA8", "onPrimary": "#FFFFFF",
+                   "onSurface": "#1D2125", "muted": "#6B7280", "border": "#E3E3DC", "error": "#B3261E" },
+      "typography": { "uiFont": "system-ui", "codeFont": "monospace", "baseSizeSp": 15, "codeSizeSp": 13, "lineHeight": 1.55 },
+      "cells": {
+        "markdown": { "background": "transparent", "borderRadiusDp": 8 },
+        "code": { "background": "#F3F4F1", "borderColor": "#E3E3DC", "accentByEngine": { "python": "#C9971C", "r": "#1F5FA8" } },
+        "output": { "background": "#FFFFFF", "maxHeightDp": 480 }
+      },
+      "syntax": { "keyword": "#8E44AD", "string": "#2E7D32", "number": "#C2410C", "comment": "#8A8F98", "function": "#1F5FA8" }
+    },
+    {
+      "id": "solarizado", "name": "Solarizado oscuro", "mode": "dark",
+      "palette": { "background": "#002B36", "surface": "#073642", "primary": "#2AA198", "onPrimary": "#002B36",
+                   "onSurface": "#EEE8D5", "muted": "#839496", "border": "#0E4A57", "error": "#DC322F" },
+      "typography": { "uiFont": "system-ui", "codeFont": "monospace", "baseSizeSp": 15, "codeSizeSp": 13, "lineHeight": 1.5 },
+      "cells": {
+        "markdown": { "background": "transparent", "borderRadiusDp": 6 },
+        "code": { "background": "#04313C", "borderColor": "#0E4A57", "accentByEngine": { "python": "#B58900", "r": "#268BD2" } },
+        "output": { "background": "#002B36", "maxHeightDp": 480 }
+      },
+      "syntax": { "keyword": "#859900", "string": "#2AA198", "number": "#D33682", "comment": "#586E75", "function": "#268BD2" }
+    },
+    {
+      "id": "alto-contraste", "name": "Alto contraste", "mode": "dark",
+      "palette": { "background": "#000000", "surface": "#0A0A0A", "primary": "#FFD400", "onPrimary": "#000000",
+                   "onSurface": "#FFFFFF", "muted": "#BDBDBD", "border": "#FFFFFF", "error": "#FF5252" },
+      "typography": { "uiFont": "system-ui", "codeFont": "monospace", "baseSizeSp": 17, "codeSizeSp": 15, "lineHeight": 1.6 },
+      "cells": {
+        "markdown": { "background": "transparent", "borderRadiusDp": 0 },
+        "code": { "background": "#000000", "borderColor": "#FFFFFF", "accentByEngine": { "python": "#FFD400", "r": "#00E5FF" } },
+        "output": { "background": "#000000", "maxHeightDp": 600 }
+      },
+      "syntax": { "keyword": "#FF80FF", "string": "#7CFF7C", "number": "#FFB74D", "comment": "#9E9E9E", "function": "#80D8FF" }
+    }
+  ]
+}

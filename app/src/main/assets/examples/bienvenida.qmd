@@ -1,0 +1,61 @@
+---
+title: "Bienvenida a Quarto Lab"
+author: "Jeffry"
+format: html
+---
+
+# Bienvenida
+
+Este cuaderno corre **100 % offline**: Python (Chaquopy) y R (webR) viven dentro de la app.
+
+- Toca ▶ en una celda (o *Shift+Enter* con teclado) para ejecutarla.
+- Toca dos veces un texto para editarlo. Las fórmulas usan KaTeX: $\hat{\beta} = (X^\top X)^{-1}X^\top y$.
+- Escribe un atajo como `!lm`, `!gg` o `!ttest` dentro de una celda para insertar un snippet.
+
+$$
+t = \frac{\bar{x}_1 - \bar{x}_2}{\sqrt{\frac{s_1^2}{n_1} + \frac{s_2^2}{n_2}}}
+$$
+
+## Python
+
+```{python}
+import numpy as np
+import pandas as pd
+from scipy import stats
+
+rng = np.random.default_rng(2026)
+df = pd.DataFrame({
+    "grupo": np.repeat(["A", "B"], 30),
+    "puntaje": np.concatenate([rng.normal(70, 8, 30), rng.normal(75, 8, 30)]),
+})
+stats.ttest_ind(df.puntaje[df.grupo == "A"], df.puntaje[df.grupo == "B"], equal_var=False)
+```
+
+```{python}
+import matplotlib.pyplot as plt
+fig, ax = plt.subplots(figsize=(6, 3.5))
+df.boxplot(column="puntaje", by="grupo", ax=ax)
+ax.set_title("Puntaje por grupo"); fig.suptitle("")
+plt.show()
+```
+
+Comparte los datos con R (se guardan en la carpeta *Datos*):
+
+```{python}
+import qlab
+qlab.share(df, "puntajes")
+```
+
+## R
+
+```{r}
+datos <- qlab_get("puntajes")
+t.test(puntaje ~ grupo, data = datos)
+```
+
+```{r}
+library(ggplot2)
+ggplot(datos, aes(grupo, puntaje, fill = grupo)) +
+  geom_boxplot(alpha = 0.7) +
+  theme_minimal()
+```

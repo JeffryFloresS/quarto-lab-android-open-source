@@ -1,0 +1,12 @@
+# Paquetes R que se empaquetan offline en el APK (una línea por paquete).
+# Las dependencias se resuelven solas. Después de editar: python3 scripts/fetch_r_packages.py
+ggplot2
+dplyr
+tidyr
+readr
+tibble
+MASS
+Matrix
+lme4
+psych
+lavaan

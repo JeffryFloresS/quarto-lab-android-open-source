@@ -1,0 +1,30 @@
+# Android / Gradle
+.gradle/
+build/
+app/build/
+local.properties
+.idea/
+*.iml
+captures/
+.externalNativeBuild/
+.cxx/
+*.keystore
+*.jks
+# Web
+web/node_modules/
+# Generados por scripts (se descargan/compilan en CI o con scripts/setup.sh)
+app/src/main/assets/web/app/
+app/src/main/assets/web/webr/
+app/src/main/assets/web/webr-repo/
+web/public/mathlive-fonts/
+
+# Material confidencial y datos locales
+.env
+.env.*
+!.env.example
+*.pem
+*.p12
+*.pfx
+*.apk
+*.aab
+*.log

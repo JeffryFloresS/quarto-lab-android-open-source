@@ -1,0 +1,33 @@
+{
+  "rSeries": "4.6",
+  "webR": "0.6.1",
+  "packages": [
+    {
+      "name": "moments",
+      "version": "0.14.1",
+      "size": 42801,
+      "sha256": "80c0d8e6a322c4b7899e97ea62d6fedbd92c178094f5b702363733ca12e9df35",
+      "index": "Package: moments\nVersion: 0.14.1\nLicense: GPL (>= 2)\nMD5sum: e979d9f8697d428323847317afe176a6\nBuilt: R 4.6.0; ; 2026-05-13 14:51:28 UTC; unix\nFile: moments_0.14.1.tgz",
+      "description": "Asimetría y curtosis",
+      "example": "moments::skewness(c(1,2,3))"
+    },
+    {
+      "name": "nortest",
+      "version": "1.0-4",
+      "size": 31345,
+      "sha256": "12499387c15e0ff0774e990a5bbcb510a00545c67a60c6481fbd18aae8c65c36",
+      "index": "Package: nortest\nVersion: 1.0-4\nImports: stats\nLicense: GPL (>= 2)\nMD5sum: 923cfaf2043feac14199175096bca61b\nBuilt: R 4.6.0; ; 2026-05-13 16:58:19 UTC; unix\nFile: nortest_1.0-4.tgz",
+      "description": "Pruebas de normalidad",
+      "example": "nortest::ad.test(c(-2,-1,0,0.2,1,2,3,4))"
+    },
+    {
+      "name": "pracma",
+      "version": "2.4.6",
+      "size": 1199555,
+      "sha256": "4821ad201decc6a0f6b280e40da1814f4ae98aa64b2495663e6de354a752e0a1",
+      "index": "Package: pracma\nVersion: 2.4.6\nDepends: R (>= 3.1.0)\nImports: graphics, grDevices, stats, utils\nSuggests: NlcOptim, quadprog\nLicense: GPL (>= 3)\nMD5sum: 6b9df862c987cf392f251016b7cc8722\nBuilt: R 4.6.0; ; 2026-05-13 20:24:48 UTC; unix\nFile: pracma_2.4.6.tgz",
+      "description": "Métodos numéricos y álgebra",
+      "example": "pracma::trapz(0:2, c(0,1,2))"
+    }
+  ]
+}
