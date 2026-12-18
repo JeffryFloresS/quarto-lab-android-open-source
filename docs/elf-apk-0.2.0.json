@@ -1,0 +1,6491 @@
+{
+  "schema": 1,
+  "apk_sha256": "51afadabc67ed7bb15ff2c881db8c03e0c79c3d4ddef1d20fe620cd83f794384",
+  "elf_count": 285,
+  "architecture_counts": {
+    "AArch64": 285
+  },
+  "ndk_note_counts": {
+    "r27d": 91,
+    "r27b": 5,
+    "r27-beta1": 1,
+    "r22b": 180,
+    "r18b": 4,
+    "r25c": 1,
+    "r27c": 3
+  },
+  "version_string_candidates": {
+    "OpenSSL": [
+      "OpenSSL 3.5.9 29 Sep 2026"
+    ],
+    "CPython": [
+      "3.10.22"
+    ],
+    "SQLite": [
+      "3.53.4"
+    ]
+  },
+  "needed_packaged_candidates": {
+    "libc++_shared.so": {
+      "references": 26,
+      "providers": [
+        {
+          "container": "assets/chaquopy/requirements-common.imy",
+          "path": "chaquopy/lib/libc++_shared.so"
+        }
+      ]
+    },
+    "libcrypto_python.so": {
+      "references": 4,
+      "providers": [
+        {
+          "container": "APK",
+          "path": "lib/arm64-v8a/libcrypto_python.so"
+        }
+      ]
+    },
+    "libfreetype.so": {
+      "references": 3,
+      "providers": [
+        {
+          "container": "assets/chaquopy/requirements-common.imy",
+          "path": "chaquopy/lib/libfreetype.so"
+        }
+      ]
+    },
+    "libgfortran.so.3": {
+      "references": 34,
+      "providers": [
+        {
+          "container": "assets/chaquopy/requirements-common.imy",
+          "path": "chaquopy/lib/libgfortran.so.3"
+        }
+      ]
+    },
+    "libjpeg_chaquopy.so": {
+      "references": 1,
+      "providers": [
+        {
+          "container": "assets/chaquopy/requirements-common.imy",
+          "path": "chaquopy/lib/libjpeg_chaquopy.so"
+        }
+      ]
+    },
+    "libopenblas.so": {
+      "references": 28,
+      "providers": [
+        {
+          "container": "assets/chaquopy/requirements-common.imy",
+          "path": "chaquopy/lib/libopenblas.so"
+        }
+      ]
+    },
+    "libpython3.10.so": {
+      "references": 271,
+      "providers": [
+        {
+          "container": "APK",
+          "path": "lib/arm64-v8a/libpython3.10.so"
+        }
+      ]
+    },
+    "libsqlite3_python.so": {
+      "references": 2,
+      "providers": [
+        {
+          "container": "APK",
+          "path": "lib/arm64-v8a/libsqlite3_python.so"
+        }
+      ]
+    },
+    "libssl_python.so": {
+      "references": 3,
+      "providers": [
+        {
+          "container": "APK",
+          "path": "lib/arm64-v8a/libssl_python.so"
+        }
+      ]
+    }
+  },
+  "needed_without_packaged_provider": {
+    "libandroid.so": 1,
+    "libc.so": 285,
+    "libdl.so": 285,
+    "liblog.so": 1,
+    "libm.so": 285,
+    "libz.so": 6
+  },
+  "records": [
+    {
+      "container": "APK",
+      "path": "assets/chaquopy/bootstrap-native/arm64-v8a/_bz2.cpython-310.so",
+      "bytes": 82792,
+      "sha256": "00efae065ae467427045cd6b34a5821e7534e0b06c561606d9a98a267aaaa951",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "decd5df403d45ecfeb2b96ab5869895ff6787137",
+      "android_note": {
+        "api_level": 24,
+        "ndk_revision": "r27d",
+        "ndk_build": "13750724"
+      }
+    },
+    {
+      "container": "APK",
+      "path": "assets/chaquopy/bootstrap-native/arm64-v8a/_ctypes.cpython-310.so",
+      "bytes": 218392,
+      "sha256": "d6e1e45d5579380764b3c5b2bec99b30edf2f7988176c2831cedb5fec1f1799c",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libdl.so",
+        "libpython3.10.so",
+        "libc.so"
+      ],
+      "build_id": "e6da70011191c64f147fb7c220e6186f83ebd823",
+      "android_note": {
+        "api_level": 24,
+        "ndk_revision": "r27d",
+        "ndk_build": "13750724"
+      }
+    },
+    {
+      "container": "APK",
+      "path": "assets/chaquopy/bootstrap-native/arm64-v8a/_datetime.cpython-310.so",
+      "bytes": 105680,
+      "sha256": "c0a0add8b529db3a506f2678bf5cc4be358e84b522931f3780637b86e508fc17",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "6be764049a4412838f23d5d6d108a07eea9c24b1",
+      "android_note": {
+        "api_level": 24,
+        "ndk_revision": "r27d",
+        "ndk_build": "13750724"
+      }
+    },
+    {
+      "container": "APK",
+      "path": "assets/chaquopy/bootstrap-native/arm64-v8a/_lzma.cpython-310.so",
+      "bytes": 242672,
+      "sha256": "28b9ab6e80056a3286452db8645fd0802c48552156c7ac039d8ede33e60273da",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "b52f7f989c3437f4381b488c81b94d04eddaca7a",
+      "android_note": {
+        "api_level": 24,
+        "ndk_revision": "r27d",
+        "ndk_build": "13750724"
+      }
+    },
+    {
+      "container": "APK",
+      "path": "assets/chaquopy/bootstrap-native/arm64-v8a/_random.cpython-310.so",
+      "bytes": 14392,
+      "sha256": "e45b6fbb986bd986c7d4d6de03d467f01ee78d6c1d74fe92f32a8c8bdc99b437",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "04800f3afe22ae8c89b8412257d03e300061f6a6",
+      "android_note": {
+        "api_level": 24,
+        "ndk_revision": "r27d",
+        "ndk_build": "13750724"
+      }
+    },
+    {
+      "container": "APK",
+      "path": "assets/chaquopy/bootstrap-native/arm64-v8a/_sha512.cpython-310.so",
+      "bytes": 22880,
+      "sha256": "a525c0ff080bc4928a9a27e065dfd4d08ee5df01c596ff09f904abfb1885502c",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "f1925ed40fd4f1e0acadd214581656c28f65d9a9",
+      "android_note": {
+        "api_level": 24,
+        "ndk_revision": "r27d",
+        "ndk_build": "13750724"
+      }
+    },
+    {
+      "container": "APK",
+      "path": "assets/chaquopy/bootstrap-native/arm64-v8a/_struct.cpython-310.so",
+      "bytes": 46664,
+      "sha256": "228fa035afca66923ce3c376fdc4e31594b5b608ce6adc460b2c99ef32bdae57",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "8a7b19be50614324ef84e13ac2f835f74e290687",
+      "android_note": {
+        "api_level": 24,
+        "ndk_revision": "r27d",
+        "ndk_build": "13750724"
+      }
+    },
+    {
+      "container": "APK",
+      "path": "assets/chaquopy/bootstrap-native/arm64-v8a/binascii.cpython-310.so",
+      "bytes": 27600,
+      "sha256": "719476a5265a768c3234827d42f3d6ef5268f4ba4098406eca812d35759ef62d",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libz.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "172f0f8bfe783b267b8f893c36adb6d386a81f84",
+      "android_note": {
+        "api_level": 24,
+        "ndk_revision": "r27d",
+        "ndk_build": "13750724"
+      }
+    },
+    {
+      "container": "APK",
+      "path": "assets/chaquopy/bootstrap-native/arm64-v8a/java/chaquopy.so",
+      "bytes": 763640,
+      "sha256": "16b2376bc6973cbdc96b00920ba5b9b731444f13693b899e5c3b973c2144e322",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": "chaquopy-3.10.so",
+      "needed": [
+        "libpython3.10.so",
+        "libdl.so",
+        "libandroid.so",
+        "libm.so",
+        "libc.so"
+      ],
+      "build_id": "9ada6c82085301c471acb60f0627d2483ef42b7b",
+      "android_note": {
+        "api_level": 24,
+        "ndk_revision": "r27d",
+        "ndk_build": "13750724"
+      }
+    },
+    {
+      "container": "APK",
+      "path": "assets/chaquopy/bootstrap-native/arm64-v8a/math.cpython-310.so",
+      "bytes": 55968,
+      "sha256": "b6772170ded622f56ceb452c08f98498ea9e757c69faa9f41858c3c16584c30a",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "d406fd72f5a1227e811a1a39592a4e0725bea00a",
+      "android_note": {
+        "api_level": 24,
+        "ndk_revision": "r27d",
+        "ndk_build": "13750724"
+      }
+    },
+    {
+      "container": "APK",
+      "path": "assets/chaquopy/bootstrap-native/arm64-v8a/mmap.cpython-310.so",
+      "bytes": 25520,
+      "sha256": "cea9bc90b4c47451fb4e47a8589ba528a701609abb8bd18709f92de587ecdbb1",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "bbaae95f615bb93ae3c52f03ffc8c47345578c98",
+      "android_note": {
+        "api_level": 24,
+        "ndk_revision": "r27d",
+        "ndk_build": "13750724"
+      }
+    },
+    {
+      "container": "APK",
+      "path": "assets/chaquopy/bootstrap-native/arm64-v8a/zlib.cpython-310.so",
+      "bytes": 37632,
+      "sha256": "191be830df35502cb7f9eb2fe116e2c9266dfdc6673181d11b42416fe4c7bd08",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libz.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "85cf3859bf8c0e46f9b8a7ced597c1ce8bc63c81",
+      "android_note": {
+        "api_level": 24,
+        "ndk_revision": "r27d",
+        "ndk_build": "13750724"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "PIL/_imaging.so",
+      "bytes": 482968,
+      "sha256": "1b5355f5528e4c027b9c2cb45cf444bd9061e7a73e07d8310c4b14bfb4b73137",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libjpeg_chaquopy.so",
+        "libz.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "9b21f297d1db309a8042f3f72ccd5931613995e3",
+      "android_note": {
+        "api_level": 24,
+        "ndk_revision": "r27b",
+        "ndk_build": "12297006"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "PIL/_imagingft.so",
+      "bytes": 30520,
+      "sha256": "21dc3e6ff9915742937f9a9044cca8179e1a0ec95eedc00b718cf61042dd3b0c",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libfreetype.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "96af0be936819de3a1f50284c002e2073103c1a5",
+      "android_note": {
+        "api_level": 24,
+        "ndk_revision": "r27b",
+        "ndk_build": "12297006"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "PIL/_imagingmath.so",
+      "bytes": 22736,
+      "sha256": "2410961bc3103b56018f2512409cec4c80c670dbf131a3c6fc2e152ad63a73fa",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "f2b6b03b409e8083d72a253f3767e451cc85f25a",
+      "android_note": {
+        "api_level": 24,
+        "ndk_revision": "r27b",
+        "ndk_build": "12297006"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "PIL/_imagingmorph.so",
+      "bytes": 7800,
+      "sha256": "feaf48a8f0b82e510ddc43cd90cc9b7150a926d8f4f242d55c73fa9d8c7c8971",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "7882474f5033618867e328a14d941d57bc836af7",
+      "android_note": {
+        "api_level": 24,
+        "ndk_revision": "r27b",
+        "ndk_build": "12297006"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "PIL/_imagingtk.so",
+      "bytes": 10232,
+      "sha256": "f23870ac7b4a6cea2045d61df05aae5b17a7ea8c7e80f6284f0eb704a9b500fd",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "b28c468c9c44f9b28e791acbdec5d18150719278",
+      "android_note": {
+        "api_level": 24,
+        "ndk_revision": "r27b",
+        "ndk_build": "12297006"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "chaquopy/lib/libc++_shared.so",
+      "bytes": 1292904,
+      "sha256": "3e852764502d06e0cf1080d532ae7c608b7649d946a3a9d7e84e3d4b7d683214",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": "libc++_shared.so",
+      "needed": [
+        "libc.so",
+        "libm.so",
+        "libdl.so"
+      ],
+      "build_id": "6783a7f3a0d9c67c55a74cadc441ed55aaa493da",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r27-beta1",
+        "ndk_build": "11883388"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "chaquopy/lib/libfreetype.so",
+      "bytes": 834864,
+      "sha256": "8301778e995a698b9273cd0a95d4e884fd30be6802b55a246cbf60ae09216172",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": "libfreetype.so",
+      "needed": [
+        "libm.so",
+        "libz.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "9580d3ae6d753d71fb534cbc4e3f0b7ae45f3d82",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "chaquopy/lib/libgfortran.so.3",
+      "bytes": 1522520,
+      "sha256": "0635578987b63fd3f0ddc7f3dbd9429871e00f30e846bf876ca901a96150a835",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": "libgfortran.so.3",
+      "needed": [
+        "libm.so",
+        "libc.so",
+        "libdl.so"
+      ],
+      "build_id": null,
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r18b",
+        "ndk_build": "5063045"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "chaquopy/lib/libjpeg_chaquopy.so",
+      "bytes": 483520,
+      "sha256": "d2f3b50ac7f4a7019de5b0a7394e2f7f1fe7335f56c285f9550e64333597b193",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": "libjpeg_chaquopy.so",
+      "needed": [
+        "libm.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": null,
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r18b",
+        "ndk_build": "5063045"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "chaquopy/lib/libopenblas.so",
+      "bytes": 8766736,
+      "sha256": "be49fe77c73570783535cba4e0f41703e4587c65ab4b9553e39bf53d2a20774c",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": "libopenblas.so",
+      "needed": [
+        "libm.so",
+        "libgfortran.so.3",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": null,
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r18b",
+        "ndk_build": "5063045"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "chaquopy/lib/libpng16.so",
+      "bytes": 320416,
+      "sha256": "853d66dca3892fadd9d901ff9cbac07e8e8da129879504612a64acb05e9fad6d",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": "libpng16.so",
+      "needed": [
+        "libm.so",
+        "libz.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": null,
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r18b",
+        "ndk_build": "5063045"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "contourpy/_contourpy.so",
+      "bytes": 541544,
+      "sha256": "098d989923fed29cca8e8c8402ec3b3b1451e401e5664db279b8dbb7fcd94a81",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libc++_shared.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "cba3b40fc641e87efe0ba9221cc76260532bd0d8",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "kiwisolver/_cext.so",
+      "bytes": 187704,
+      "sha256": "aec49ed39754725ccbf158bf244a31f85dc1a6ba485df079a08371fd122144f2",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libc++_shared.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "3de8ad5adf7aee24c0a0abe2054968c5e48890c4",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "matplotlib/_c_internal_utils.so",
+      "bytes": 7496,
+      "sha256": "4082c6a48f2f6c676ac76a22aecc3edeca2167e6e4684d450496e0aa4e0811fc",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "7f320adb91bc5e9389e96fa82c39e7a9bd83ad1f",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "matplotlib/_image.so",
+      "bytes": 134864,
+      "sha256": "385e805ddb02926195ba96d1918bbf3389e20889fdaa1ac1d43b17cf21fac623",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libc++_shared.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "830a59ea9a2f6900655197a8c681b96d3a39054f",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "matplotlib/_path.so",
+      "bytes": 136032,
+      "sha256": "f918d2d48495a09e6b8c22fc44d95610a6714939a502b83b1b9540baa0e2f191",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libc++_shared.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "deb2f71df244c19ffcba18fc037be26fdfc18b32",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "matplotlib/_qhull.so",
+      "bytes": 411520,
+      "sha256": "e7c8d33607dfa13cf45b7d69ea26d249dd9abeebd638be65bf0f9f5a431b01a6",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libc++_shared.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "62f223af54be93201ace9b8ff13241a66ec359e6",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "matplotlib/_tri.so",
+      "bytes": 80848,
+      "sha256": "8abf77bb77010218d85f78fcfd268d70bd746e0f586e2d5a854f6b6ac56e1aa7",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libc++_shared.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "7cf05020f8a3054b11393cbbd1cf47f8dad1da79",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "matplotlib/_ttconv.so",
+      "bytes": 68680,
+      "sha256": "575750092995d7879e879807e6ebb3930e4cf224c1b26504c6c985b23dd04d8d",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libc++_shared.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "41ae9ef280239c49fc777f012a193e993f203369",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "matplotlib/backends/_backend_agg.so",
+      "bytes": 192160,
+      "sha256": "1125716aa5a0a3ed84763f5e3387ee4d8f3d9eb93b6ffec0dc7b7f636ffe7082",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libfreetype.so",
+        "libc++_shared.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "e8dd652598bdccb8552100ffef83c94e739c8dfc",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "matplotlib/backends/_tkagg.so",
+      "bytes": 8912,
+      "sha256": "67664585e67e0be720ba2e77b645312f333e21e0aa99ab79dcec4a95c69b8689",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc++_shared.so",
+        "libc.so"
+      ],
+      "build_id": "cb95f84b84af9e398eb5324a2eb23a31b8710487",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "matplotlib/ft2font.so",
+      "bytes": 111184,
+      "sha256": "c3e75f2bcd4f54fb2dfabc814e862654f8cdb9036b29b9db8b76575480401cf8",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libfreetype.so",
+        "libc++_shared.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "2c9ca1ca0d61a600d696e18bf3585ecb59dc3b66",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "numpy/core/_multiarray_tests.so",
+      "bytes": 139360,
+      "sha256": "7665156b758cef6b1f43444cb0210ca9a93e6201ad310e053f8d17b496d372e4",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "555547bc713685e251b98c06af82a4f4b1369f48",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "numpy/core/_multiarray_umath.so",
+      "bytes": 2993352,
+      "sha256": "40d3bfaa64faacdebf3ee17aa4cb9132fa4213c9a92ad30e6902c4ff7e865d86",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libopenblas.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "2c0fa95ebad01523b91d4373d342328b3f541598",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "numpy/core/_operand_flag_tests.so",
+      "bytes": 7264,
+      "sha256": "7b96ba49e6d5cb1890a6349912ad1e0764e938bee6ccb461933ac439f655bf96",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "0e00e13fdddaea6ba88bb2b241f3f2b8d33d7c7e",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "numpy/core/_rational_tests.so",
+      "bytes": 39648,
+      "sha256": "323a57b53273267d9af1e670aebd92ebb3ab0e1361d29097e3d66a5c145932f5",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "93a92b31a7aeec4559ea08eb4dd93aa481387cfd",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "numpy/core/_simd.so",
+      "bytes": 249600,
+      "sha256": "cc1be8ec68366b8a0d0ab032716e065258a46b6888aab9a5fc6e5d7456e254d7",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "0e06cf84c97c847e3d6fd79dfe933a4820eb0b0e",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "numpy/core/_struct_ufunc_tests.so",
+      "bytes": 8104,
+      "sha256": "84540b655c14029847ae47d9f7e81ddfad7d057e35d825418c4302d1ed3c062b",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "c76139d5dcff15bc8b1253eb26a605edfbdfaf3e",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "numpy/core/_umath_tests.so",
+      "bytes": 28744,
+      "sha256": "0710805b1354405f381d5b48a7074c0c9ba1c8b6c154828b6a550749eaa5c69c",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "708cde66842770a643666cd7a9651e96ca90955c",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "numpy/fft/_pocketfft_internal.so",
+      "bytes": 61224,
+      "sha256": "95e9e338448af436341c42793a8e23a9266749d46c94f1e56394cf90c36534e6",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "f6f2fb35a0f194d15aa6152796aa388597bb3d4e",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "numpy/linalg/_umath_linalg.so",
+      "bytes": 165184,
+      "sha256": "a38e32f47bae8dd34db0692ae33051aa29cd6e91eb664104b52e6ab12b62ffd4",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libopenblas.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "82bc4202682257d96c0e81b149c494411e05e4b9",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "numpy/linalg/lapack_lite.so",
+      "bytes": 13368,
+      "sha256": "35a618d6a6a5c9a4946071e01b35e5828f5d91e76c28095f3c6e9a3fe85bf160",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libopenblas.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "8e0748a9ea1d60f1b6d1898595d6fcaf9df6f52b",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "numpy/random/_bounded_integers.so",
+      "bytes": 322896,
+      "sha256": "e3004a88df3dae76cf3544b4310fd99d720a4b41a7bd4a380133c4e781cb5a1e",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "171dfb2bd7541877bcb13346037940bc58efe021",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "numpy/random/_common.so",
+      "bytes": 206696,
+      "sha256": "b9c42107265a904c33b0627a4805a21b56de06b880ba023afad9fd0f7a57ad99",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "be4e860f195a3bca4b7fb6a7fe35a81245002ba9",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "numpy/random/_generator.so",
+      "bytes": 767272,
+      "sha256": "fdc1eab4f5b1c422482b62bd7a12e20545dd1f2dc66a1c663df5382e0aace571",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "5697547c7054975ef5f33f700a73b8241985aed0",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "numpy/random/_mt19937.so",
+      "bytes": 78368,
+      "sha256": "0d989021b1e1de700f2da1da68a46ab88e89b0024f441263ac8b98f714a44478",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "df2631c66bef054e447fcadb9226f4154f2065a3",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "numpy/random/_pcg64.so",
+      "bytes": 82472,
+      "sha256": "fe05e907f1a2e74e80307e2cc0777f3d8e7031206fd751887a744cb39a52ba99",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "84f5b2295dec2a25201970cc96a0187cfc37c5e3",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "numpy/random/_philox.so",
+      "bytes": 66296,
+      "sha256": "438df6894f74fe1acacefeb08941ee7401c00c3c57dde5e7c321ac33b50c1a63",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "b385c10f95424c4fac28c55fd7b6a3d351190cb8",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "numpy/random/_sfc64.so",
+      "bytes": 44488,
+      "sha256": "e3207d134e9f729a4002a205c4918e591b90bf21da1f0333e417ce40d320a64c",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "feaf52dd9debc0a9114c9db39c418ef0adbe0159",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "numpy/random/bit_generator.so",
+      "bytes": 162080,
+      "sha256": "ee3184b3ed7a0fb27ab94c320293ee009b7c1e5e809b700d1e3469e72a55c6da",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "308e7f9f6a6faa1d22bdd1123e88390868a0f2c1",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "numpy/random/mtrand.so",
+      "bytes": 659488,
+      "sha256": "3612964acaa0e5ca7b9a7ffa3a7695d1d8d3bbf6b4ebfa95071bfd8583a1d63b",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "817d19b872fab08a92e75ee6ff853fd9e4cc762f",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "pandas/_libs/algos.so",
+      "bytes": 1692184,
+      "sha256": "f1582577e46a7614d4ee9a29129cab2ed09126e0be9e1932b73e1a399da157b0",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "cbe36e67d5f3c76b992ee61233bab79ac8abecb4",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "pandas/_libs/arrays.so",
+      "bytes": 75224,
+      "sha256": "cd78d35af58dc1853a63bdba88a0e01bea36ee689bfff2136bb0805937f8441a",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "7856123cbce797f5cef33ad84b2fcf98dae94096",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "pandas/_libs/groupby.so",
+      "bytes": 1601288,
+      "sha256": "d3ce8c3af70e56282f1eb93c36890e991108b0a623a6b92e73ccfba5b60a8330",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "055ed3966f78dc4d59eab3674d7f4207b51000d9",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "pandas/_libs/hashing.so",
+      "bytes": 136488,
+      "sha256": "092f592c7c6dc1ff6a9c495ff5ce7cc70d4d18c4879b7a650111ae97832787c9",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "4e5f8177c040795ca2795479aa3d074c57c076cc",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "pandas/_libs/hashtable.so",
+      "bytes": 1288808,
+      "sha256": "4ce12b2f32bce33ba624b4b01034aade9d81f5d9db222d0ef45a8e1678f5615a",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "4a9ef2f8a79db6778d656fe261f23cbe84b2d12a",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "pandas/_libs/index.so",
+      "bytes": 488064,
+      "sha256": "0b51746d744b114210143474b079b08d97b33cb2b763ed0f971271c0ce1ec3c6",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "ecab81e0a820de4157ddab0a214dc7e407f141b4",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "pandas/_libs/indexing.so",
+      "bytes": 37144,
+      "sha256": "2688ebf8f458cd2eb6212d0a783211973e23512023606217821cbca45e088010",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "fbc9af0728751f1af77d70818c6cc314035ff104",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "pandas/_libs/internals.so",
+      "bytes": 270344,
+      "sha256": "0a4a6a92170c7d1e92958b5b310a4e6e4cfd73285f8731bd5d7e38dda8f5275d",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "2ff61d10c8ecb69d1fb754bb16620fe76ac14468",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "pandas/_libs/interval.so",
+      "bytes": 1005768,
+      "sha256": "2d22f021c177ce68e1932264cb2d5c87d404d19f4801843075f3268f940de218",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "881e8960a431c224b211fb8c30dc1459d3928b15",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "pandas/_libs/join.so",
+      "bytes": 1930136,
+      "sha256": "a1f81159de1ab96b8d13caf2d2993618d0cb1e173d23bfac8779cec4c8503ff2",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "8f8bd48f938b14cea40d4dc8bd616a900df5759d",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "pandas/_libs/json.so",
+      "bytes": 80072,
+      "sha256": "770caa3b77a495a005a9a8bc18359ed5098b1873fdda79a443f24d8cdd18b7c9",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "e6ca9adb57adca9ee2560bcafbae921fbc115b1a",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "pandas/_libs/lib.so",
+      "bytes": 544280,
+      "sha256": "f5d2bdcac3c0771456bdf29ce447a8798635da3b78919f950b2fd010acf61e02",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "41e167201642cd269f0ffca6fbe83ea1a08fe60b",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "pandas/_libs/missing.so",
+      "bytes": 180896,
+      "sha256": "4229f5291b797a6629a01ff74a94e080bbf3780dfdbd82d3eae8586b13da3002",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "a83a4abb199cce92980892350338d202396e7c82",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "pandas/_libs/ops.so",
+      "bytes": 182552,
+      "sha256": "d2bb36ad5bccc623194ce82485e1a0312c57ae29d587d7344d7a22f25f0f2e51",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "137ed39d4a0462d7f135625e842908f083d3e502",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "pandas/_libs/ops_dispatch.so",
+      "bytes": 46912,
+      "sha256": "e9bce11a0bc3ddfd6b31085f372f03505a1012d79430b5837d502aa7c9f888cd",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "1661be184b9e1903b54a44fae965aa1f5f24126e",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "pandas/_libs/parsers.so",
+      "bytes": 420704,
+      "sha256": "45f503f1f02278fbfa9eda4d84071fd8bbc00c27341634d04d8e522f47be659d",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "94089a0e149c539f0402262784f04e3807840d37",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "pandas/_libs/properties.so",
+      "bytes": 50624,
+      "sha256": "a4fb48484fbe9a2ea22bb7138706a5f66a5d701f1d5ee931605f71296db414c7",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "58258c9c211fff5b5176ead8228e5bbe5705b010",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "pandas/_libs/reduction.so",
+      "bytes": 27904,
+      "sha256": "a1dd21c31b209afd24fe2dabccb89204e7b959b132fe82d34efe630e40037fa6",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "2795f266c45089db735bc6a4679397717798fe4c",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "pandas/_libs/reshape.so",
+      "bytes": 202376,
+      "sha256": "c8d1a897a3620a115400ecfb31e310c52ec51aa0b29473bdf9e64aad82bb706e",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "3640573d320b6268f29d8e7147481a7858a42470",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "pandas/_libs/sparse.so",
+      "bytes": 676472,
+      "sha256": "5804b3564831ad57152cdc100d43c0392dc6f0baffba7b6085bd72251f8d283d",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "510e7e37f27eb762973e17643836e19b8b856121",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "pandas/_libs/testing.so",
+      "bytes": 70336,
+      "sha256": "7179c0a182829f3aabd7d4b8d06022c710f05dc08abd38e8f8e9052ee5573e8f",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "1e3a035b085d5061d307601ff3d3395089547a31",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "pandas/_libs/tslib.so",
+      "bytes": 256296,
+      "sha256": "45f22f9a94b7afea3db33e61884835436dbfe2e2d81ce6da29fb6645ff9cf743",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "a884c262212c41a7417ceec9d39fd89559024185",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "pandas/_libs/tslibs/base.so",
+      "bytes": 32832,
+      "sha256": "7d2e4159e639b1724b30001c9d51e90b44c521f05a98a6b44f303ae5a5e47e36",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "83c6a1ee8320ef66b0ed8f3c10986fc6f153d5f3",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "pandas/_libs/tslibs/ccalendar.so",
+      "bytes": 47888,
+      "sha256": "3f3373f36e5c11fa2827ce583d502932eb4a31518511a623e690b6590dca5218",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "5b0983f961f0f246a8910b866b1621d91d15ace2",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "pandas/_libs/tslibs/conversion.so",
+      "bytes": 192136,
+      "sha256": "d359d1424946004541b9cd6dba4928e5e1daa54264814fada4c44c5d849d7058",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "918bad5eee4fd24d60ad4beb5ec5d98467d6d9a7",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "pandas/_libs/tslibs/dtypes.so",
+      "bytes": 122120,
+      "sha256": "f6b4c273782765d693a4e724a95fed342251ab6228d8f8cbcb862cdc6c1c79c7",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "599fc976daa9ea6f6c1a2a2a394fe699756d419a",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "pandas/_libs/tslibs/fields.so",
+      "bytes": 251576,
+      "sha256": "2c5207333cdde1637e267d21baa0283a90df38970d100219588ada68669cd96c",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "7f6480efbb0dd8b318771b49c255832ed988661e",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "pandas/_libs/tslibs/nattype.so",
+      "bytes": 209904,
+      "sha256": "ff74e453cc2d89e6c5ca0927bf6cf20fe415cd09706497b58cb324e66914159c",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "2abff3ec9e38cdbfc053511a030bed4f39ef69ec",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "pandas/_libs/tslibs/np_datetime.so",
+      "bytes": 110104,
+      "sha256": "b60aa40cdc93374a996075f22d3b498c01cdf74e63b62314b221c7c12dbeee96",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "8415ee619ad98fa9d1d1295c153658c77462ed18",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "pandas/_libs/tslibs/offsets.so",
+      "bytes": 807560,
+      "sha256": "bb274f783de987b91d1eb258291944e75798562488412d389565dd869e7a9f51",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "5adf5c93163aff0e9a662dd8dd7aab505493da82",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "pandas/_libs/tslibs/parsing.so",
+      "bytes": 372640,
+      "sha256": "35b2358761a2a7ed086ab5ca381b683352c4296e9bb409ba9378dd8666eda741",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "598056f6fb815c94b15e5faf000a714fdb304b2c",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "pandas/_libs/tslibs/period.so",
+      "bytes": 351664,
+      "sha256": "e7fcdcb73c2ffec6a0b6ae369ca717171fb31d18a2c3c2699a6d7282bea7febe",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "0f27a80c9154e02f9c4f7c67644fec933932a4d1",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "pandas/_libs/tslibs/strptime.so",
+      "bytes": 231984,
+      "sha256": "389805577790b1fb83f65881f206ca9b7714b5fc3e0e4bb4d5dc2d616cd2f08f",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "e1d674afefb3c67a5107743229673dd27fe26aae",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "pandas/_libs/tslibs/timedeltas.so",
+      "bytes": 434640,
+      "sha256": "8a1e0f7bdf9360a8959c096f9987ca5fe53b8e9137ec247bd09d8114b1a0c61b",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "b783cdba237fdc0e84203250db7e53b0f3576101",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "pandas/_libs/tslibs/timestamps.so",
+      "bytes": 508312,
+      "sha256": "ce15ec680d7da07aceb91ef2b1cefb7ab1431b61a9542af4a2a4dd49e9243c36",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "61226ac13657825776c441ee358cc4d110d6d1bd",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "pandas/_libs/tslibs/timezones.so",
+      "bytes": 203392,
+      "sha256": "818094e110b9fcf913f0134c11ee92815237cafb854e5d32b7bc73b7607a5f69",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "eae5c4b9515b773a7f07b1eda0b99aff982e084e",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "pandas/_libs/tslibs/tzconversion.so",
+      "bytes": 230792,
+      "sha256": "a0d0a591615bb197abad6473eab2a264a8ceb2965271e4bf89b423704f815b9e",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "36fbf2af35a0c18e25f76484b1ef7fdbb3a58e56",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "pandas/_libs/tslibs/vectorized.so",
+      "bytes": 172680,
+      "sha256": "61f4fd0bc3013186bbb1f0674ece85bb85ed982188f8753874f207cac4cd180f",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "e316002dc09efc238b8130b11323063f698b630d",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "pandas/_libs/window/aggregations.so",
+      "bytes": 314776,
+      "sha256": "8dba6a04654cb3973d951c123da285251a3a2d56b59c9924c7b1778d856cd148",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libc++_shared.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "f6f11857ac98f846e2157264d3db9a34a30802a4",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "pandas/_libs/window/indexers.so",
+      "bytes": 130712,
+      "sha256": "a838fcf5b191f7363c45b483f8d073c882651507903330ab265674862b918151",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "0bae3be9b5a62a027dce058c111ed6b418abef88",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "pandas/_libs/writers.so",
+      "bytes": 164000,
+      "sha256": "551be32a1cbd5b5523e4455f51d0d7b00b766498ed1cd612ecd5de2cd9f142af",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "91ab9b4b7c3c16be81b5c70039a600d21927a695",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "pandas/io/sas/_sas.so",
+      "bytes": 159840,
+      "sha256": "2c5d8d37fe7ac6c90b5b690626e5d368680fc405d9856dcbe85aad6e8caa8152",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "fbd67d0b5df454445441985f3e1cfcafde468e57",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "scipy/_lib/_ccallback_c.so",
+      "bytes": 60064,
+      "sha256": "38da5f74dee61af051ffe87cb7c6d09e8bba7e8af7fe841a028aef9346d7aa50",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "572b0f3c83cc9af0356dd0ed2cb6621739006e42",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "scipy/_lib/_fpumode.so",
+      "bytes": 4656,
+      "sha256": "ee6cafbe46fd4faedcee81ae59c58d519c2d572594850934e19f3e94b5bafe3c",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "f4e46cbeba0d9490ac2ce42b7bb9a578d989abc3",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "scipy/_lib/_test_ccallback.so",
+      "bytes": 12808,
+      "sha256": "06c67be31f8474fb078beb8a837e5e305ae41dd05aa17e276cf00d4becb20e80",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "7e072ca695b8ed117bf28d094df2520717327410",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "scipy/_lib/_test_deprecation_call.so",
+      "bytes": 15912,
+      "sha256": "55c777e21343376f9e5fc7399056c75333544cb2ec389e4ab489db662fb8ed1b",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "79b24753b3b0f055d2c009ffcc7546498caa08b6",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "scipy/_lib/_test_deprecation_def.so",
+      "bytes": 17704,
+      "sha256": "cf90f806f104ce6153813df2c30fcbba18c37884599e4d8483c39fc5984207e2",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "5df4b5fdf16abb1e8212e601a920fdb25a04f38d",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "scipy/_lib/_uarray/_uarray.so",
+      "bytes": 96952,
+      "sha256": "010ee4996124c811a03c7826305adaa3be4c0a4fdb39c4a36a623bdd02bb6049",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libc++_shared.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "bcfc05467d51d79a7435808e807fc9a07e3dcf29",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "scipy/_lib/messagestream.so",
+      "bytes": 34992,
+      "sha256": "c60a0a5a93f7dfd3bf00b64a1ce2f8c49b7715f02ccbb7dd0dabaa08f44d3d03",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "69e1143c333d27919d18774110cdd9b92419f961",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "scipy/cluster/_hierarchy.so",
+      "bytes": 271792,
+      "sha256": "1308fc024cdd78aac31059e73eadb16dd606857247c81d5bbec32e292dc53b02",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "6e70dd60d5c1b01f0774373eb055690373927f39",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "scipy/cluster/_optimal_leaf_ordering.so",
+      "bytes": 204192,
+      "sha256": "4cb31f8c6343d9ed5d1740cd226137a879d80e30d8c76624b0d16ed762cbd636",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "b8a9267e5749c10bfb5c1826a3d747d6d6f53305",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "scipy/cluster/_vq.so",
+      "bytes": 78088,
+      "sha256": "55a15c18440bb94e983b351f61ec6c5340df1ce17349426a2a3d157bb3eceb04",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "1782f3d35a057d5f6c8b950bd718a760c7afa3f0",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "scipy/fft/_pocketfft/pypocketfft.so",
+      "bytes": 843928,
+      "sha256": "b86d0e2d51d2877991bd1a470bd73a286e30e8d39101a22d71f8d79730d1c20a",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libc++_shared.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "4a11c476025ba8c1b7fa8969165d7dc5a8f10c81",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "scipy/fftpack/convolve.so",
+      "bytes": 156464,
+      "sha256": "1f1af2eee09f8d5929b4b95567a45776ea41542a43b941a93c448f650c71acda",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "aa58c3e0f27ab11d5dad1eb6c60bfe3388985415",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "scipy/integrate/_dop.so",
+      "bytes": 91744,
+      "sha256": "af79d8b8e943ad214839dfec32f83472beb8f4aafa146af0d14e97c9a2cfb092",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libgfortran.so.3",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "3d7fb8c8128f172ed2397994080e5950a5f6d7e3",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "scipy/integrate/_lsoda.so",
+      "bytes": 95432,
+      "sha256": "49acd2ff76f1b5b8f6149e41773924e7ad29f0c5e9e99c3146a917147f26409b",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libopenblas.so",
+        "libgfortran.so.3",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "1fa2c464d676e653e67388e76436b317463d9d90",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "scipy/integrate/_odepack.so",
+      "bytes": 73368,
+      "sha256": "57c23838ea69348b86e82e68bf52ab92c8a941189fcce1bf317118930265cddb",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libopenblas.so",
+        "libgfortran.so.3",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "ad5984fc5d7e19bb4b8adbb120be7a85ffea21a7",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "scipy/integrate/_quadpack.so",
+      "bytes": 83088,
+      "sha256": "7010018dfc5855b320fa20f6c5103888792ff2141411b48007ba1f13ce764135",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libopenblas.so",
+        "libgfortran.so.3",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "dfe0f228288fe9e23efac5bacddfcf61ad9f1e37",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "scipy/integrate/_test_multivariate.so",
+      "bytes": 5704,
+      "sha256": "de788ce1ccc748a498f4b87869d6f841a8dd606bbd9ba6e5ba43a628d7f73f15",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "030d3b31cd7c54f04ea498fd57923e4b0bea446b",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "scipy/integrate/_test_odeint_banded.so",
+      "bytes": 93608,
+      "sha256": "30760a5324eac4a273994fdf5328eda492e89ba70f66c16645769c41da2da31c",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libopenblas.so",
+        "libgfortran.so.3",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "95ce40853eac793b861626b541f80feb2802d87d",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "scipy/integrate/_vode.so",
+      "bytes": 171808,
+      "sha256": "ba82aa6abdae9b074e13d61a03c7217f6fba5cdd1de81548921d5e322567c5f7",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libopenblas.so",
+        "libgfortran.so.3",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "ea1e08a67442cd245e494789a6b49666db943f71",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "scipy/interpolate/_bspl.so",
+      "bytes": 218240,
+      "sha256": "96766c8081ad4192dac98ac0fff336a19d1c3badf393b394a2a8ba46d337efba",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "84cdf2c6763d0ba7ded4d1e05b1e207e64d632d6",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "scipy/interpolate/_fitpack.so",
+      "bytes": 179320,
+      "sha256": "f48d312a3d0cd1a892b8b3318f306c0c3a63435357bd5ef7b7af6f02aafffbf3",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libgfortran.so.3",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "53895d0467d8ac3e21f6f496d602650053226414",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "scipy/interpolate/_ppoly.so",
+      "bytes": 273584,
+      "sha256": "31e3ad0b77c1ee829e15a66a2023169944eb381cf916df8c03425cbb7b8cc112",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "407e38fe2ff072d1b4726fb41bcb59b53f3e7f52",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "scipy/interpolate/dfitpack.so",
+      "bytes": 345672,
+      "sha256": "f9ee7b9ee67aa728a77fb42798fc94d315cdf20f3ff6fdff96c051eac899c537",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libgfortran.so.3",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "68c0dc5ab19ddbcf7b60c81edfd53d3c2d64d7f9",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "scipy/interpolate/interpnd.so",
+      "bytes": 271072,
+      "sha256": "0616b0af500ee2908242a947091b551142d8b73a225fc8a1aef735767dfa69bd",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "a21c59f32f4383989e7417204fac1cd45100f652",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "scipy/io/_test_fortran.so",
+      "bytes": 32592,
+      "sha256": "ec7ff0647c688b8e2f527a63b04502c23152fd0370ff8f1333983b3f3c8b8e92",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libgfortran.so.3",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "b08c8585a42a141d4dcaadc803dedaf9eee756ea",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "scipy/io/matlab/_mio5_utils.so",
+      "bytes": 163792,
+      "sha256": "ee6b2a0a093a5bc8ee837b2de8f9593fee199209c5254ab22ce6e87b17a65ac6",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "ad7a2ce837ee061b739b044b30f161acde6bcacf",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "scipy/io/matlab/_mio_utils.so",
+      "bytes": 33928,
+      "sha256": "dcaca9fcf4fd99b92cc68e3f07a28c96c75d90e9e21bfebf0c618f79752a364a",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "83ded60d6fc4cb801854ab4545670fe87db737f3",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "scipy/io/matlab/_streams.so",
+      "bytes": 74560,
+      "sha256": "3dea84158754b045decbc9e29edf194c2a1d852a9655a8e3484d69395fd566fa",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "9db0310f6aad3eaa9000642a24c80b0b6190ecaf",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "scipy/linalg/_cythonized_array_utils.so",
+      "bytes": 341072,
+      "sha256": "0bccf14b2acfbcbb318601586e53468c706ab14ee516d8047933e1ff04620ed8",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "e70dbb117be81cb13ff6b9e0e13812aef1d2421a",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "scipy/linalg/_decomp_update.so",
+      "bytes": 221968,
+      "sha256": "9750a265cf84998040b10d8118ec3572b2bd82b4ef855cd5f07c1699e3428fe0",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "23fcc6e8dffec5f7e5877e6ee523083927015462",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "scipy/linalg/_fblas.so",
+      "bytes": 511840,
+      "sha256": "ddf0374d72154a557299fe686d79f4c602b8984d21335dacc0c07f73aaaaa81c",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libopenblas.so",
+        "libgfortran.so.3",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "8c78a3431cebd31ddb8ca24165df2bcd81407170",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "scipy/linalg/_flapack.so",
+      "bytes": 1698984,
+      "sha256": "7c02192be35950df86f7080b1f7214bf325855d0b8fcae9ee8abd81e3f71859a",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libopenblas.so",
+        "libgfortran.so.3",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "d7a3ca2c3a4a6edd416d5d302b57c2f67e4febcf",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "scipy/linalg/_flinalg.so",
+      "bytes": 58952,
+      "sha256": "465b5b5674796cc9a81226a33d150da8a27940bd1349f17f48a4d037822c392f",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libopenblas.so",
+        "libgfortran.so.3",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "42da6ef64a241dcc2b72e535d6fdf3045ec033cf",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "scipy/linalg/_interpolative.so",
+      "bytes": 494448,
+      "sha256": "4ed8906368d2cebd661a03a16b339fb33b88f1f016c43379ccdf5af73ef5393c",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libopenblas.so",
+        "libgfortran.so.3",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "99b69311b444c770e3ee594bca126e542995262c",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "scipy/linalg/_matfuncs_sqrtm_triu.so",
+      "bytes": 153344,
+      "sha256": "603427ed18629084dbc874cd1aa17cbc64447b1dadd9ece8b1ddedd180f60695",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "767c526dc4d4d45d39bb00f85dd308fc1263cca7",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "scipy/linalg/_solve_toeplitz.so",
+      "bytes": 177984,
+      "sha256": "46a30a9a751452b774a634d386bc1d2e813d762817526bd5fe8b286e9802c34d",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "06ce489cf853ce5dc46d40c04c4b7d50c70d702b",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "scipy/linalg/cython_blas.so",
+      "bytes": 180392,
+      "sha256": "c1e42b38218ef6930fa6fc9791549cbc74e8f1ea5dc709db0ba8c77107560f68",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libopenblas.so",
+        "libgfortran.so.3",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "aefdf2321696d03fa3a26a6c3dd5e3df682f8b83",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "scipy/linalg/cython_lapack.so",
+      "bytes": 554120,
+      "sha256": "f0a1f33b026ba3c2b9be8938bf8c03b1d0693372ef1e3379fc31742f3c08a734",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libopenblas.so",
+        "libgfortran.so.3",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "1827cadd0d2a7dbd27219eb55043fd7bd15343d8",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "scipy/ndimage/_ctest.so",
+      "bytes": 6888,
+      "sha256": "2bd584324b5e8a23e3390baf116963e5e7ed2355a14e071476fe82a86b0435c3",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "afb5d7b6f4c23872a83a0045f9a22dcd4d24a729",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "scipy/ndimage/_cytest.so",
+      "bytes": 40824,
+      "sha256": "2c447f82d1277097e84ce6927a067ed289d9c816d7ab550c951847af4d20c00f",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "e265df788a9d2cf9a17340e4ac5a9a8c568b3746",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "scipy/ndimage/_nd_image.so",
+      "bytes": 104880,
+      "sha256": "8487767d4d6d8787d4f853aa727cef56e1d3d564e3a5d6cd4efb86afb8a9fb63",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "27f313ac1e67e5d73d0c9c8ab9fa06b7bb44283c",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "scipy/ndimage/_ni_label.so",
+      "bytes": 259160,
+      "sha256": "aa775394515f5c022006aec706058014b38e08b4e45bdb8c914ff305f073f4b5",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "8d9179dcb29f1586e78ed1c76e9bb42ba0933ada",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "scipy/odr/__odrpack.so",
+      "bytes": 247328,
+      "sha256": "71e5dbee2940258163d8d8b37f0d0225cc260f6ca6486392e34d9d77a4495ef9",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libopenblas.so",
+        "libgfortran.so.3",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "445b3a0e9ff5ea1083223da796fac168635717ce",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "scipy/optimize/__nnls.so",
+      "bytes": 39664,
+      "sha256": "7057378a4ceb7aabae65a9955e762dd974982537d54ee582fe43773cc2c93aae",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libgfortran.so.3",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "6e85ebaf81e26f349f77e2598dbd21c61aa20ff1",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "scipy/optimize/_bglu_dense.so",
+      "bytes": 223608,
+      "sha256": "3add58cc1a1e2226654ec7cc4c5a3c1562d9e367798de9c8de5a594087a7cae3",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "2bc61184d59adc2878a5dc1b9e09ce9677bfb03c",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "scipy/optimize/_cobyla.so",
+      "bytes": 110208,
+      "sha256": "a2d41dbb9c4a8e40bdbf008328f0231fddbaea7ec47fbb44e75c9b4e1c8dd037",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libgfortran.so.3",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "2dc64e4e82015aea3692772fcc3ec6dcc1bb014b",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "scipy/optimize/_group_columns.so",
+      "bytes": 137720,
+      "sha256": "427cd0fa9cdfcb8ce88b71ec73887c71358095f1bf1f72917df713b5ab0938a4",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "1b89e520d52cdaf414c2e846457255938fe467e2",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "scipy/optimize/_highs/_highs_constants.so",
+      "bytes": 21920,
+      "sha256": "de5be6de0dfa339aaaa46af83acc1f481e868fc453fdd66888a4bce46f754edc",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libc++_shared.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "d1bd91165f7b9845c0f274316c38cdd0b86ff403",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "scipy/optimize/_highs/_highs_wrapper.so",
+      "bytes": 1503608,
+      "sha256": "482d0311a8d3d84b44110cc09d8f259295d244b315fd18694348667fa5ff10b0",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libc++_shared.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "72fa25f99ef23765a58c44cf298dc0f410c118d0",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "scipy/optimize/_lbfgsb.so",
+      "bytes": 103616,
+      "sha256": "c525a68c8ccea7197ede39cfe8e691d96b1a217e729a4421b4a621ba7e88fe5c",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libopenblas.so",
+        "libgfortran.so.3",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "1653506e6e46c662f7768925127585d7fba49676",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "scipy/optimize/_lsap_module.so",
+      "bytes": 37144,
+      "sha256": "73d848d5432e0dc4c15dacccaf19c8a0abdb9ced77405c97d5bf5ed83def56f3",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libc++_shared.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "f4e088c0c6be08e049dcdd3444b8d0163e435f51",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "scipy/optimize/_lsq/givens_elimination.so",
+      "bytes": 123816,
+      "sha256": "f3f3e75ea43210b5f0a32ebbbb481b5e733979b27c716a15fe96ef7af6e51404",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "a5374b78bda6b60b4f7154ac80a8a1e988ab7657",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "scipy/optimize/_minpack.so",
+      "bytes": 96448,
+      "sha256": "c2b00cd6a30d0fea617409dc40527e25b50d3fd7ec456cc4a4a8dbf9df73a240",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libgfortran.so.3",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "6c462cb9acd4376dcc77f52a9d347bb83a54c4cc",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "scipy/optimize/_minpack2.so",
+      "bytes": 36064,
+      "sha256": "39b82194a2f6e003d4594f5ca47c472548b0925e16144f49dda245cc5220f9de",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libgfortran.so.3",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "e4b5ef4990a9c5d8d331b803eb04b4a6d1768229",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "scipy/optimize/_moduleTNC.so",
+      "bytes": 94808,
+      "sha256": "73a6d4d12727e839306f024fc6755d244d0256d1df5e081243cd64fce2cdd994",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "bf1fe5935b28af25f508c93c1cd26e7a6d75ef92",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "scipy/optimize/_slsqp.so",
+      "bytes": 85896,
+      "sha256": "bc7df7c7be949e47b20c56763e534b96ee9ac77bd18b6979730738042fdc2705",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libgfortran.so.3",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "c536d004cfd924ff4d59e83daf3b9fbf8711f7f9",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "scipy/optimize/_trlib/_trlib.so",
+      "bytes": 233200,
+      "sha256": "3fb4df7107e869fe4a0e4f954c7d742e0ddae392eac20281bcee7c506a1ba52c",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libopenblas.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "a32921d02805a600a7922b9b9b88bcbe2d9256d9",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "scipy/optimize/_zeros.so",
+      "bytes": 9400,
+      "sha256": "5f126621a6abebeb333b4736fe845d1c52bc5c951b8dd841678d87b2177214c3",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "faefaddda96e8a8c83e04cece1d7f82700d950d3",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "scipy/optimize/cython_optimize/_zeros.so",
+      "bytes": 59048,
+      "sha256": "68a88147ea1372add17c3d33dd040c2fb8f1419219cf260282d42c9ba3d2bfea",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "80da62a62dc4264f0d3a9ef65c1b2455ff5309dd",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "scipy/signal/_max_len_seq_inner.so",
+      "bytes": 125776,
+      "sha256": "cb0d1a2755331ec4723c6c9f53e36ecc579bb527fb0fed0c9551f8992e13c0bb",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "c6acd128f0f0597706079a8ce0348b82329735e5",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "scipy/signal/_peak_finding_utils.so",
+      "bytes": 174632,
+      "sha256": "69b2fb47cb7e40b953653c86bf4d3f3ce55bba74d02ddf10def63f7b8248ef33",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "75c1a87211522253ca98c99ab0e5ef0d1d549836",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "scipy/signal/_sigtools.so",
+      "bytes": 86448,
+      "sha256": "65766de5042dfe168ba88ff11973d8f5042a989dd8cc6d08a87d68a9a155f1bd",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "98edc97c1c521723f33f09c1992a4181fbfedce9",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "scipy/signal/_sosfilt.so",
+      "bytes": 183576,
+      "sha256": "3e7669437ec5ded36f759b69e89c6f93d8e1354c74926b126e643b31e57fcb56",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "c37a5dc3da7f2279423c06758179508bf6a06e58",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "scipy/signal/_spectral.so",
+      "bytes": 38056,
+      "sha256": "ad7c2cf29f9b3dd8d5902e6258b515b36419d815a0c2eed970a65ac06dc546a9",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "988fc8742cd27c6301ed7585c5b7d42952ae1fd1",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "scipy/signal/_spline.so",
+      "bytes": 39352,
+      "sha256": "a6f260771ab0861d9ebc21d0e8d0412d548253ba15529280325b7160bae72eac",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "f1ec4455eb53d14f3794b3e94d64dc17160b2f8b",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "scipy/signal/_upfirdn_apply.so",
+      "bytes": 222592,
+      "sha256": "4cd2ed24a54117b786bd86cdca3a9b2cfb23dd886477a83ff143c996f1910a13",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "cdded390d7adcfe98de919b78b5822ef7309856b",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "scipy/sparse/_csparsetools.so",
+      "bytes": 427312,
+      "sha256": "3172a692f27ab48b669175ba64a42f0f76a77579fb456b4f4d14ff73b24608b1",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "be7ef3c8452e0c25d9e992d5eb82ada511def89e",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "scipy/sparse/_sparsetools.so",
+      "bytes": 3553520,
+      "sha256": "84ab302d9addef534512829ae23d82af6e3fd8519ec415d6669d6054fabb579d",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libc++_shared.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "aa0d3b71c4a0a63c516c475ac7112bd58f8a424e",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "scipy/sparse/csgraph/_flow.so",
+      "bytes": 223088,
+      "sha256": "3e38f6c2bd4eeb7babd59d0df17e95a5fd1feb265498ba89c9e7fc41ffb767a3",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "8638e073ad17ba436eec128d529dccd11688b09d",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "scipy/sparse/csgraph/_matching.so",
+      "bytes": 220368,
+      "sha256": "7907cce6cf084840d14a127c4c8773f4457e043fbba8b6c6b26e52bb2a043a93",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "796f55a12d6edc0544cb0b6fc9334446c8249012",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "scipy/sparse/csgraph/_min_spanning_tree.so",
+      "bytes": 145296,
+      "sha256": "5d516e30829aa5bed6f6f1f9b88c4372ac5a6ebd7a6b6163a18b184b52539dc7",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "2caec980e0a08984b3e4a41d5c54ba57cb3ab278",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "scipy/sparse/csgraph/_reordering.so",
+      "bytes": 202856,
+      "sha256": "970fd68f3ff1d37a128bd685f12c7a837f0848a6ae427ebce6b93cad8b782de3",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "d7086526460216b91e3a8acd4024ecd781586370",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "scipy/sparse/csgraph/_shortest_path.so",
+      "bytes": 351328,
+      "sha256": "f3680b60e0293e26c6421492c33a66b94264d21430b1cea74ae1f8894c715094",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "63ed9055257d784cc9cad8f5ebd79c0fa98e3695",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "scipy/sparse/csgraph/_tools.so",
+      "bytes": 138536,
+      "sha256": "ced9340fc466cdac1b4ece02dfda74304abedf4bd9d6df8b25f936e9a48b67ba",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "4ed4b23baed4487d4222f42349d013ca7103eee5",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "scipy/sparse/csgraph/_traversal.so",
+      "bytes": 121712,
+      "sha256": "88890970f2dbebc2a1d3340fd05d06f6ee6f7ccab0130e768a6dee7e0d7f0d13",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "6c61c6bc6ec8571b465e916751220db48eadfa05",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "scipy/sparse/linalg/_dsolve/_superlu.so",
+      "bytes": 263592,
+      "sha256": "03abddceb187410f39c8fa2e0c1006354efac071542f1f89b3b304e521baef51",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libopenblas.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "96242ad848cdc020eefc47581ca6fc151e03ca0b",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "scipy/sparse/linalg/_eigen/arpack/_arpack.so",
+      "bytes": 503816,
+      "sha256": "9896a887e75dfd4de352ec1f645cbc49c97c816b4d1c53732e25159daf302db1",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libopenblas.so",
+        "libgfortran.so.3",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "f3b027ef6d54e7e44830263ed91938c2de288ce6",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "scipy/sparse/linalg/_isolve/_iterative.so",
+      "bytes": 187480,
+      "sha256": "f6fec4ea1000dade37eac8786aced6ee6b312aefab18e22b3bc93360537ae538",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libopenblas.so",
+        "libgfortran.so.3",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "934463b1d389fd9652749ad8f2920c8b17d6821b",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "scipy/sparse/linalg/_propack/_cpropack.so",
+      "bytes": 150344,
+      "sha256": "f558a765711dba1b638aa9b6465468286b8bd10f51e173fcb5e6cd52ddbfb3c7",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libopenblas.so",
+        "libgfortran.so.3",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "5882fbaf8fd881050b02aa6ec1dc8e23f121dd58",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "scipy/sparse/linalg/_propack/_dpropack.so",
+      "bytes": 111832,
+      "sha256": "e4d68b16f0e44bb9fd8d2a8ca7ad402c9bdbf61552339540ddc49554aede73c8",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libopenblas.so",
+        "libgfortran.so.3",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "b7f22c6f0cf3a73a7c80e464919f7d0074419de4",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "scipy/sparse/linalg/_propack/_spropack.so",
+      "bytes": 113520,
+      "sha256": "936c07afcc87109ac5764648e3f221f41e73d842adf2669e50577c582a77f017",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libopenblas.so",
+        "libgfortran.so.3",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "c99dad667c6ed7ce31735e876091a78e17d57293",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "scipy/sparse/linalg/_propack/_zpropack.so",
+      "bytes": 145832,
+      "sha256": "d8ed5af6bcf786d0006e1e64682dd8a5b341c060a56c7df7e102629842c288f0",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libopenblas.so",
+        "libgfortran.so.3",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "fc01b46c681de5c3399ad37546c0a7a171b8c9f5",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "scipy/spatial/_ckdtree.so",
+      "bytes": 617760,
+      "sha256": "7236dbda7c0bf2de0c268c0bea6c5cb310c668bc974a4f4a325e1485eccae035",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libc++_shared.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "b5672c1f5ed31032bf03d575d6b3b0dc28e6d79c",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "scipy/spatial/_distance_pybind.so",
+      "bytes": 271640,
+      "sha256": "30c0acfaf34a44d63da136ccb34b9224a72e4fa8f4810e04f9de3c45b4357096",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libc++_shared.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "db72e82c73d62b39ca0d4ff95025e2564b824ed2",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "scipy/spatial/_distance_wrap.so",
+      "bytes": 69872,
+      "sha256": "a2eda0f77b128794c66caadb83dd0bcf3972e8a573f88f1c3dc79b30fec0ea57",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "916dc4b074032b8cb52a63728901d7048d7b4450",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "scipy/spatial/_hausdorff.so",
+      "bytes": 136416,
+      "sha256": "5d859adcfc7f8e2594686adcea30f88c2dbc8a9e41e916067d86c8894af00979",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "93d28226160c86df58b0977e6752883bdf4483f1",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "scipy/spatial/_qhull.so",
+      "bytes": 813952,
+      "sha256": "739201ca6af90780650c9f07fe8870338c35e4e4f8be186777c22247871e5ab3",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libopenblas.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "b664aaa721ab2cfddc54dc5f70d89a2843696e8e",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "scipy/spatial/_voronoi.so",
+      "bytes": 131984,
+      "sha256": "d2132ffa64284b69dbba55d1a6e20815c5c99983e22815684bac7bd0007cf6a1",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "a4096b7b2cd5e12b23d78719fe1e16e87b709a9b",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "scipy/spatial/transform/_rotation.so",
+      "bytes": 504224,
+      "sha256": "c53d1458aeb9648366fc005c154aa827300d7dfbf30d5a3c23c7a2e89759a947",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "1051de283f12f140339ceb8c7f50b9b38e7a8670",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "scipy/special/_comb.so",
+      "bytes": 26336,
+      "sha256": "0215f17c2ce60475c03141c26c00c1e6d11c07fd3c070ceffb1b3b0885a68da0",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "c33b1710bf6f1f223b532e18ad553c63382074eb",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "scipy/special/_ellip_harm_2.so",
+      "bytes": 62800,
+      "sha256": "d60a24ccf522cbc0003d6fabf021857a2c29c24dfb80448da44bcb23f0234d8a",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libopenblas.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "8de2c6a7b189e4045dd28011343ff483b77251bb",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "scipy/special/_specfun.so",
+      "bytes": 512520,
+      "sha256": "2f5f5ccc93c930de13fd5a6eb533a86458d3b0dfe377f4d9acb7b55b9e79464d",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libgfortran.so.3",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "08b4993244f08dc50cff5e6325f7d81a88ca5277",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "scipy/special/_test_round.so",
+      "bytes": 142232,
+      "sha256": "8b9c79155fea0c5b02a470ab395401a193dcb81c68300b64bc98c2a8c6442dfa",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "a34a2bae089dcb6f2149d814adacbeac861e4bf0",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "scipy/special/_ufuncs.so",
+      "bytes": 1303952,
+      "sha256": "0bcff096848a52481d846016e89fe7587e00b1ac30eaf8f23dacfbb811dcfd6c",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libopenblas.so",
+        "libgfortran.so.3",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "1c68c4f83b83e77430fadda74443cd0673f437ea",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "scipy/special/_ufuncs_cxx.so",
+      "bytes": 173264,
+      "sha256": "9cae1af51202679cdeb114323d98355aaa5157f24bca495ace364e17841aec6c",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libc++_shared.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "1da6f9e3732180b67ef1787aa6bafa0c558e554e",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "scipy/special/cython_special.so",
+      "bytes": 1768592,
+      "sha256": "c03dfbf0484c171d355f76ad3d76fbb15f5e32191a1610d6e42624dfb66f2086",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libopenblas.so",
+        "libgfortran.so.3",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "6cc57a4c56d6bcdbc451424e016e6b12ed6a660f",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "scipy/stats/_biasedurn.so",
+      "bytes": 202584,
+      "sha256": "d24a572757b90fbc1486958471524bd8977fe0eb68e57ba924ee7da48b4ee303",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libc++_shared.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "0e31828b694d0f8f9744eab72ea5810fd72700af",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "scipy/stats/_boost/beta_ufunc.so",
+      "bytes": 360352,
+      "sha256": "8119169a7e5b0dfd522704c25b7685a770d4ae3becddaad604c854de59c16d29",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libc++_shared.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "19d465372de41d5a4b6fbfe6cc915f7f53a4d814",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "scipy/stats/_boost/binom_ufunc.so",
+      "bytes": 308936,
+      "sha256": "03d3816569b0315d3824636309696ae82ec8dcbd76c4d7b65b3002d2565be3df",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libc++_shared.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "67b0282b6cc1a8b7a4aa455e04610fe27ae207de",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "scipy/stats/_boost/hypergeom_ufunc.so",
+      "bytes": 203944,
+      "sha256": "723e7226cbf92c986a2afaa7432983026dcd712745ec3852bd2bd5664eb0233e",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libc++_shared.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "42a0487b3357adeeb0b75faf9b6aad04228170a0",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "scipy/stats/_boost/nbinom_ufunc.so",
+      "bytes": 316024,
+      "sha256": "6db5ae0b9110a182f6d664957e50d62573ee28aec4dada4a4b34771966345934",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libc++_shared.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "4d645dfdcfd7205ff5203d23d46516fc5d5c9e9a",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "scipy/stats/_mvn.so",
+      "bytes": 72760,
+      "sha256": "ce5e57839d244043a3dd8888edef30dca91c59dbbda28189c1123d42cb428e3f",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libgfortran.so.3",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "b1b3f08e3290b0acde4649215689573602bc86fa",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "scipy/stats/_qmc_cy.so",
+      "bytes": 179440,
+      "sha256": "088489f69f1367fae97055d7e8e1e0153c4d393d8df2398bef6e3189a436af5e",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libc++_shared.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "a7db5bf5f314b450e83a2a1f003a20407844f576",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "scipy/stats/_sobol.so",
+      "bytes": 147368,
+      "sha256": "dea49440977b10b3023b2fb2ed37c3eb0365b5dd53d64cadafc1c0261949ab7e",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "4a8dd60cbf123986952ad409a22b6d1c8b31f785",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "scipy/stats/_statlib.so",
+      "bytes": 42736,
+      "sha256": "aa4ef50dca462c04636a35b16624b3bbb59cb44448e7113aa0dad9347af9bfb3",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libgfortran.so.3",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "845a2fbe9d1f29f6c1ea5a2d6a34500f9a52ad81",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "scipy/stats/_stats.so",
+      "bytes": 438832,
+      "sha256": "d1278258b4ebf732b8ae3ccf2c1543d3f1850e2ac21f1db12204cd10cb5b3f33",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "b918788c9254009a1b1e5b3894c4b647373f4225",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "scipy/stats/_unuran/unuran_wrapper.so",
+      "bytes": 1057088,
+      "sha256": "7bd556eced7dc0ca38084f9bc4e33bbedb1346f9289cad77eb01513c2863996b",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "64ec6199d9cab7b2b60abad5cd01a394ac038060",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r22b",
+        "ndk_build": "7171670"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "statsmodels/nonparametric/_smoothers_lowess.so",
+      "bytes": 288184,
+      "sha256": "56e0ae969cbeefa9c02453b4faf2f7bcd1c2fb565ea8cc7424714e156cbac510",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "4f64ecaa13b9ae6b2de60844fa0e19c6fd9db17f",
+      "android_note": {
+        "api_level": 24,
+        "ndk_revision": "r27d",
+        "ndk_build": "13750724"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "statsmodels/nonparametric/linbin.so",
+      "bytes": 87128,
+      "sha256": "d28c66ac0921ee55dda0a43eb4191fc95ce3991194fc62e7445a49a6fcee2d8c",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "d022cc4bc04191966d55031ab8f2c2f1b23dc429",
+      "android_note": {
+        "api_level": 24,
+        "ndk_revision": "r27d",
+        "ndk_build": "13750724"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "statsmodels/robust/_qn.so",
+      "bytes": 260280,
+      "sha256": "275c537727c1cda881b96509660eceb7a8397288c3cde64107182a1b8faa7fd6",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "851ca88ee109774cab738d73c915f64a834907e3",
+      "android_note": {
+        "api_level": 24,
+        "ndk_revision": "r27d",
+        "ndk_build": "13750724"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "statsmodels/tsa/_innovations.so",
+      "bytes": 256488,
+      "sha256": "f76f20c930e6a8445a6036b245f3974d1c810a29b51532b396c0342920628ba3",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "ef34c2b942f2a67cb9b86991d37fe0c70ebe9864",
+      "android_note": {
+        "api_level": 24,
+        "ndk_revision": "r27d",
+        "ndk_build": "13750724"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "statsmodels/tsa/exponential_smoothing/_ets_smooth.so",
+      "bytes": 492328,
+      "sha256": "3030ed8418c7d26850e4a3571f009289912a44a6cc09a2f8f2107fc9993262c4",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "acebec6ad22c20405cdd33a954d756bb0ecf03a6",
+      "android_note": {
+        "api_level": 24,
+        "ndk_revision": "r27d",
+        "ndk_build": "13750724"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "statsmodels/tsa/holtwinters/_exponential_smoothers.so",
+      "bytes": 363208,
+      "sha256": "73e82a17c6731fcc4b6cd06ce12c3d42323d6f0e976115ea1f664f203bb7249e",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "79ce6348a1f3f3dde034fa9430e19b2ba4dc7b7e",
+      "android_note": {
+        "api_level": 24,
+        "ndk_revision": "r27d",
+        "ndk_build": "13750724"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "statsmodels/tsa/innovations/_arma_innovations.so",
+      "bytes": 477248,
+      "sha256": "4a67fc06812d9984076ff48f22f6ef8cfa26380dc866a66312fd59fae5e1f260",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "e6655109807389ed518c40bc41c5e021f2a3a0c1",
+      "android_note": {
+        "api_level": 24,
+        "ndk_revision": "r27d",
+        "ndk_build": "13750724"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "statsmodels/tsa/regime_switching/_hamilton_filter.so",
+      "bytes": 348280,
+      "sha256": "84fdadd6743595588f327e3e6a1edfee0d6e4ca8ede8b40588201064f91dbd8e",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "dc0d3b100ebb9cb8bb69ce7c42b527ee8cac0243",
+      "android_note": {
+        "api_level": 24,
+        "ndk_revision": "r27d",
+        "ndk_build": "13750724"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "statsmodels/tsa/regime_switching/_kim_smoother.so",
+      "bytes": 338168,
+      "sha256": "2040c01a9924e8c253aaba192f8a130d73abf420df591d78caec9b41c4b6a177",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "3204391e4c1203fb337d5330f370bb33b9962172",
+      "android_note": {
+        "api_level": 24,
+        "ndk_revision": "r27d",
+        "ndk_build": "13750724"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "statsmodels/tsa/statespace/_cfa_simulation_smoother.so",
+      "bytes": 528160,
+      "sha256": "7f3bc0617ca8d510b49fdeee058a0907780ea105de5f8eb4ba788156854fd0da",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "0c8e51d97c5bca3df5f6d6d27eb0f5f2260b903b",
+      "android_note": {
+        "api_level": 24,
+        "ndk_revision": "r27d",
+        "ndk_build": "13750724"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "statsmodels/tsa/statespace/_filters/_conventional.so",
+      "bytes": 307600,
+      "sha256": "5a08611799cde2fd74d89ad9be6bb77ddc843ed14da545f4ea087a8c0ba35d38",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "624f510481e8d25f11177576dbf25000dcd3f071",
+      "android_note": {
+        "api_level": 24,
+        "ndk_revision": "r27d",
+        "ndk_build": "13750724"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "statsmodels/tsa/statespace/_filters/_inversions.so",
+      "bytes": 331680,
+      "sha256": "2554ec1d03fc5a613df06d983958a67478c22b8de5df4c8b3bf9692b69df4fa1",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "d57007e4d5a47943ea87e07d2e3215029fd6f042",
+      "android_note": {
+        "api_level": 24,
+        "ndk_revision": "r27d",
+        "ndk_build": "13750724"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "statsmodels/tsa/statespace/_filters/_univariate.so",
+      "bytes": 336968,
+      "sha256": "0acdc5df7266a9b4b9272df9b511e4ffd0599a9bf465de8a7e4be30e215f5b9f",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "d2733a7666ad7103872305d17900cb330ac480b4",
+      "android_note": {
+        "api_level": 24,
+        "ndk_revision": "r27d",
+        "ndk_build": "13750724"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "statsmodels/tsa/statespace/_filters/_univariate_diffuse.so",
+      "bytes": 297664,
+      "sha256": "f4c2c7239c8b3217c1148c42ac03b7ff33026418ff8661dc725b69d26877b5e3",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "dda5ab590d24dbd6e720181a75ef4e25badc19b1",
+      "android_note": {
+        "api_level": 24,
+        "ndk_revision": "r27d",
+        "ndk_build": "13750724"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "statsmodels/tsa/statespace/_initialization.so",
+      "bytes": 378184,
+      "sha256": "9c48458d9a7950e69ed475d1a5d2a01ab19cd20761cd916f90aadf0f973f2966",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "0d8284e536968841010c20372f6a0b23035a577b",
+      "android_note": {
+        "api_level": 24,
+        "ndk_revision": "r27d",
+        "ndk_build": "13750724"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "statsmodels/tsa/statespace/_kalman_filter.so",
+      "bytes": 1146168,
+      "sha256": "938b3becae74d595d7662445e8288e811896174c3a9ae1a5f7bff7d0f007e1a7",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "fe3dd65b8eeaedccdd4ce18bf84a8768c2323c15",
+      "android_note": {
+        "api_level": 24,
+        "ndk_revision": "r27d",
+        "ndk_build": "13750724"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "statsmodels/tsa/statespace/_kalman_smoother.so",
+      "bytes": 664728,
+      "sha256": "48cc05bd5af5f5463ff37b416c6fd96c9a695c6c8f9454b2e58367bd0a0001f5",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "e4b45a970638b4548dd0e752b3749bce7ef71429",
+      "android_note": {
+        "api_level": 24,
+        "ndk_revision": "r27d",
+        "ndk_build": "13750724"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "statsmodels/tsa/statespace/_representation.so",
+      "bytes": 977104,
+      "sha256": "f2e49b44125af97e2e4e1f1af96f149c1d83f353fd849d9647215eed0b4844db",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "21c58e0db165a7f80529b2b2c30dd1a5d419885b",
+      "android_note": {
+        "api_level": 24,
+        "ndk_revision": "r27d",
+        "ndk_build": "13750724"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "statsmodels/tsa/statespace/_simulation_smoother.so",
+      "bytes": 704848,
+      "sha256": "21d5b53626d6856f7129394ad22917e063740b1a2e980e56196b8a2c16333c53",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "1959f868aed310dcebee00569e95b0652031a49f",
+      "android_note": {
+        "api_level": 24,
+        "ndk_revision": "r27d",
+        "ndk_build": "13750724"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "statsmodels/tsa/statespace/_smoothers/_alternative.so",
+      "bytes": 234984,
+      "sha256": "4f62f7c984e6b05eeff97c539ce5fed955dced788da37efc261348a85175b188",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "207218a6788fd92fad0335a6b8b7fe8d174a8957",
+      "android_note": {
+        "api_level": 24,
+        "ndk_revision": "r27d",
+        "ndk_build": "13750724"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "statsmodels/tsa/statespace/_smoothers/_classical.so",
+      "bytes": 238576,
+      "sha256": "22a5e8ce8f5aa9dea75faee18df6c9004862ecced206250653f11e99295d73e9",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "256b6b50c7b120fe5ddf1a89aa36717866e770b0",
+      "android_note": {
+        "api_level": 24,
+        "ndk_revision": "r27d",
+        "ndk_build": "13750724"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "statsmodels/tsa/statespace/_smoothers/_conventional.so",
+      "bytes": 237976,
+      "sha256": "503671504045781c59bacdab5e9fde067d31f12d878b96c3c6bb0b7793b51437",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "30edc96085f4ae660fac7217e51c95d5042a0a0e",
+      "android_note": {
+        "api_level": 24,
+        "ndk_revision": "r27d",
+        "ndk_build": "13750724"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "statsmodels/tsa/statespace/_smoothers/_univariate.so",
+      "bytes": 250568,
+      "sha256": "f1ba84d16be02606516d41bab4900541476e2deff3ecbb63cb25db4937d0b88b",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "3953fc3d363d92c603952452af519183c154f661",
+      "android_note": {
+        "api_level": 24,
+        "ndk_revision": "r27d",
+        "ndk_build": "13750724"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "statsmodels/tsa/statespace/_smoothers/_univariate_diffuse.so",
+      "bytes": 345264,
+      "sha256": "bdbe3812ebd2bf57f2f548e34863e234a86a5b9e319802406d0abb6e6a874f03",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "29dc0a33cadcce90e4e6f5b386fe00a6f542c2e5",
+      "android_note": {
+        "api_level": 24,
+        "ndk_revision": "r27d",
+        "ndk_build": "13750724"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "statsmodels/tsa/statespace/_tools.so",
+      "bytes": 667256,
+      "sha256": "acee15a2ccc874e8539745c4459b245d44b5dc659c75ca9dc886c4e4a23527c0",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "533ca4e9b6e50cc8a44e73f91467526517c761c6",
+      "android_note": {
+        "api_level": 24,
+        "ndk_revision": "r27d",
+        "ndk_build": "13750724"
+      }
+    },
+    {
+      "container": "assets/chaquopy/requirements-common.imy",
+      "path": "statsmodels/tsa/stl/_stl.so",
+      "bytes": 302944,
+      "sha256": "892fb0171e50fa15e91e65802590a1d5c8592287073b10a7b45f6ec2d286c392",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "c59ac0c9d125dd002c0d3d2d717dcc34f33bb4d6",
+      "android_note": {
+        "api_level": 24,
+        "ndk_revision": "r27d",
+        "ndk_build": "13750724"
+      }
+    },
+    {
+      "container": "assets/chaquopy/stdlib-arm64-v8a.imy",
+      "path": "_asyncio.cpython-310.so",
+      "bytes": 64128,
+      "sha256": "e867026708bfd0fcff75d89b5258668e3da038d7971684a950d73b7aaf079fb0",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "c3a4a9f8b4c2556b55370f899c12c04dca09d73c",
+      "android_note": {
+        "api_level": 24,
+        "ndk_revision": "r27d",
+        "ndk_build": "13750724"
+      }
+    },
+    {
+      "container": "assets/chaquopy/stdlib-arm64-v8a.imy",
+      "path": "_bisect.cpython-310.so",
+      "bytes": 13432,
+      "sha256": "b776f40fcaf7f328a7ac588b3407c50bf56d262830315507f223ab283538e0b2",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "ba302377e72b59dc96f0ba1c8fac3bdec17d122c",
+      "android_note": {
+        "api_level": 24,
+        "ndk_revision": "r27d",
+        "ndk_build": "13750724"
+      }
+    },
+    {
+      "container": "assets/chaquopy/stdlib-arm64-v8a.imy",
+      "path": "_blake2.cpython-310.so",
+      "bytes": 38584,
+      "sha256": "a613560891a489891be782a9657bea00abf1c9beb807f22e5ae83e2e85d3b8e3",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "0b058e00600aab039e4ca6b25f47c732dfd719f1",
+      "android_note": {
+        "api_level": 24,
+        "ndk_revision": "r27d",
+        "ndk_build": "13750724"
+      }
+    },
+    {
+      "container": "assets/chaquopy/stdlib-arm64-v8a.imy",
+      "path": "_codecs_cn.cpython-310.so",
+      "bytes": 147104,
+      "sha256": "cd2e8095d118285327fd2111bda935e0fe30f93fa3c30612c1da37d22173ca6e",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "786c73bbde0b283ea4f3949b592cd0cef18172d9",
+      "android_note": {
+        "api_level": 24,
+        "ndk_revision": "r27d",
+        "ndk_build": "13750724"
+      }
+    },
+    {
+      "container": "assets/chaquopy/stdlib-arm64-v8a.imy",
+      "path": "_codecs_hk.cpython-310.so",
+      "bytes": 155504,
+      "sha256": "05a9d33f98bfe3c51d90f746fd8fd73b1e96afc0a25a6b6a10d3c595c23325e2",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "d21c1df9ec3baccf93be4d4622b915975141c6b3",
+      "android_note": {
+        "api_level": 24,
+        "ndk_revision": "r27d",
+        "ndk_build": "13750724"
+      }
+    },
+    {
+      "container": "assets/chaquopy/stdlib-arm64-v8a.imy",
+      "path": "_codecs_iso2022.cpython-310.so",
+      "bytes": 22600,
+      "sha256": "b45a09ea79067410407eab4977e7bfba2b38ce525a6ab4fb7748c1800a571c46",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "2934f8554e9a5283d16fbe1d4dbb605d0068d428",
+      "android_note": {
+        "api_level": 24,
+        "ndk_revision": "r27d",
+        "ndk_build": "13750724"
+      }
+    },
+    {
+      "container": "assets/chaquopy/stdlib-arm64-v8a.imy",
+      "path": "_codecs_jp.cpython-310.so",
+      "bytes": 264360,
+      "sha256": "d356a1059eed75c0345e527edd61c21d3edb7b69327c1e76414523b3b4b99872",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "b366b82e398005a39393729ba4cd0c98ff6e27cf",
+      "android_note": {
+        "api_level": 24,
+        "ndk_revision": "r27d",
+        "ndk_build": "13750724"
+      }
+    },
+    {
+      "container": "assets/chaquopy/stdlib-arm64-v8a.imy",
+      "path": "_codecs_kr.cpython-310.so",
+      "bytes": 133776,
+      "sha256": "391bd773a7e09dd365526ea5401e56983e95c992d60b982c1708d77db2431df8",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "75f4aed6cc77f3930611e50d764c4e9baf2385a8",
+      "android_note": {
+        "api_level": 24,
+        "ndk_revision": "r27d",
+        "ndk_build": "13750724"
+      }
+    },
+    {
+      "container": "assets/chaquopy/stdlib-arm64-v8a.imy",
+      "path": "_codecs_tw.cpython-310.so",
+      "bytes": 108832,
+      "sha256": "44a3629c00bcb71a4dc64a205b7e4201cd8d2cdfc8f53bc57f8b4409fd1f2e63",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "4a204e9dff28ff30559fbe6031bfd7d9c41673b5",
+      "android_note": {
+        "api_level": 24,
+        "ndk_revision": "r27d",
+        "ndk_build": "13750724"
+      }
+    },
+    {
+      "container": "assets/chaquopy/stdlib-arm64-v8a.imy",
+      "path": "_contextvars.cpython-310.so",
+      "bytes": 5000,
+      "sha256": "4b907ab7b897f127918de7032abffa18f9df133ed1a05aa8222e50b2e7f8d2e0",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "23acc6e359e23e71d7aa102ef179ac848c3f5238",
+      "android_note": {
+        "api_level": 24,
+        "ndk_revision": "r27d",
+        "ndk_build": "13750724"
+      }
+    },
+    {
+      "container": "assets/chaquopy/stdlib-arm64-v8a.imy",
+      "path": "_csv.cpython-310.so",
+      "bytes": 34704,
+      "sha256": "6ae1c9f2e5a252c678d0aed84ae4642e7d98d19508b2db8154c2809834d55d64",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "6826b74c0f715798e05fdaf86ebaf6e0e6222cb2",
+      "android_note": {
+        "api_level": 24,
+        "ndk_revision": "r27d",
+        "ndk_build": "13750724"
+      }
+    },
+    {
+      "container": "assets/chaquopy/stdlib-arm64-v8a.imy",
+      "path": "_decimal.cpython-310.so",
+      "bytes": 338032,
+      "sha256": "a05bf2d6935f4d1daa74a4caf636db14aa44af7660bf4dd7477e798b2fca5da8",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "c77cca5023b00543d75bc073eafe713ae9b66df5",
+      "android_note": {
+        "api_level": 24,
+        "ndk_revision": "r27d",
+        "ndk_build": "13750724"
+      }
+    },
+    {
+      "container": "assets/chaquopy/stdlib-arm64-v8a.imy",
+      "path": "_elementtree.cpython-310.so",
+      "bytes": 71448,
+      "sha256": "e088d9d56bbc0e63a997470fe2dbd6b46dcdb5a7dd249435df712b3cfb1ce6f3",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "e3a0ed7f91a8dfae2e3cf3c69bdc01d10f4f1ee8",
+      "android_note": {
+        "api_level": 24,
+        "ndk_revision": "r27d",
+        "ndk_build": "13750724"
+      }
+    },
+    {
+      "container": "assets/chaquopy/stdlib-arm64-v8a.imy",
+      "path": "_hashlib.cpython-310.so",
+      "bytes": 52512,
+      "sha256": "437e4dacf7285ddb5203ad7199ab920ecdf4c1040da46306b1ad23ed96435ed3",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libssl_python.so",
+        "libcrypto_python.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "2b5fc937efba177c4dea9cb51990f7c7e3f59d06",
+      "android_note": {
+        "api_level": 24,
+        "ndk_revision": "r27d",
+        "ndk_build": "13750724"
+      }
+    },
+    {
+      "container": "assets/chaquopy/stdlib-arm64-v8a.imy",
+      "path": "_heapq.cpython-310.so",
+      "bytes": 18016,
+      "sha256": "2ba63df5834e34f41ce1311fe63b63f526188e577b42e7c9ac5a7e4bbac1526f",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "fc029d96f13885b3c165716a73332bf89e619418",
+      "android_note": {
+        "api_level": 24,
+        "ndk_revision": "r27d",
+        "ndk_build": "13750724"
+      }
+    },
+    {
+      "container": "assets/chaquopy/stdlib-arm64-v8a.imy",
+      "path": "_json.cpython-310.so",
+      "bytes": 38144,
+      "sha256": "9c0930fd95f292d9ea0ff8002335a2b892791d1d2889823a1c6320cb10734f77",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "a3ba560bbea11ac5ecb08e933a557954ccaa96f3",
+      "android_note": {
+        "api_level": 24,
+        "ndk_revision": "r27d",
+        "ndk_build": "13750724"
+      }
+    },
+    {
+      "container": "assets/chaquopy/stdlib-arm64-v8a.imy",
+      "path": "_lsprof.cpython-310.so",
+      "bytes": 18488,
+      "sha256": "6f5296c20b831697f1184c2dce12cccdab7f6be74e0623167386cbce90309af7",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "86b25c80cc4b6f0e6386b60ac6825f6d1f5751e9",
+      "android_note": {
+        "api_level": 24,
+        "ndk_revision": "r27d",
+        "ndk_build": "13750724"
+      }
+    },
+    {
+      "container": "assets/chaquopy/stdlib-arm64-v8a.imy",
+      "path": "_md5.cpython-310.so",
+      "bytes": 14096,
+      "sha256": "17bb3d2166f38abc3377a9a92835f14eb272f323ee9e5f03fd169280b151221c",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "c1fd0309ea07c3677cfb8d7ba275748aed261b94",
+      "android_note": {
+        "api_level": 24,
+        "ndk_revision": "r27d",
+        "ndk_build": "13750724"
+      }
+    },
+    {
+      "container": "assets/chaquopy/stdlib-arm64-v8a.imy",
+      "path": "_multibytecodec.cpython-310.so",
+      "bytes": 38520,
+      "sha256": "a3d294f7bbb4e246db3fc153d0f0d30d34ee21751feaa75f098d150fe703020b",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "9b5af8df6735dfb7573805248ac9b1134b44c2a2",
+      "android_note": {
+        "api_level": 24,
+        "ndk_revision": "r27d",
+        "ndk_build": "13750724"
+      }
+    },
+    {
+      "container": "assets/chaquopy/stdlib-arm64-v8a.imy",
+      "path": "_multiprocessing.cpython-310.so",
+      "bytes": 16656,
+      "sha256": "223c5f86d1c7059d18ef9a4e6488f31e8d76ab7864b8988edc16c8c36bcd3dfe",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "a5f97b08c4214d7313d48584bd261fbaf46d7c0c",
+      "android_note": {
+        "api_level": 24,
+        "ndk_revision": "r27d",
+        "ndk_build": "13750724"
+      }
+    },
+    {
+      "container": "assets/chaquopy/stdlib-arm64-v8a.imy",
+      "path": "_opcode.cpython-310.so",
+      "bytes": 6392,
+      "sha256": "5a4b5cbe0f95f5ba981046c822c4ec5562bff8464486cdcf5095720a5032e875",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "39eef4adbb71c45820bf3fdeaae113c569aed812",
+      "android_note": {
+        "api_level": 24,
+        "ndk_revision": "r27d",
+        "ndk_build": "13750724"
+      }
+    },
+    {
+      "container": "assets/chaquopy/stdlib-arm64-v8a.imy",
+      "path": "_pickle.cpython-310.so",
+      "bytes": 121096,
+      "sha256": "b5925b87ea89d76064f438ece1e66bd808cae987a618498ceff5a8f921d5964f",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "0e8d57e0822b30f85e99c53580eee437fef1f1d9",
+      "android_note": {
+        "api_level": 24,
+        "ndk_revision": "r27d",
+        "ndk_build": "13750724"
+      }
+    },
+    {
+      "container": "assets/chaquopy/stdlib-arm64-v8a.imy",
+      "path": "_posixsubprocess.cpython-310.so",
+      "bytes": 16840,
+      "sha256": "baf3d365309cadea6231e2eb4c33a45d5d0b4476dd774ef7b767137bf35bab36",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "f20634f2ddf40abf1448e4476ce85afad2cc86ca",
+      "android_note": {
+        "api_level": 24,
+        "ndk_revision": "r27d",
+        "ndk_build": "13750724"
+      }
+    },
+    {
+      "container": "assets/chaquopy/stdlib-arm64-v8a.imy",
+      "path": "_queue.cpython-310.so",
+      "bytes": 14872,
+      "sha256": "afca54e5aae5e2de5320b175fd5567fdfcc751f89d84816019171459510278f6",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "b49053aec710458eed2d5abd674d368283c40840",
+      "android_note": {
+        "api_level": 24,
+        "ndk_revision": "r27d",
+        "ndk_build": "13750724"
+      }
+    },
+    {
+      "container": "assets/chaquopy/stdlib-arm64-v8a.imy",
+      "path": "_sha1.cpython-310.so",
+      "bytes": 14912,
+      "sha256": "adc09df71e11c6b52d50bd1eabb2e800892dacc190911164c87d5595dd04fb61",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "e2d912ed7a7ab84a0bf22b5505bdf1505e64f59c",
+      "android_note": {
+        "api_level": 24,
+        "ndk_revision": "r27d",
+        "ndk_build": "13750724"
+      }
+    },
+    {
+      "container": "assets/chaquopy/stdlib-arm64-v8a.imy",
+      "path": "_sha256.cpython-310.so",
+      "bytes": 19680,
+      "sha256": "e399ff01eafe5b1797eeeb061d419b9698d3af0e3af074a5fb6ec9b027503173",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "8e49b8a64d51ffae9f64a03f99c387761f60fb10",
+      "android_note": {
+        "api_level": 24,
+        "ndk_revision": "r27d",
+        "ndk_build": "13750724"
+      }
+    },
+    {
+      "container": "assets/chaquopy/stdlib-arm64-v8a.imy",
+      "path": "_sha3.cpython-310.so",
+      "bytes": 65096,
+      "sha256": "0ec381cea8a37051838b64316c30c4062b07725197a404b7e5f219aa588872d8",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "568247cab98033bb18f408faf8a4a751ac24c394",
+      "android_note": {
+        "api_level": 24,
+        "ndk_revision": "r27d",
+        "ndk_build": "13750724"
+      }
+    },
+    {
+      "container": "assets/chaquopy/stdlib-arm64-v8a.imy",
+      "path": "_socket.cpython-310.so",
+      "bytes": 93688,
+      "sha256": "3ea1c081475620b4854fb28c252f3e24afc56910d86f753765681976fc143bc2",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "8954c696ac2d6e205deaac9b05361aaee2e50de7",
+      "android_note": {
+        "api_level": 24,
+        "ndk_revision": "r27d",
+        "ndk_build": "13750724"
+      }
+    },
+    {
+      "container": "assets/chaquopy/stdlib-arm64-v8a.imy",
+      "path": "_sqlite3.cpython-310.so",
+      "bytes": 88424,
+      "sha256": "2dfb49d829abf1256d52f3d09aebbbf14f009c5d857d5f0e231f5c55746d468e",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libsqlite3_python.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "dcc2fb146ec777ab8d07f7e0b5a84a28c2aef61e",
+      "android_note": {
+        "api_level": 24,
+        "ndk_revision": "r27d",
+        "ndk_build": "13750724"
+      }
+    },
+    {
+      "container": "assets/chaquopy/stdlib-arm64-v8a.imy",
+      "path": "_ssl.cpython-310.so",
+      "bytes": 215984,
+      "sha256": "3cd5ce8ad673a0cbc29a0beeac9de2133206f8a63fc4025d51e4f01011790a6d",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libssl_python.so",
+        "libcrypto_python.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "d9ada88de06843376b2eef5e0cc5983f46e1b856",
+      "android_note": {
+        "api_level": 24,
+        "ndk_revision": "r27d",
+        "ndk_build": "13750724"
+      }
+    },
+    {
+      "container": "assets/chaquopy/stdlib-arm64-v8a.imy",
+      "path": "_statistics.cpython-310.so",
+      "bytes": 6680,
+      "sha256": "bbbb13f41810094ec3dadf35059087955d832dff33d2034c6b83e68c09f8233d",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "51bc43019a90a81112b83f239e04bb8c614d3969",
+      "android_note": {
+        "api_level": 24,
+        "ndk_revision": "r27d",
+        "ndk_build": "13750724"
+      }
+    },
+    {
+      "container": "assets/chaquopy/stdlib-arm64-v8a.imy",
+      "path": "_xxsubinterpreters.cpython-310.so",
+      "bytes": 34288,
+      "sha256": "4c552bd689a43bef6721d237cdb6fc552bacf5a00502395aba91445d1a18ecc8",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "85d1c04ef8c1b8d2ced44c99fea16ff4acf8ab3f",
+      "android_note": {
+        "api_level": 24,
+        "ndk_revision": "r27d",
+        "ndk_build": "13750724"
+      }
+    },
+    {
+      "container": "assets/chaquopy/stdlib-arm64-v8a.imy",
+      "path": "_xxtestfuzz.cpython-310.so",
+      "bytes": 12200,
+      "sha256": "e78a913cfee12bd5bd7e8f5b8589f6f22580b767949b120663d41ca3c40d87e2",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "4bd3b9fb8978a814dc5e8b2a845a7b0a8d6bfa61",
+      "android_note": {
+        "api_level": 24,
+        "ndk_revision": "r27d",
+        "ndk_build": "13750724"
+      }
+    },
+    {
+      "container": "assets/chaquopy/stdlib-arm64-v8a.imy",
+      "path": "_zoneinfo.cpython-310.so",
+      "bytes": 29472,
+      "sha256": "c3e1de6b43b25734a10f5df54f542200a8b1d118f80b8c156216bbb5afd8bd0d",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "fd3691a24b29c33e5021129345e8a42778a4de0c",
+      "android_note": {
+        "api_level": 24,
+        "ndk_revision": "r27d",
+        "ndk_build": "13750724"
+      }
+    },
+    {
+      "container": "assets/chaquopy/stdlib-arm64-v8a.imy",
+      "path": "array.cpython-310.so",
+      "bytes": 55168,
+      "sha256": "3b977e81908fccad9169d937decd07b0d68e743bd566160da7fed54aece02571",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "e095957e36b93383321a8e1a30f39369fc732ae2",
+      "android_note": {
+        "api_level": 24,
+        "ndk_revision": "r27d",
+        "ndk_build": "13750724"
+      }
+    },
+    {
+      "container": "assets/chaquopy/stdlib-arm64-v8a.imy",
+      "path": "audioop.cpython-310.so",
+      "bytes": 41688,
+      "sha256": "d03f04a7326034effd7ac102411764e8fea467ea1be77d5850a1435c58e41591",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "486fb88747d6e209538a18cd067539865e88b52f",
+      "android_note": {
+        "api_level": 24,
+        "ndk_revision": "r27d",
+        "ndk_build": "13750724"
+      }
+    },
+    {
+      "container": "assets/chaquopy/stdlib-arm64-v8a.imy",
+      "path": "cmath.cpython-310.so",
+      "bytes": 32096,
+      "sha256": "59ee29462e8eb372c6656955a956c334febd777a7a18ac3aa12fbc22e8b47e8e",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "b6c2254063d2263d41553df52d88a597305a2e02",
+      "android_note": {
+        "api_level": 24,
+        "ndk_revision": "r27d",
+        "ndk_build": "13750724"
+      }
+    },
+    {
+      "container": "assets/chaquopy/stdlib-arm64-v8a.imy",
+      "path": "fcntl.cpython-310.so",
+      "bytes": 15640,
+      "sha256": "0b8c7c9061b9eb8a03bef67e473a8d73c3e0da74328867e66c4e5df18918be55",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "1e9d7b42427b90474a6843e22e54e3f345ddd453",
+      "android_note": {
+        "api_level": 24,
+        "ndk_revision": "r27d",
+        "ndk_build": "13750724"
+      }
+    },
+    {
+      "container": "assets/chaquopy/stdlib-arm64-v8a.imy",
+      "path": "ossaudiodev.cpython-310.so",
+      "bytes": 29392,
+      "sha256": "4716fc5f6c65e1400595b911c1d49c8396e18b7a50647450e211d83a487806a6",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "f929f8668c13e8dea7bbfdcd56ad426a5594253c",
+      "android_note": {
+        "api_level": 24,
+        "ndk_revision": "r27d",
+        "ndk_build": "13750724"
+      }
+    },
+    {
+      "container": "assets/chaquopy/stdlib-arm64-v8a.imy",
+      "path": "pyexpat.cpython-310.so",
+      "bytes": 237760,
+      "sha256": "4cba1978f4d6644b8b7857b6bd6057d5de577e2e95da70a08fe684ed4dfc6d7d",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "4fec94fd1e4acbdf6a6a49fb1dfb36ebdfca20c8",
+      "android_note": {
+        "api_level": 24,
+        "ndk_revision": "r27d",
+        "ndk_build": "13750724"
+      }
+    },
+    {
+      "container": "assets/chaquopy/stdlib-arm64-v8a.imy",
+      "path": "resource.cpython-310.so",
+      "bytes": 13928,
+      "sha256": "23a21058e7f0bd0134dfab25f7ad57b1aad3e3d13f41dfb2e7ce547130a6a8fd",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "5a1d1b00e2199cb0277319cb3598a2d1ca790678",
+      "android_note": {
+        "api_level": 24,
+        "ndk_revision": "r27d",
+        "ndk_build": "13750724"
+      }
+    },
+    {
+      "container": "assets/chaquopy/stdlib-arm64-v8a.imy",
+      "path": "select.cpython-310.so",
+      "bytes": 29032,
+      "sha256": "687ce65115babb0886aa448571f89a5430dc68ea4e1aa1f6b7246bb93853fafd",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "e23ec536e0119008237eb0817a9d4bb163a8ad05",
+      "android_note": {
+        "api_level": 24,
+        "ndk_revision": "r27d",
+        "ndk_build": "13750724"
+      }
+    },
+    {
+      "container": "assets/chaquopy/stdlib-arm64-v8a.imy",
+      "path": "syslog.cpython-310.so",
+      "bytes": 10016,
+      "sha256": "f21fa9fc3bb4544137e44622b44988a4b7d557edb33e592ef36d3093403bdbec",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "92b884e6ca5cf85428b8adba28dd44db2d27ef1b",
+      "android_note": {
+        "api_level": 24,
+        "ndk_revision": "r27d",
+        "ndk_build": "13750724"
+      }
+    },
+    {
+      "container": "assets/chaquopy/stdlib-arm64-v8a.imy",
+      "path": "termios.cpython-310.so",
+      "bytes": 25320,
+      "sha256": "bff5274c43da2620507671298f8d10b0d5fe236a9e4074a2b981fbc8eac9c9f3",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "551b2863786aa02547609a64d9df0b4897cd0b8a",
+      "android_note": {
+        "api_level": 24,
+        "ndk_revision": "r27d",
+        "ndk_build": "13750724"
+      }
+    },
+    {
+      "container": "assets/chaquopy/stdlib-arm64-v8a.imy",
+      "path": "unicodedata.cpython-310.so",
+      "bytes": 1111272,
+      "sha256": "3a775e2941787131591a4f4c05983207025a7eeb4ced4cb927fd790a34fe550b",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "84402164336eb5ae7001beb8f25ef9c6d7803938",
+      "android_note": {
+        "api_level": 24,
+        "ndk_revision": "r27d",
+        "ndk_build": "13750724"
+      }
+    },
+    {
+      "container": "assets/chaquopy/stdlib-arm64-v8a.imy",
+      "path": "xxlimited.cpython-310.so",
+      "bytes": 9888,
+      "sha256": "e40d48c203fd980740c3e7902d425c441e0a08a1aac960c368322cc769e81451",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "6c806d82961f9d5be86fd1e38dc57a83ed89f477",
+      "android_note": {
+        "api_level": 24,
+        "ndk_revision": "r27d",
+        "ndk_build": "13750724"
+      }
+    },
+    {
+      "container": "assets/chaquopy/stdlib-arm64-v8a.imy",
+      "path": "xxlimited_35.cpython-310.so",
+      "bytes": 9680,
+      "sha256": "d842293d4cca652b8af1ed59f076b5067e2b20311c249abe46c2184d7af7f629",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "9a7a5cdd26f7bae08166371eb361239086874d48",
+      "android_note": {
+        "api_level": 24,
+        "ndk_revision": "r27d",
+        "ndk_build": "13750724"
+      }
+    },
+    {
+      "container": "APK",
+      "path": "lib/arm64-v8a/libandroidx.graphics.path.so",
+      "bytes": 10096,
+      "sha256": "41e9a793c43a0f4fddb19e33f346bace464f30f888ba7b9eaf96294ea115bfb6",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": "libandroidx.graphics.path.so",
+      "needed": [
+        "libm.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "a7846ae06d6bf6cf63fa7c5e056b5de493c71567",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r25c",
+        "ndk_build": "9519653"
+      }
+    },
+    {
+      "container": "APK",
+      "path": "lib/arm64-v8a/libchaquopy_java.so",
+      "bytes": 154688,
+      "sha256": "e09f5aa3787ebfa71b7b44e947b8f99918b6f895af45e95f3e58880f11476323",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": "libchaquopy_java-3.10.so",
+      "needed": [
+        "libpython3.10.so",
+        "liblog.so",
+        "libm.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "b07ddd5c066a655308f26cfe37a471803cbd718e",
+      "android_note": {
+        "api_level": 24,
+        "ndk_revision": "r27d",
+        "ndk_build": "13750724"
+      }
+    },
+    {
+      "container": "APK",
+      "path": "lib/arm64-v8a/libcrypto_chaquopy.so",
+      "bytes": 3784,
+      "sha256": "766c1744b32da624ca78d3996806b43631f28222576ba80bb5688e5c3041f0be",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": "libcrypto_chaquopy.so",
+      "needed": [
+        "libm.so",
+        "libcrypto_python.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "96f3ce6e50adc8358b5b400fc631065e4f5c024b",
+      "android_note": {
+        "api_level": 24,
+        "ndk_revision": "r27d",
+        "ndk_build": "13750724"
+      }
+    },
+    {
+      "container": "APK",
+      "path": "lib/arm64-v8a/libcrypto_python.so",
+      "bytes": 4544368,
+      "sha256": "e13734377377603cda9c2ea6d6171fc4d639d8a0768050a8a22cdaa3b40f0ece",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": "libcrypto_python.so",
+      "needed": [
+        "libm.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "38a4e6084dca632546537db84d4b78580823557a",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r27c",
+        "ndk_build": "12479018"
+      }
+    },
+    {
+      "container": "APK",
+      "path": "lib/arm64-v8a/libpython3.10.so",
+      "bytes": 3485232,
+      "sha256": "0937b88461e63fcfcc54ac6d70d23bda0dfd382d2f2bed7395888546e1364ae9",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": null,
+      "needed": [
+        "libm.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "946c33dcfb15ca0a3b1a61bb128bd6636417b928",
+      "android_note": {
+        "api_level": 24,
+        "ndk_revision": "r27d",
+        "ndk_build": "13750724"
+      }
+    },
+    {
+      "container": "APK",
+      "path": "lib/arm64-v8a/libpython3.so",
+      "bytes": 3768,
+      "sha256": "9b5fcf7a0971d186528687401713651c5a1ae3e8dcd80e69af13d5506aaa96bc",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": "libpython3.so",
+      "needed": [
+        "libm.so",
+        "libpython3.10.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "45a21eb0a8bb298ba8b1c7df310f091b4fd62277",
+      "android_note": {
+        "api_level": 24,
+        "ndk_revision": "r27d",
+        "ndk_build": "13750724"
+      }
+    },
+    {
+      "container": "APK",
+      "path": "lib/arm64-v8a/libsqlite3_chaquopy.so",
+      "bytes": 3784,
+      "sha256": "1e348dceef9c46754e6be14f2a58e6d34441afb03974b36fa0710f8ee50ebf2d",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": "libsqlite3_chaquopy.so",
+      "needed": [
+        "libm.so",
+        "libsqlite3_python.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "dd0823cde3e0e31b505a31d3c968d5167c17f55a",
+      "android_note": {
+        "api_level": 24,
+        "ndk_revision": "r27d",
+        "ndk_build": "13750724"
+      }
+    },
+    {
+      "container": "APK",
+      "path": "lib/arm64-v8a/libsqlite3_python.so",
+      "bytes": 1217120,
+      "sha256": "e8c9c26012244a175013d17188a65300abedb946bd959b5b59fc19b63dfb92b9",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": "libsqlite3_python.so",
+      "needed": [
+        "libm.so",
+        "libz.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "77641687ff77493e08c7fd5891aa7b5886e01e5f",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r27c",
+        "ndk_build": "12479018"
+      }
+    },
+    {
+      "container": "APK",
+      "path": "lib/arm64-v8a/libssl_chaquopy.so",
+      "bytes": 3768,
+      "sha256": "024d7a7696e789443642645df35929994aa8a4a3cb4d46b2fe7415d64f9a2282",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": "libssl_chaquopy.so",
+      "needed": [
+        "libm.so",
+        "libssl_python.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "866a418e57aec0677df457b06794e126195a3465",
+      "android_note": {
+        "api_level": 24,
+        "ndk_revision": "r27d",
+        "ndk_build": "13750724"
+      }
+    },
+    {
+      "container": "APK",
+      "path": "lib/arm64-v8a/libssl_python.so",
+      "bytes": 963112,
+      "sha256": "c54e3be0d21c43d908b0891d8c8775785f4045c168d21105b7284f8895383944",
+      "format": "ELF",
+      "machine": "AArch64",
+      "elf_class": "ELF64",
+      "soname": "libssl_python.so",
+      "needed": [
+        "libm.so",
+        "libcrypto_python.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "build_id": "e38198532ba0bc9064839e459378b7f7352b49c6",
+      "android_note": {
+        "api_level": 21,
+        "ndk_revision": "r27c",
+        "ndk_build": "12479018"
+      }
+    }
+  ],
+  "limitations": [
+    "DT_NEEDED y SONAME no prueban la resolución efectiva en tiempo de ejecución; no incluyen carga dinámica ni enlace estático.",
+    "Notas NDK y cadenas de versión son evidencia del binario, no certificación de fuentes correspondientes.",
+    "Wasm, código Java y paquetes R no están incluidos en este análisis ELF."
+  ]
+}

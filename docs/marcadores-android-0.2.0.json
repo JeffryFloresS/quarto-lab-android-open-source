@@ -1,0 +1,413 @@
+{
+  "apk_sha256": "51afadabc67ed7bb15ff2c881db8c03e0c79c3d4ddef1d20fe620cd83f794384",
+  "android_version_markers": [
+    {
+      "container": "APK",
+      "path": "META-INF/androidx.activity_activity-compose.version",
+      "bytes": 6,
+      "sha256": "272bc91e0090267f931e4afb8cbf47facd446b6556710cfe5f70621caeb8bb19",
+      "value": "1.9.3",
+      "looks_like_version": true
+    },
+    {
+      "container": "APK",
+      "path": "META-INF/androidx.activity_activity-ktx.version",
+      "bytes": 6,
+      "sha256": "272bc91e0090267f931e4afb8cbf47facd446b6556710cfe5f70621caeb8bb19",
+      "value": "1.9.3",
+      "looks_like_version": true
+    },
+    {
+      "container": "APK",
+      "path": "META-INF/androidx.activity_activity.version",
+      "bytes": 6,
+      "sha256": "272bc91e0090267f931e4afb8cbf47facd446b6556710cfe5f70621caeb8bb19",
+      "value": "1.9.3",
+      "looks_like_version": true
+    },
+    {
+      "container": "APK",
+      "path": "META-INF/androidx.annotation_annotation-experimental.version",
+      "bytes": 6,
+      "sha256": "7d072b48526b023950e4c48db01e8c273554a6401119f5691e7589ba9bc65d9d",
+      "value": "1.4.1",
+      "looks_like_version": true
+    },
+    {
+      "container": "APK",
+      "path": "META-INF/androidx.arch.core_core-runtime.version",
+      "bytes": 67,
+      "sha256": "1b7c606370188534dac5561fba2b2988093829697fce9e6e8832e9291d24ed00",
+      "value": "task ':arch:core:core-runtime:writeVersionFile' property 'version'",
+      "looks_like_version": false
+    },
+    {
+      "container": "APK",
+      "path": "META-INF/androidx.autofill_autofill.version",
+      "bytes": 6,
+      "sha256": "59854984853104df5c353e2f681a15fc7924742f9a2e468c29af248dce45ce03",
+      "value": "1.0.0",
+      "looks_like_version": true
+    },
+    {
+      "container": "APK",
+      "path": "META-INF/androidx.compose.animation_animation-core.version",
+      "bytes": 6,
+      "sha256": "406b9efb67a070bc32c23c3ac6c886a8d25cfac10b1861ef92e4166708aa6ce1",
+      "value": "1.7.6",
+      "looks_like_version": true
+    },
+    {
+      "container": "APK",
+      "path": "META-INF/androidx.compose.animation_animation.version",
+      "bytes": 6,
+      "sha256": "406b9efb67a070bc32c23c3ac6c886a8d25cfac10b1861ef92e4166708aa6ce1",
+      "value": "1.7.6",
+      "looks_like_version": true
+    },
+    {
+      "container": "APK",
+      "path": "META-INF/androidx.compose.foundation_foundation-layout.version",
+      "bytes": 6,
+      "sha256": "406b9efb67a070bc32c23c3ac6c886a8d25cfac10b1861ef92e4166708aa6ce1",
+      "value": "1.7.6",
+      "looks_like_version": true
+    },
+    {
+      "container": "APK",
+      "path": "META-INF/androidx.compose.foundation_foundation.version",
+      "bytes": 6,
+      "sha256": "406b9efb67a070bc32c23c3ac6c886a8d25cfac10b1861ef92e4166708aa6ce1",
+      "value": "1.7.6",
+      "looks_like_version": true
+    },
+    {
+      "container": "APK",
+      "path": "META-INF/androidx.compose.material3_material3.version",
+      "bytes": 6,
+      "sha256": "10e2e117b01523891ca271a615ae36e9d5e52348fd7d642f66727602c1b8dcbe",
+      "value": "1.3.1",
+      "looks_like_version": true
+    },
+    {
+      "container": "APK",
+      "path": "META-INF/androidx.compose.material_material-icons-core.version",
+      "bytes": 6,
+      "sha256": "406b9efb67a070bc32c23c3ac6c886a8d25cfac10b1861ef92e4166708aa6ce1",
+      "value": "1.7.6",
+      "looks_like_version": true
+    },
+    {
+      "container": "APK",
+      "path": "META-INF/androidx.compose.material_material-icons-extended.version",
+      "bytes": 6,
+      "sha256": "406b9efb67a070bc32c23c3ac6c886a8d25cfac10b1861ef92e4166708aa6ce1",
+      "value": "1.7.6",
+      "looks_like_version": true
+    },
+    {
+      "container": "APK",
+      "path": "META-INF/androidx.compose.material_material-ripple.version",
+      "bytes": 6,
+      "sha256": "406b9efb67a070bc32c23c3ac6c886a8d25cfac10b1861ef92e4166708aa6ce1",
+      "value": "1.7.6",
+      "looks_like_version": true
+    },
+    {
+      "container": "APK",
+      "path": "META-INF/androidx.compose.runtime_runtime-saveable.version",
+      "bytes": 6,
+      "sha256": "406b9efb67a070bc32c23c3ac6c886a8d25cfac10b1861ef92e4166708aa6ce1",
+      "value": "1.7.6",
+      "looks_like_version": true
+    },
+    {
+      "container": "APK",
+      "path": "META-INF/androidx.compose.runtime_runtime.version",
+      "bytes": 6,
+      "sha256": "406b9efb67a070bc32c23c3ac6c886a8d25cfac10b1861ef92e4166708aa6ce1",
+      "value": "1.7.6",
+      "looks_like_version": true
+    },
+    {
+      "container": "APK",
+      "path": "META-INF/androidx.compose.ui_ui-geometry.version",
+      "bytes": 6,
+      "sha256": "406b9efb67a070bc32c23c3ac6c886a8d25cfac10b1861ef92e4166708aa6ce1",
+      "value": "1.7.6",
+      "looks_like_version": true
+    },
+    {
+      "container": "APK",
+      "path": "META-INF/androidx.compose.ui_ui-graphics.version",
+      "bytes": 6,
+      "sha256": "406b9efb67a070bc32c23c3ac6c886a8d25cfac10b1861ef92e4166708aa6ce1",
+      "value": "1.7.6",
+      "looks_like_version": true
+    },
+    {
+      "container": "APK",
+      "path": "META-INF/androidx.compose.ui_ui-text.version",
+      "bytes": 6,
+      "sha256": "406b9efb67a070bc32c23c3ac6c886a8d25cfac10b1861ef92e4166708aa6ce1",
+      "value": "1.7.6",
+      "looks_like_version": true
+    },
+    {
+      "container": "APK",
+      "path": "META-INF/androidx.compose.ui_ui-unit.version",
+      "bytes": 6,
+      "sha256": "406b9efb67a070bc32c23c3ac6c886a8d25cfac10b1861ef92e4166708aa6ce1",
+      "value": "1.7.6",
+      "looks_like_version": true
+    },
+    {
+      "container": "APK",
+      "path": "META-INF/androidx.compose.ui_ui-util.version",
+      "bytes": 6,
+      "sha256": "406b9efb67a070bc32c23c3ac6c886a8d25cfac10b1861ef92e4166708aa6ce1",
+      "value": "1.7.6",
+      "looks_like_version": true
+    },
+    {
+      "container": "APK",
+      "path": "META-INF/androidx.compose.ui_ui.version",
+      "bytes": 6,
+      "sha256": "406b9efb67a070bc32c23c3ac6c886a8d25cfac10b1861ef92e4166708aa6ce1",
+      "value": "1.7.6",
+      "looks_like_version": true
+    },
+    {
+      "container": "APK",
+      "path": "META-INF/androidx.core_core-ktx.version",
+      "bytes": 7,
+      "sha256": "d5b1f46669d1cff3be556b1656732c8777ad8ad3f3d05459cfb11dadb1f17d19",
+      "value": "1.15.0",
+      "looks_like_version": true
+    },
+    {
+      "container": "APK",
+      "path": "META-INF/androidx.core_core.version",
+      "bytes": 7,
+      "sha256": "d5b1f46669d1cff3be556b1656732c8777ad8ad3f3d05459cfb11dadb1f17d19",
+      "value": "1.15.0",
+      "looks_like_version": true
+    },
+    {
+      "container": "APK",
+      "path": "META-INF/androidx.customview_customview-poolingcontainer.version",
+      "bytes": 6,
+      "sha256": "59854984853104df5c353e2f681a15fc7924742f9a2e468c29af248dce45ce03",
+      "value": "1.0.0",
+      "looks_like_version": true
+    },
+    {
+      "container": "APK",
+      "path": "META-INF/androidx.emoji2_emoji2.version",
+      "bytes": 6,
+      "sha256": "64d23f858ef51b0f996e4966d4e27c0371b437e2d2787890b1f7ad22d4ec5663",
+      "value": "1.3.0",
+      "looks_like_version": true
+    },
+    {
+      "container": "APK",
+      "path": "META-INF/androidx.graphics_graphics-path.version",
+      "bytes": 6,
+      "sha256": "44e161e4495cac2cf7858043e9e6418e9579f0ddcfae826f9a372622968ce066",
+      "value": "1.0.1",
+      "looks_like_version": true
+    },
+    {
+      "container": "APK",
+      "path": "META-INF/androidx.interpolator_interpolator.version",
+      "bytes": 6,
+      "sha256": "59854984853104df5c353e2f681a15fc7924742f9a2e468c29af248dce45ce03",
+      "value": "1.0.0",
+      "looks_like_version": true
+    },
+    {
+      "container": "APK",
+      "path": "META-INF/androidx.lifecycle_lifecycle-livedata-core.version",
+      "bytes": 6,
+      "sha256": "f48da3d32b75f2a1f076aeb96afbffb54ee311bb42e7ff5952e818b275a60368",
+      "value": "2.8.7",
+      "looks_like_version": true
+    },
+    {
+      "container": "APK",
+      "path": "META-INF/androidx.lifecycle_lifecycle-process.version",
+      "bytes": 6,
+      "sha256": "f48da3d32b75f2a1f076aeb96afbffb54ee311bb42e7ff5952e818b275a60368",
+      "value": "2.8.7",
+      "looks_like_version": true
+    },
+    {
+      "container": "APK",
+      "path": "META-INF/androidx.lifecycle_lifecycle-runtime-compose.version",
+      "bytes": 6,
+      "sha256": "f48da3d32b75f2a1f076aeb96afbffb54ee311bb42e7ff5952e818b275a60368",
+      "value": "2.8.7",
+      "looks_like_version": true
+    },
+    {
+      "container": "APK",
+      "path": "META-INF/androidx.lifecycle_lifecycle-runtime-ktx.version",
+      "bytes": 6,
+      "sha256": "f48da3d32b75f2a1f076aeb96afbffb54ee311bb42e7ff5952e818b275a60368",
+      "value": "2.8.7",
+      "looks_like_version": true
+    },
+    {
+      "container": "APK",
+      "path": "META-INF/androidx.lifecycle_lifecycle-runtime.version",
+      "bytes": 6,
+      "sha256": "f48da3d32b75f2a1f076aeb96afbffb54ee311bb42e7ff5952e818b275a60368",
+      "value": "2.8.7",
+      "looks_like_version": true
+    },
+    {
+      "container": "APK",
+      "path": "META-INF/androidx.lifecycle_lifecycle-viewmodel-compose.version",
+      "bytes": 6,
+      "sha256": "f48da3d32b75f2a1f076aeb96afbffb54ee311bb42e7ff5952e818b275a60368",
+      "value": "2.8.7",
+      "looks_like_version": true
+    },
+    {
+      "container": "APK",
+      "path": "META-INF/androidx.lifecycle_lifecycle-viewmodel-ktx.version",
+      "bytes": 6,
+      "sha256": "f48da3d32b75f2a1f076aeb96afbffb54ee311bb42e7ff5952e818b275a60368",
+      "value": "2.8.7",
+      "looks_like_version": true
+    },
+    {
+      "container": "APK",
+      "path": "META-INF/androidx.lifecycle_lifecycle-viewmodel-savedstate.version",
+      "bytes": 6,
+      "sha256": "f48da3d32b75f2a1f076aeb96afbffb54ee311bb42e7ff5952e818b275a60368",
+      "value": "2.8.7",
+      "looks_like_version": true
+    },
+    {
+      "container": "APK",
+      "path": "META-INF/androidx.lifecycle_lifecycle-viewmodel.version",
+      "bytes": 6,
+      "sha256": "f48da3d32b75f2a1f076aeb96afbffb54ee311bb42e7ff5952e818b275a60368",
+      "value": "2.8.7",
+      "looks_like_version": true
+    },
+    {
+      "container": "APK",
+      "path": "META-INF/androidx.navigation_navigation-common-ktx.version",
+      "bytes": 6,
+      "sha256": "df1848d4e64f7bf7bd7152564493394949f7115de17ff677725d3eac8e2329b5",
+      "value": "2.8.5",
+      "looks_like_version": true
+    },
+    {
+      "container": "APK",
+      "path": "META-INF/androidx.navigation_navigation-common.version",
+      "bytes": 6,
+      "sha256": "df1848d4e64f7bf7bd7152564493394949f7115de17ff677725d3eac8e2329b5",
+      "value": "2.8.5",
+      "looks_like_version": true
+    },
+    {
+      "container": "APK",
+      "path": "META-INF/androidx.navigation_navigation-compose.version",
+      "bytes": 6,
+      "sha256": "df1848d4e64f7bf7bd7152564493394949f7115de17ff677725d3eac8e2329b5",
+      "value": "2.8.5",
+      "looks_like_version": true
+    },
+    {
+      "container": "APK",
+      "path": "META-INF/androidx.navigation_navigation-runtime-ktx.version",
+      "bytes": 6,
+      "sha256": "df1848d4e64f7bf7bd7152564493394949f7115de17ff677725d3eac8e2329b5",
+      "value": "2.8.5",
+      "looks_like_version": true
+    },
+    {
+      "container": "APK",
+      "path": "META-INF/androidx.navigation_navigation-runtime.version",
+      "bytes": 6,
+      "sha256": "df1848d4e64f7bf7bd7152564493394949f7115de17ff677725d3eac8e2329b5",
+      "value": "2.8.5",
+      "looks_like_version": true
+    },
+    {
+      "container": "APK",
+      "path": "META-INF/androidx.profileinstaller_profileinstaller.version",
+      "bytes": 6,
+      "sha256": "10e2e117b01523891ca271a615ae36e9d5e52348fd7d642f66727602c1b8dcbe",
+      "value": "1.3.1",
+      "looks_like_version": true
+    },
+    {
+      "container": "APK",
+      "path": "META-INF/androidx.savedstate_savedstate-ktx.version",
+      "bytes": 6,
+      "sha256": "6cf4e084b47f33c9b02ef79279d157833868f8f70514169a768be353ee328fea",
+      "value": "1.2.1",
+      "looks_like_version": true
+    },
+    {
+      "container": "APK",
+      "path": "META-INF/androidx.savedstate_savedstate.version",
+      "bytes": 6,
+      "sha256": "6cf4e084b47f33c9b02ef79279d157833868f8f70514169a768be353ee328fea",
+      "value": "1.2.1",
+      "looks_like_version": true
+    },
+    {
+      "container": "APK",
+      "path": "META-INF/androidx.startup_startup-runtime.version",
+      "bytes": 6,
+      "sha256": "cc52f678848b814373757b460383bf61960e4943c203735adde0a350b3e50989",
+      "value": "1.1.1",
+      "looks_like_version": true
+    },
+    {
+      "container": "APK",
+      "path": "META-INF/androidx.tracing_tracing.version",
+      "bytes": 6,
+      "sha256": "1e5b51cde515396a9fa762909cf8ca6584ccc564b325d2eebeea76175fe95c4d",
+      "value": "1.2.0",
+      "looks_like_version": true
+    },
+    {
+      "container": "APK",
+      "path": "META-INF/androidx.versionedparcelable_versionedparcelable.version",
+      "bytes": 6,
+      "sha256": "cc52f678848b814373757b460383bf61960e4943c203735adde0a350b3e50989",
+      "value": "1.1.1",
+      "looks_like_version": true
+    },
+    {
+      "container": "APK",
+      "path": "META-INF/androidx.webkit_webkit.version",
+      "bytes": 7,
+      "sha256": "d723798f2436b46872ee9a012632d6f5602ab9297be05780a79ba29733f8a532",
+      "value": "1.12.1",
+      "looks_like_version": true
+    },
+    {
+      "container": "APK",
+      "path": "META-INF/kotlinx_coroutines_android.version",
+      "bytes": 5,
+      "sha256": "7717cbf90c63a3b096008763a02066239916fa9916f98254d1aa3b2470830fcd",
+      "value": "1.9.0",
+      "looks_like_version": true
+    },
+    {
+      "container": "APK",
+      "path": "META-INF/kotlinx_coroutines_core.version",
+      "bytes": 5,
+      "sha256": "7717cbf90c63a3b096008763a02066239916fa9916f98254d1aa3b2470830fcd",
+      "value": "1.9.0",
+      "looks_like_version": true
+    }
+  ]
+}
