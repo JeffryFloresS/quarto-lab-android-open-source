@@ -35,3 +35,12 @@ El [manifiesto de procedencia](docs/fuentes-r-0.2.0.json) registra los archivos 
 Este resultado **no demuestra** que los archivos sean el código fuente correspondiente completo de los binarios Wasm. En particular, falta comprobar los commits de construcción usados por r-wasm, las modificaciones y las herramientas/dependencias de la compilación, y las obligaciones de distribución de los otros componentes. El [recolector](scripts/recolectar_fuentes_r.py) no ejecuta ni extrae archivos descargados. No se ofrece el APK como descarga pública hasta resolver la auditoría.
 
 Referencias: [CRAN Sources](https://cran.r-project.org/sources.html), [Building R Packages](https://docs.r-wasm.org/webr/v0.6.0/building.html).
+
+
+## Inventario ampliado de componentes, archivos internos y marcadores
+
+El [registro complementario](docs/componentes-apk-0.2.0.json) se obtuvo sobre el mismo APK firmado 0.2.0, SHA-256 `51afadabc67ed7bb15ff2c881db8c03e0c79c3d4ddef1d20fe620cd83f794384`, y el lockfile de la etiqueta original (idéntico al de esta edición pública). Descubre 290 archivos nativos por extensión (285 ELF y 5 Wasm: incluye los archivos .imy de Chaquopy y las imágenes VFS de webR), 190 archivos de fuente por extensión (111 huellas distintas), 89 candidatos a avisos por nombre (85 huellas distintas), y 51 marcadores Android/Kotlin de versión, uno sin valor convencional. Se identificaron 45 entradas npm no exclusivamente de desarrollo y 58 exclusivamente de desarrollo, según lockfile. Las rutas, tamaños y huellas se registran sin distribuir el APK ni ejecutar su código. El inventario anterior no cubría los .imy ni VFS salvo los metadatos de las distribuciones Python.
+
+Los marcadores de Android no son un grafo Maven resuelto; el lockfile no prueba que cada módulo aparezca efectivamente en el bundle. Los avisos candidatos deben revisarse y no necesariamente son textos de licencia. No se incluyen dependencias estáticamente enlazadas ni todos los archivos internos de los paquetes R .tgz. Queda recuperar y comprobar los textos y fuentes correspondientes, las recetas y modificaciones de compilación y la cobertura de avisos, antes de distribuir públicamente el binario.
+
+Reproducción: `python3 scripts/auditar_componentes_apk.py Quarto-Lab-0.2.0.apk --lock web/package-lock.json --output componentes.json`. Prueba sintética: `python3 scripts/test_auditar_componentes_apk.py`.
