@@ -1,0 +1,50 @@
+{
+  "apk_sha256": "51afadabc67ed7bb15ff2c881db8c03e0c79c3d4ddef1d20fe620cd83f794384",
+  "evidence": {
+    "library": "libc++_shared.so",
+    "android_note": "r27-beta1 11883388",
+    "comment_revision": "d8003a456d14a3deb8054cdaa529ffbf02d9b262",
+    "chaquopy_version": "180000",
+    "source_config_version": "180000"
+  },
+  "source_commit": {
+    "sha": "d8003a456d14a3deb8054cdaa529ffbf02d9b262",
+    "tree": "e4af973fdec66e0ca51072c68b1a85a1b24297e0",
+    "parents": [
+      "477610d4d0d988e69dbc3fae4fe86bff3f07f2b5",
+      "3c92011b600bdf70424e2547594dd461fe411a41"
+    ],
+    "message": "Merge 3c92011b60 for LLVM update to 522817\n\nTest: presubmit\nChange-Id: If946b1b427b2a2434b8a06b042b8954200aa0c92"
+  },
+  "source_paths": [
+    {
+      "path": "libcxx/LICENSE.TXT",
+      "blob": "e159d283443f92ac78b964d2bccebe8f95d5d445",
+      "url": "https://github.com/llvm/llvm-project/blob/d8003a456d14a3deb8054cdaa529ffbf02d9b262/libcxx/LICENSE.TXT"
+    },
+    {
+      "path": "libcxxabi/LICENSE.TXT",
+      "blob": "b75c0441bcd5be32b5a07e2a1ffc7e67b6d99f16",
+      "url": "https://github.com/llvm/llvm-project/blob/d8003a456d14a3deb8054cdaa529ffbf02d9b262/libcxxabi/LICENSE.TXT"
+    },
+    {
+      "path": "libunwind/LICENSE.TXT",
+      "blob": "1e3120621caeb62648745a42f7a9a25d1e2731ab",
+      "url": "https://github.com/llvm/llvm-project/blob/d8003a456d14a3deb8054cdaa529ffbf02d9b262/libunwind/LICENSE.TXT"
+    },
+    {
+      "path": "llvm/LICENSE.TXT",
+      "blob": "fa6ac540007032cbd0ec772a1c72e6cb5527a4fe",
+      "url": "https://github.com/llvm/llvm-project/blob/d8003a456d14a3deb8054cdaa529ffbf02d9b262/llvm/LICENSE.TXT"
+    },
+    {
+      "path": "libcxx/include/__config",
+      "blob": "adff13e714cb642a1ef7a9749942ef42d90e1aa0",
+      "url": "https://github.com/llvm/llvm-project/blob/d8003a456d14a3deb8054cdaa529ffbf02d9b262/libcxx/include/__config"
+    }
+  ],
+  "ndk_release_tag": "r27-beta1",
+  "ndk_release_declared_version": "27.0.11718014-beta1",
+  "ndk_release_url": "https://github.com/android/ndk/releases/tag/r27-beta1",
+  "limitation": "El número de compilación de la nota ELF no es el mismo que el que declara la publicación r27-beta1. La revisión LLVM y _LIBCPP_VERSION coinciden con evidencias del APK, pero no acreditan el toolchain exacto, opciones, libcxxabi/libunwind efectivamente enlazados ni fuente correspondiente completa. La recuperación del tarball está pendiente."
+}

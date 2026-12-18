@@ -26,6 +26,7 @@ jobs:
         with:
           node-version: '20'
       - run: python3 -S scripts/test_auditar_componentes_apk.py
+      - run: python3 -S scripts/test_cotejar_fuentes_tipograficas.py
       - run: bash scripts/setup.sh
       - run: npm test --prefix web
       - run: python3 -S scripts/test_paquetes_curados.py --online
