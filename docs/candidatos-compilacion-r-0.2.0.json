@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "selection": "Último commit del DESCRIPTION en espejo CRAN no posterior a la primera compilación conocida que requiere el paquete; candidato cronológico, no versión usada probada.",
+  "rows": [
+    {
+      "name": "cpp11",
+      "version": "0.5.5",
+      "cutoff": "2026-05-13T09:19:24Z",
+      "cran_mirror_commit": "0ac87eeb6b09d16c20b2b98f7af6662d3cf1bdee",
+      "commit_date": "2026-05-06T16:27:44Z",
+      "description_blob": "67b5c976a7882bb0d3ddc5bc776b0b95d3932622",
+      "description_fields": [
+        "License: MIT + file LICENSE",
+        "Depends: R (>= 4.0.0)",
+        "Date/Publication: 2026-05-06 14:40:12 UTC"
+      ]
+    },
+    {
+      "name": "RcppEigen",
+      "version": "0.3.4.0.2",
+      "cutoff": "2026-10-10T08:17:10Z",
+      "cran_mirror_commit": "79a4e57807600c4184f2d4503ea979f560ac9d64",
+      "commit_date": "2024-08-24T16:38:29Z",
+      "description_blob": "20a32832b4aa29d59142a247193325e9772ecd2e",
+      "description_fields": [
+        "License: GPL (>= 2) | file LICENSE",
+        "Depends: R (>= 3.6.0)",
+        "LinkingTo: Rcpp",
+        "Imports: Rcpp (>= 0.11.0), stats, utils",
+        "Date/Publication: 2024-08-24 06:30:02 UTC"
+      ]
+    },
+    {
+      "name": "progress",
+      "version": "1.2.3",
+      "cutoff": "2026-10-12T15:05:04Z",
+      "cran_mirror_commit": "400d3e33782eed49160cbd24728dcd8ccf25ec8d",
+      "commit_date": "2023-12-06T16:42:05Z",
+      "description_blob": "07f110c953c96b6ac834fc59f7bebc2ed85902e0",
+      "description_fields": [
+        "License: MIT + file LICENSE",
+        "Depends: R (>= 3.6)",
+        "Imports: crayon, hms, prettyunits, R6",
+        "Date/Publication: 2023-12-06 10:30:02 UTC"
+      ]
+    },
+    {
+      "name": "prettyunits",
+      "version": "1.2.0",
+      "cutoff": "2026-10-12T15:05:04Z",
+      "cran_mirror_commit": "bb89690be9a66897a8b383c68510b8fd1397647c",
+      "commit_date": "2023-09-24T22:30:45Z",
+      "description_blob": "17ac3c3dcfb7e583b0f18e025d30229101bb728e",
+      "description_fields": [
+        "License: MIT + file LICENSE",
+        "Depends: R(>= 2.10)",
+        "Date/Publication: 2023-09-24 21:10:02 UTC"
+      ]
+    }
+  ]
+}

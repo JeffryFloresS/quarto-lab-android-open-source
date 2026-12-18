@@ -1,0 +1,1756 @@
+{
+  "schema": 1,
+  "source_revision": "8fc4ecf3f7526dfc30c4c1780796e3b293b334ee",
+  "source_sha256": "1a83e4444a3caf98a316b2daf6c269ccb79e19eed5af33eb148ea61b79f7c9b6",
+  "verified_git_blobs": {
+    "R/R-VERSION": "6016e8addc4d0ea9fab0f803ecb49f93541fd44f",
+    "R/Makefile": "ec500c83058852d919c58cf52314fbb03eb918c2",
+    "Dockerfile": "139506cc171e76927ceccc428e8face276acaf2c",
+    "libs/Makefile": "eb29493c44d08626dccc850043ce7da1b8c21f0b",
+    "patches/R-4.6.0/series": "c8a2ab502651f7a1fa9fb5a4722da66548a5eb0a",
+    "configure": "542c759a87dd3268945126b8a2bd5afc4ce2ff7b"
+  },
+  "recipes": [
+    {
+      "name": "cacert",
+      "files": [
+        {
+          "path": "libs/recipes/cacert/rules.mk",
+          "sha256": "5168c7dd3ae7bc010dad226d31a9b17b9b3f9ebf8ace6fef8c43fb5463810e4a"
+        },
+        {
+          "path": "libs/recipes/cacert/targets.mk",
+          "sha256": "b90cc847e30daf8b43f055399aba3e1f3bd4e386981566ad9355c6fb81a21af6"
+        }
+      ],
+      "declarations": [
+        {
+          "path": "libs/recipes/cacert/rules.mk",
+          "line": "curl --output \"$(WASM)/etc/ssl/cert.pem\" https://curl.se/ca/cacert.pem"
+        }
+      ],
+      "target_roles": [
+        "WASM_LAZY_VFS += -f \"$(WASM)/etc/ssl@/etc/ssl\""
+      ]
+    },
+    {
+      "name": "cairo",
+      "files": [
+        {
+          "path": "libs/recipes/cairo/rules.mk",
+          "sha256": "cd0f68926e787d110009c9c4e3641286b5deafb69b14b79c4f43aabf39fad3fa"
+        },
+        {
+          "path": "libs/recipes/cairo/targets.mk",
+          "sha256": "88875b18e279308e5b8eec7447889a11e6deb4113d6eb29e9cfe2479da94d5c8"
+        }
+      ],
+      "declarations": [
+        {
+          "path": "libs/recipes/cairo/rules.mk",
+          "line": "CAIRO_VERSION = 1.14.12"
+        },
+        {
+          "path": "libs/recipes/cairo/rules.mk",
+          "line": "CAIRO_TARBALL = $(DOWNLOAD)/cairo-$(CAIRO_VERSION).tar.xz"
+        },
+        {
+          "path": "libs/recipes/cairo/rules.mk",
+          "line": "CAIRO_URL = https://cairographics.org/releases/cairo-${CAIRO_VERSION}.tar.xz"
+        },
+        {
+          "path": "libs/recipes/cairo/rules.mk",
+          "line": "LDFLAGS=\"$(LDFLAGS) --use-port=freetype -sUSE_PTHREADS=0\" \\"
+        }
+      ],
+      "target_roles": [
+        "OPTIONAL_WASM_LIBS += $(CAIRO_WASM_LIB)"
+      ]
+    },
+    {
+      "name": "curl",
+      "files": [
+        {
+          "path": "libs/recipes/curl/rules.mk",
+          "sha256": "a94581d9449459259f309fd9b69de811e467a70ca681e9fe5e60885fb8f35864"
+        },
+        {
+          "path": "libs/recipes/curl/targets.mk",
+          "sha256": "a8a53119307b814d9530d394749a512fdccb4cc146811905b02bbcf822753cbb"
+        }
+      ],
+      "declarations": [
+        {
+          "path": "libs/recipes/curl/rules.mk",
+          "line": "CURL_VERSION = 8.14.1"
+        },
+        {
+          "path": "libs/recipes/curl/rules.mk",
+          "line": "CURL_TARBALL = $(DOWNLOAD)/curl-$(CURL_VERSION).tar.gz"
+        },
+        {
+          "path": "libs/recipes/curl/rules.mk",
+          "line": "CURL_URL = https://curl.se/download/curl-$(CURL_VERSION).tar.gz"
+        }
+      ],
+      "target_roles": [
+        "OPTIONAL_WASM_LIBS += $(CURL_WASM_LIB)"
+      ]
+    },
+    {
+      "name": "expat",
+      "files": [
+        {
+          "path": "libs/recipes/expat/rules.mk",
+          "sha256": "2864f0b7a87c4b4b17d40d143dee78f7ea2349071e8ec9d4898397d2e84e1e2b"
+        },
+        {
+          "path": "libs/recipes/expat/targets.mk",
+          "sha256": "c93b4a9eb5332f27015f2f3521764e23529211f5e0abb3d6bde33b4d692c3de7"
+        }
+      ],
+      "declarations": [
+        {
+          "path": "libs/recipes/expat/rules.mk",
+          "line": "EXPAT_VERSION = 2.5.0"
+        },
+        {
+          "path": "libs/recipes/expat/rules.mk",
+          "line": "EXPAT_TARBALL = $(DOWNLOAD)/expat-$(EXPAT_VERSION).tar.gz"
+        },
+        {
+          "path": "libs/recipes/expat/rules.mk",
+          "line": "EXPAT_URL = https://github.com/libexpat/libexpat/releases/download/R_2_5_0/expat-$(EXPAT_VERSION).tar.bz2"
+        }
+      ],
+      "target_roles": [
+        "OPTIONAL_WASM_LIBS += $(EXPAT_WASM_LIB)"
+      ]
+    },
+    {
+      "name": "fftw3",
+      "files": [
+        {
+          "path": "libs/recipes/fftw3/rules.mk",
+          "sha256": "fdee03e701d4e6a3b2a0ff54bbceb08439e474540eb49613ac44e5871ad94a86"
+        },
+        {
+          "path": "libs/recipes/fftw3/targets.mk",
+          "sha256": "9bef28e7efd1cdb5b8224b9aca993c93fbd31e8b242fe45e0ddd304794082a89"
+        }
+      ],
+      "declarations": [
+        {
+          "path": "libs/recipes/fftw3/rules.mk",
+          "line": "FFTW3_VERSION = 3.3.10"
+        },
+        {
+          "path": "libs/recipes/fftw3/rules.mk",
+          "line": "FFTW3_TARBALL = $(DOWNLOAD)/fftw-$(FFTW3_VERSION).tar.gz"
+        },
+        {
+          "path": "libs/recipes/fftw3/rules.mk",
+          "line": "FFTW3_URL = https://www.fftw.org/fftw-$(FFTW3_VERSION).tar.gz"
+        }
+      ],
+      "target_roles": [
+        "OPTIONAL_WASM_LIBS += $(FFTW3_WASM_LIB)",
+        "OPTIONAL_WASM_BINS += fftw-wisdom-to-conf"
+      ]
+    },
+    {
+      "name": "fontconfig",
+      "files": [
+        {
+          "path": "libs/recipes/fontconfig/rules.mk",
+          "sha256": "179b63fb3b9035c1881f564385f146949dc14f7b3b3b61d811079339b92c3b10"
+        },
+        {
+          "path": "libs/recipes/fontconfig/targets.mk",
+          "sha256": "e2401a931d16dfdc246fa6b5693be2b23cb986f0a70097c54bdd056e7b0eaab7"
+        }
+      ],
+      "declarations": [
+        {
+          "path": "libs/recipes/fontconfig/rules.mk",
+          "line": "FC_VERSION = 2.15.0"
+        },
+        {
+          "path": "libs/recipes/fontconfig/rules.mk",
+          "line": "FC_TARBALL = $(DOWNLOAD)/fontconfig-$(FC_VERSION).tar.xz"
+        },
+        {
+          "path": "libs/recipes/fontconfig/rules.mk",
+          "line": "FC_URL = https://www.freedesktop.org/software/fontconfig/release/fontconfig-$(FC_VERSION).tar.xz"
+        },
+        {
+          "path": "libs/recipes/fontconfig/rules.mk",
+          "line": "LDFLAGS=\"$(LDFLAGS) --use-port=freetype -sUSE_PTHREADS=0\" \\"
+        }
+      ],
+      "target_roles": [
+        "OPTIONAL_WASM_LIBS += $(FC_WASM_LIB)",
+        "WASM_LAZY_VFS += -f \"$(WASM)/etc/fonts@/etc/fonts\""
+      ]
+    },
+    {
+      "name": "fonts",
+      "files": [
+        {
+          "path": "libs/recipes/fonts/fonts.conf",
+          "sha256": "a93efbf9eec83d72a463f1d52f54043a8afa6ae7cc05609deda73232525e7bc0"
+        },
+        {
+          "path": "libs/recipes/fonts/rules.mk",
+          "sha256": "c09ef9fc404cd2d7ce66c0c078df43dc4273782fb2e431113d088e133753155e"
+        },
+        {
+          "path": "libs/recipes/fonts/targets.mk",
+          "sha256": "dd65e838b5bc20b34bf63eeb7d3bf28cf8fcb48a137cf1ede3352d4f13ebb0fb"
+        }
+      ],
+      "declarations": [
+        {
+          "path": "libs/recipes/fonts/rules.mk",
+          "line": "wget -O $(FONTS)/NotoSans-Regular.ttf https://cdn.jsdelivr.net/gh/notofonts/notofonts.github.io/fonts/NotoSans/unhinted/ttf/NotoSans-Regular.ttf"
+        },
+        {
+          "path": "libs/recipes/fonts/rules.mk",
+          "line": "wget -O $(FONTS)/NotoSans-Bold.ttf https://cdn.jsdelivr.net/gh/notofonts/notofonts.github.io/fonts/NotoSans/unhinted/ttf/NotoSans-Bold.ttf"
+        },
+        {
+          "path": "libs/recipes/fonts/rules.mk",
+          "line": "wget -O $(FONTS)/NotoSans-Italic.ttf https://cdn.jsdelivr.net/gh/notofonts/notofonts.github.io/fonts/NotoSans/unhinted/ttf/NotoSans-Italic.ttf"
+        },
+        {
+          "path": "libs/recipes/fonts/rules.mk",
+          "line": "wget -O $(FONTS)/NotoSans-BoldItalic.ttf https://cdn.jsdelivr.net/gh/notofonts/notofonts.github.io/fonts/NotoSans/unhinted/ttf/NotoSans-BoldItalic.ttf"
+        },
+        {
+          "path": "libs/recipes/fonts/rules.mk",
+          "line": "wget -O $(FONTS)/NotoSerif-Regular.ttf https://cdn.jsdelivr.net/gh/notofonts/notofonts.github.io/fonts/NotoSerif/unhinted/ttf/NotoSerif-Regular.ttf"
+        },
+        {
+          "path": "libs/recipes/fonts/rules.mk",
+          "line": "wget -O $(FONTS)/NotoSerif-Bold.ttf https://cdn.jsdelivr.net/gh/notofonts/notofonts.github.io/fonts/NotoSerif/unhinted/ttf/NotoSerif-Bold.ttf"
+        },
+        {
+          "path": "libs/recipes/fonts/rules.mk",
+          "line": "wget -O $(FONTS)/NotoSerif-Italic.ttf https://cdn.jsdelivr.net/gh/notofonts/notofonts.github.io/fonts/NotoSerif/unhinted/ttf/NotoSerif-Italic.ttf"
+        },
+        {
+          "path": "libs/recipes/fonts/rules.mk",
+          "line": "wget -O $(FONTS)/NotoSerif-BoldItalic.ttf https://cdn.jsdelivr.net/gh/notofonts/notofonts.github.io/fonts/NotoSerif/unhinted/ttf/NotoSerif-BoldItalic.ttf"
+        },
+        {
+          "path": "libs/recipes/fonts/rules.mk",
+          "line": "wget -O $(FONTS)/NotoSansMono-Regular.ttf https://cdn.jsdelivr.net/gh/notofonts/notofonts.github.io/fonts/NotoSansMono/unhinted/ttf/NotoSansMono-Regular.ttf"
+        },
+        {
+          "path": "libs/recipes/fonts/rules.mk",
+          "line": "wget -O $(FONTS)/NotoSansMono-Bold.ttf https://cdn.jsdelivr.net/gh/notofonts/notofonts.github.io/fonts/NotoSansMono/unhinted/ttf/NotoSansMono-Bold.ttf"
+        }
+      ],
+      "target_roles": [
+        "WASM_LAZY_VFS += -f \"$(WASM)/usr/share/fonts@/usr/share/fonts\"",
+        "WASM_LAZY_VFS += -f \"$(WASM)/var/cache/fontconfig@/var/cache/fontconfig\""
+      ]
+    },
+    {
+      "name": "freetype2",
+      "files": [
+        {
+          "path": "libs/recipes/freetype2/freetype2.pc",
+          "sha256": "03f797fe05083a990233a25b49fd8d27d880b4a17afbd9eea2f47817b5e7c454"
+        }
+      ],
+      "declarations": [],
+      "target_roles": []
+    },
+    {
+      "name": "fribidi",
+      "files": [
+        {
+          "path": "libs/recipes/fribidi/rules.mk",
+          "sha256": "abc3661a7d3779dea700a1ea28be5b608b17a9320a376b72f0b06e81e0ac3dde"
+        },
+        {
+          "path": "libs/recipes/fribidi/targets.mk",
+          "sha256": "92f6d272f6299e48ea9570252b13ebccd8f771f9f615f6fff3abca59af593795"
+        }
+      ],
+      "declarations": [
+        {
+          "path": "libs/recipes/fribidi/rules.mk",
+          "line": "FRIBIDI_VERSION = 1.0.12"
+        },
+        {
+          "path": "libs/recipes/fribidi/rules.mk",
+          "line": "FRIBIDI_TARBALL = $(DOWNLOAD)/fribidi-$(FRIBIDI_VERSION).tar.xz"
+        },
+        {
+          "path": "libs/recipes/fribidi/rules.mk",
+          "line": "FRIBIDI_URL = https://github.com/fribidi/fribidi/releases/download/v1.0.12/fribidi-$(FRIBIDI_VERSION).tar.xz"
+        }
+      ],
+      "target_roles": [
+        "OPTIONAL_WASM_LIBS += $(FRIBIDI_WASM_LIB)"
+      ]
+    },
+    {
+      "name": "gdal",
+      "files": [
+        {
+          "path": "libs/recipes/gdal/rules.mk",
+          "sha256": "ef6e5db93ebd82da33bcc708858233c86de8dddef9a5739880246d895ddf66f1"
+        },
+        {
+          "path": "libs/recipes/gdal/targets.mk",
+          "sha256": "ac4765f6b2a2ab7f240057869834012b677647e8562b88a864e6729d8e6768fb"
+        }
+      ],
+      "declarations": [
+        {
+          "path": "libs/recipes/gdal/rules.mk",
+          "line": "GDAL_VERSION = 3.8.1"
+        },
+        {
+          "path": "libs/recipes/gdal/rules.mk",
+          "line": "GDAL_TARBALL = $(DOWNLOAD)/gdal-$(GDAL_VERSION).tar.gz"
+        },
+        {
+          "path": "libs/recipes/gdal/rules.mk",
+          "line": "GDAL_URL = https://github.com/OSGeo/gdal/releases/download/v$(GDAL_VERSION)/gdal-$(GDAL_VERSION).tar.gz"
+        },
+        {
+          "path": "libs/recipes/gdal/rules.mk",
+          "line": "# https://gdal.org/development/building_from_source.html"
+        }
+      ],
+      "target_roles": [
+        "OPTIONAL_WASM_LIBS += $(GDAL_WASM_LIB)",
+        "OPTIONAL_WASM_BINS += gdal-config",
+        "WASM_LAZY_VFS += -i \"$(WASM)/share/gdal@/usr/share/gdal\""
+      ]
+    },
+    {
+      "name": "geos",
+      "files": [
+        {
+          "path": "libs/recipes/geos/rules.mk",
+          "sha256": "5d4085447306bda59fabd93a75152ec1f5cc292c324483efc46d567e18347269"
+        },
+        {
+          "path": "libs/recipes/geos/targets.mk",
+          "sha256": "9a06f65fa2a0700aa81088c5a271fcdbea4604d6e9366ca952b56194307dda62"
+        }
+      ],
+      "declarations": [
+        {
+          "path": "libs/recipes/geos/rules.mk",
+          "line": "GEOS_VERSION = 3.11.2"
+        },
+        {
+          "path": "libs/recipes/geos/rules.mk",
+          "line": "GEOS_TARBALL = $(DOWNLOAD)/geos-$(GEOS_VERSION).tar.gz"
+        },
+        {
+          "path": "libs/recipes/geos/rules.mk",
+          "line": "GEOS_URL = https://download.osgeo.org/geos/geos-$(GEOS_VERSION).tar.bz2"
+        }
+      ],
+      "target_roles": [
+        "OPTIONAL_WASM_LIBS += $(GEOS_WASM_LIB)",
+        "OPTIONAL_WASM_BINS += geos-config"
+      ]
+    },
+    {
+      "name": "glib",
+      "files": [
+        {
+          "path": "libs/recipes/glib/rules.mk",
+          "sha256": "d2c4fd5f9a220d3fe69b3ba4d1fd1e11a725e109af89bbc9b72cc47c39e8d6ae"
+        },
+        {
+          "path": "libs/recipes/glib/targets.mk",
+          "sha256": "fec17ad45bacb50803be49a2906c545a89f212a34b242d98ddbe25c8b4c8947f"
+        }
+      ],
+      "declarations": [
+        {
+          "path": "libs/recipes/glib/rules.mk",
+          "line": "GLIB_VERSION = 2.56.4"
+        },
+        {
+          "path": "libs/recipes/glib/rules.mk",
+          "line": "GLIB_SHORT := $(word 1,$(GLIB_WORDS)).$(word 2,$(GLIB_WORDS))"
+        },
+        {
+          "path": "libs/recipes/glib/rules.mk",
+          "line": "GLIB_TARBALL = $(DOWNLOAD)/glib-$(GLIB_VERSION).tar.xz"
+        },
+        {
+          "path": "libs/recipes/glib/rules.mk",
+          "line": "GLIB_URL = https://download.gnome.org/sources/glib/$(GLIB_SHORT)/glib-$(GLIB_VERSION).tar.xz"
+        }
+      ],
+      "target_roles": [
+        "OPTIONAL_WASM_LIBS += $(GLIB_WASM_LIB)",
+        "OPTIONAL_WASM_BINS += gdbus-codegen glib-genmarshal glib-gettextize glib-mkenums"
+      ]
+    },
+    {
+      "name": "glpk",
+      "files": [
+        {
+          "path": "libs/recipes/glpk/rules.mk",
+          "sha256": "8ac04bab68a43153c44f7c9e3d39203309121e34a7d384997de7b0120ec11a5f"
+        },
+        {
+          "path": "libs/recipes/glpk/targets.mk",
+          "sha256": "96d439bc2a736a3fef2fb4fd774131ee557d03c3d5369413d2a4aedd1a605070"
+        }
+      ],
+      "declarations": [
+        {
+          "path": "libs/recipes/glpk/rules.mk",
+          "line": "GLPK_VERSION = 5.0"
+        },
+        {
+          "path": "libs/recipes/glpk/rules.mk",
+          "line": "GLPK_TARBALL = $(DOWNLOAD)/glpk-$(GLPK_VERSION).tar.gz"
+        },
+        {
+          "path": "libs/recipes/glpk/rules.mk",
+          "line": "GLPK_URL = https://ftp.gnu.org/gnu/glpk/glpk-$(GLPK_VERSION).tar.gz"
+        }
+      ],
+      "target_roles": [
+        "OPTIONAL_WASM_LIBS += $(GLPK_WASM_LIB)"
+      ]
+    },
+    {
+      "name": "gmp",
+      "files": [
+        {
+          "path": "libs/recipes/gmp/rules.mk",
+          "sha256": "d2ea17f7d18905c396a925756531dac5504848f78b88c894e932eb78fb5793b8"
+        },
+        {
+          "path": "libs/recipes/gmp/targets.mk",
+          "sha256": "cd0571e83c949a11bf86f3fda3415ddf9c017b2f3d0f9963f1b281cc92769a99"
+        }
+      ],
+      "declarations": [
+        {
+          "path": "libs/recipes/gmp/rules.mk",
+          "line": "GMP_VERSION = 6.3.0"
+        },
+        {
+          "path": "libs/recipes/gmp/rules.mk",
+          "line": "GMP_TARBALL = $(DOWNLOAD)/gmp-$(GMP_VERSION).tar.gz"
+        },
+        {
+          "path": "libs/recipes/gmp/rules.mk",
+          "line": "GMP_URL = https://ftp.gnu.org/gnu/gmp/gmp-$(GMP_VERSION).tar.xz"
+        }
+      ],
+      "target_roles": [
+        "OPTIONAL_WASM_LIBS += $(GMP_WASM_LIB)"
+      ]
+    },
+    {
+      "name": "gsl",
+      "files": [
+        {
+          "path": "libs/recipes/gsl/rules.mk",
+          "sha256": "fe670667ae96d198dc19b88b03c803a3e1e02df880cbc3497510b58add5bf363"
+        },
+        {
+          "path": "libs/recipes/gsl/targets.mk",
+          "sha256": "45c2e1bff78bab464c2ad47af89d81171870f65c885d8885c6439ef3166d4bc7"
+        }
+      ],
+      "declarations": [
+        {
+          "path": "libs/recipes/gsl/rules.mk",
+          "line": "GSL_VERSION = 2.7.1"
+        },
+        {
+          "path": "libs/recipes/gsl/rules.mk",
+          "line": "GSL_TARBALL = $(DOWNLOAD)/gsl-$(GSL_VERSION).tar.gz"
+        },
+        {
+          "path": "libs/recipes/gsl/rules.mk",
+          "line": "GSL_URL = https://ftp.gnu.org/gnu/gsl/gsl-$(GSL_VERSION).tar.gz"
+        }
+      ],
+      "target_roles": [
+        "OPTIONAL_WASM_LIBS += $(GSL_WASM_LIB)",
+        "OPTIONAL_WASM_BINS += gsl-config"
+      ]
+    },
+    {
+      "name": "harfbuzz",
+      "files": [
+        {
+          "path": "libs/recipes/harfbuzz/rules.mk",
+          "sha256": "a263ccb004d9b7b1399665678890585cf6299400048c9602e6de1435dd1fd330"
+        },
+        {
+          "path": "libs/recipes/harfbuzz/targets.mk",
+          "sha256": "39b75cfe6a242c708d3f6968864eccf3fd65f3451680e79adb2a164c7e5178e1"
+        }
+      ],
+      "declarations": [
+        {
+          "path": "libs/recipes/harfbuzz/rules.mk",
+          "line": "HARFBUZZ_VERSION = 7.2.0"
+        },
+        {
+          "path": "libs/recipes/harfbuzz/rules.mk",
+          "line": "HARFBUZZ_TARBALL = $(DOWNLOAD)/harfbuzz-$(HARFBUZZ_VERSION).tar.xz"
+        },
+        {
+          "path": "libs/recipes/harfbuzz/rules.mk",
+          "line": "HARFBUZZ_URL = https://github.com/harfbuzz/harfbuzz/releases/download/$(HARFBUZZ_VERSION)/harfbuzz-$(HARFBUZZ_VERSION).tar.xz"
+        },
+        {
+          "path": "libs/recipes/harfbuzz/rules.mk",
+          "line": "LDFLAGS=\"$(LDFLAGS) --use-port=freetype -sUSE_PTHREADS=0\" \\"
+        }
+      ],
+      "target_roles": [
+        "OPTIONAL_WASM_LIBS += $(HARFBUZZ_WASM_LIB)"
+      ]
+    },
+    {
+      "name": "hdf5",
+      "files": [
+        {
+          "path": "libs/recipes/hdf5/rules.mk",
+          "sha256": "6ae835d12dac788bcd2f654be805e1bf1fb8eb178ebcae75a30f065cd20e03b6"
+        },
+        {
+          "path": "libs/recipes/hdf5/targets.mk",
+          "sha256": "793a22633e729263e9631403cbcd7a5e9ed9c6c99535e45b4821864678f084ee"
+        }
+      ],
+      "declarations": [
+        {
+          "path": "libs/recipes/hdf5/rules.mk",
+          "line": "HDF5_VERSION = 1.14.6"
+        },
+        {
+          "path": "libs/recipes/hdf5/rules.mk",
+          "line": "HDF5_TARBALL = $(DOWNLOAD)/hdf5-$(HDF5_VERSION).tar.gz"
+        },
+        {
+          "path": "libs/recipes/hdf5/rules.mk",
+          "line": "HDF5_URL = https://github.com/HDFGroup/hdf5/releases/download/hdf5_$(HDF5_VERSION)/hdf5-$(HDF5_VERSION).tar.gz"
+        }
+      ],
+      "target_roles": [
+        "OPTIONAL_WASM_LIBS += $(HDF5_WASM_LIB)",
+        "OPTIONAL_WASM_BINS += h5cc h5c++"
+      ]
+    },
+    {
+      "name": "htslib",
+      "files": [
+        {
+          "path": "libs/recipes/htslib/rules.mk",
+          "sha256": "d7779318749062d7f64c7a588ed7a415642a2ae9a881acb55daaaf141edd5aa8"
+        },
+        {
+          "path": "libs/recipes/htslib/targets.mk",
+          "sha256": "c9b28d6b86b063ca9fa642d87697480231768f52d5a1df66c12d8a5947cafdc3"
+        }
+      ],
+      "declarations": [
+        {
+          "path": "libs/recipes/htslib/rules.mk",
+          "line": "HTSLIB_VERSION = 1.24"
+        },
+        {
+          "path": "libs/recipes/htslib/rules.mk",
+          "line": "HTSLIB_TARBALL = $(DOWNLOAD)/htslib-$(HTSLIB_VERSION).tar.bz2"
+        },
+        {
+          "path": "libs/recipes/htslib/rules.mk",
+          "line": "HTSLIB_URL = https://github.com/samtools/htslib/releases/download/$(HTSLIB_VERSION)/htslib-$(HTSLIB_VERSION).tar.bz2"
+        }
+      ],
+      "target_roles": [
+        "OPTIONAL_WASM_LIBS += $(HTSLIB_WASM_LIB)"
+      ]
+    },
+    {
+      "name": "imagemagick",
+      "files": [
+        {
+          "path": "libs/recipes/imagemagick/rules.mk",
+          "sha256": "9cafce3c9d91c66a21872454d562037c2143d985ae8606433acf9fbf8205f2f3"
+        },
+        {
+          "path": "libs/recipes/imagemagick/targets.mk",
+          "sha256": "5a552e26f65138043ccae6dae8c3122d26c3b095a833d9a3a10288272728c818"
+        }
+      ],
+      "declarations": [
+        {
+          "path": "libs/recipes/imagemagick/rules.mk",
+          "line": "IMAGEMAGICK_VERSION = 6.9.13-1"
+        },
+        {
+          "path": "libs/recipes/imagemagick/rules.mk",
+          "line": "IMAGEMAGICK_TARBALL = $(DOWNLOAD)/imagemagick-$(IMAGEMAGICK_VERSION).tar.gz"
+        },
+        {
+          "path": "libs/recipes/imagemagick/rules.mk",
+          "line": "IMAGEMAGICK_URL = https://download.imagemagick.org/archive/releases/ImageMagick-$(IMAGEMAGICK_VERSION).tar.xz"
+        }
+      ],
+      "target_roles": [
+        "OPTIONAL_WASM_LIBS += $(IMAGEMAGICK_WASM_LIB)",
+        "OPTIONAL_WASM_BINS += Magick++-config Magick-config MagickCore-config",
+        "OPTIONAL_WASM_BINS += MagickWand-config Wand-config"
+      ]
+    },
+    {
+      "name": "jpeg",
+      "files": [
+        {
+          "path": "libs/recipes/jpeg/rules.mk",
+          "sha256": "9eee423d84e744d7b2c2fd6f2e75d2a300158a54f2dac792cacf7deb574282f4"
+        },
+        {
+          "path": "libs/recipes/jpeg/targets.mk",
+          "sha256": "43fb756bf5b97f581415f051d1f1c09f27726f70302c81c996dd19927feb88ff"
+        }
+      ],
+      "declarations": [
+        {
+          "path": "libs/recipes/jpeg/rules.mk",
+          "line": "LIBJPEG_VERSION = 9e"
+        },
+        {
+          "path": "libs/recipes/jpeg/rules.mk",
+          "line": "LIBJPEG_TARBALL = $(DOWNLOAD)/libjpeg-$(LIBJPEG_VERSION).tar.gz"
+        },
+        {
+          "path": "libs/recipes/jpeg/rules.mk",
+          "line": "LIBJPEG_URL = http://www.ijg.org/files/jpegsrc.v$(LIBJPEG_VERSION).tar.gz"
+        }
+      ],
+      "target_roles": [
+        "OPTIONAL_WASM_LIBS += $(LIBJPEG_WASM_LIB)"
+      ]
+    },
+    {
+      "name": "libaec",
+      "files": [
+        {
+          "path": "libs/recipes/libaec/rules.mk",
+          "sha256": "44c86a9c53ba6dce7ad9a6de586be2b0c757a2d4d34c1c933f16904d27430a3e"
+        },
+        {
+          "path": "libs/recipes/libaec/targets.mk",
+          "sha256": "f55c30c70f69f839f7c8b18a97dbd9a7c2fb6250f4fdec2ef4635b3ddb8f3cc2"
+        }
+      ],
+      "declarations": [
+        {
+          "path": "libs/recipes/libaec/rules.mk",
+          "line": "#  https://gitlab.dkrz.de/k202009/libaec/-/blob/master/INSTALL.md?ref_type=heads"
+        },
+        {
+          "path": "libs/recipes/libaec/rules.mk",
+          "line": "LIBAEC_VERSION = 1.1.3"
+        },
+        {
+          "path": "libs/recipes/libaec/rules.mk",
+          "line": "LIBAEC_TARBALL = $(DOWNLOAD)/libaec-$(LIBAEC_VERSION).tar.gz"
+        },
+        {
+          "path": "libs/recipes/libaec/rules.mk",
+          "line": "LIBAEC_URL = https://gitlab.dkrz.de/-/project/117/uploads/dc5fc087b645866c14fa22320d91fb27/libaec-1.1.3.tar.gz"
+        },
+        {
+          "path": "libs/recipes/libaec/targets.mk",
+          "line": "# https://github.com/Homebrew/homebrew-core/blob/cd71c6db511f368436d9b0bec570f282a4eb3d05/Formula/lib/libaec.rb#L23C3-L28C34"
+        }
+      ],
+      "target_roles": [
+        "OPTIONAL_WASM_LIBS += $(LIBAEC_WASM_LIB)"
+      ]
+    },
+    {
+      "name": "libarchive",
+      "files": [
+        {
+          "path": "libs/recipes/libarchive/rules.mk",
+          "sha256": "c0cee039f5b1cb810d62612520becf2e8c928abd0e209d3c314b8a85950ffe9b"
+        },
+        {
+          "path": "libs/recipes/libarchive/targets.mk",
+          "sha256": "3427bfe018931f466e5f5548548e94a684e255451ee506329b360ac932829387"
+        }
+      ],
+      "declarations": [
+        {
+          "path": "libs/recipes/libarchive/rules.mk",
+          "line": "LIBARCHIVE_VERSION = 3.7.2"
+        },
+        {
+          "path": "libs/recipes/libarchive/rules.mk",
+          "line": "LIBARCHIVE_TARBALL = $(DOWNLOAD)/libarchive-$(LIBARCHIVE_VERSION).tar.gz"
+        },
+        {
+          "path": "libs/recipes/libarchive/rules.mk",
+          "line": "LIBARCHIVE_URL = https://www.libarchive.org/downloads/libarchive-$(LIBARCHIVE_VERSION).tar.xz"
+        }
+      ],
+      "target_roles": [
+        "OPTIONAL_WASM_LIBS += $(LIBARCHIVE_WASM_LIB)"
+      ]
+    },
+    {
+      "name": "libgit2",
+      "files": [
+        {
+          "path": "libs/recipes/libgit2/rules.mk",
+          "sha256": "fb4cf1396c93cd44db56d816a990990a39a56f4a360ab0f36f3ba7f09e872f24"
+        },
+        {
+          "path": "libs/recipes/libgit2/targets.mk",
+          "sha256": "f4110e9a73ccca0399499dd86d8ba272439d4bd4d3efcc3638e192ae0ad47ef4"
+        }
+      ],
+      "declarations": [
+        {
+          "path": "libs/recipes/libgit2/rules.mk",
+          "line": "LIBGIT2_VERSION = 1.7.1"
+        },
+        {
+          "path": "libs/recipes/libgit2/rules.mk",
+          "line": "LIBGIT2_TARBALL = $(DOWNLOAD)/libgit2-$(LIBGIT2_VERSION).tar.gz"
+        },
+        {
+          "path": "libs/recipes/libgit2/rules.mk",
+          "line": "LIBGIT2_URL = https://github.com/libgit2/libgit2/archive/refs/tags/v$(LIBGIT2_VERSION).tar.gz"
+        }
+      ],
+      "target_roles": [
+        "OPTIONAL_WASM_LIBS += $(LIBGIT2_WASM_LIB)"
+      ]
+    },
+    {
+      "name": "libjq",
+      "files": [
+        {
+          "path": "libs/recipes/libjq/rules.mk",
+          "sha256": "993a0e8c15a10f756d09c1e0c83a5e91fc2a9ed3ca3ac43f9928f0715a42485b"
+        },
+        {
+          "path": "libs/recipes/libjq/targets.mk",
+          "sha256": "7037ed4b77621cd6744158a7af0b2496f43990dfc4edfe3bd9846a1cedd7acce"
+        }
+      ],
+      "declarations": [
+        {
+          "path": "libs/recipes/libjq/rules.mk",
+          "line": "LIBJQ_VERSION = 1.8.1"
+        },
+        {
+          "path": "libs/recipes/libjq/rules.mk",
+          "line": "LIBJQ_TARBALL = $(DOWNLOAD)/jq-$(LIBJQ_VERSION).tar.gz"
+        },
+        {
+          "path": "libs/recipes/libjq/rules.mk",
+          "line": "LIBJQ_URL = https://github.com/jqlang/jq/releases/download/jq-$(LIBJQ_VERSION)/jq-$(LIBJQ_VERSION).tar.gz"
+        }
+      ],
+      "target_roles": [
+        "OPTIONAL_WASM_LIBS += $(LIBJQ_WASM_LIB)"
+      ]
+    },
+    {
+      "name": "libuv",
+      "files": [
+        {
+          "path": "libs/recipes/libuv/rules.mk",
+          "sha256": "ddd6fc514374e3654f8971981727741a94d582fdc5325d8ff86cfe2cefe4f626"
+        },
+        {
+          "path": "libs/recipes/libuv/targets.mk",
+          "sha256": "fbc92ab153f2e81870b7a02273ce0012ba7c35a141acccedb53c083d2133a097"
+        }
+      ],
+      "declarations": [
+        {
+          "path": "libs/recipes/libuv/rules.mk",
+          "line": "LIBUV_VERSION = 1.44.2"
+        },
+        {
+          "path": "libs/recipes/libuv/rules.mk",
+          "line": "LIBUV_TARBALL = $(DOWNLOAD)/libuv-v$(LIBUV_VERSION)-dist.tar.xz"
+        },
+        {
+          "path": "libs/recipes/libuv/rules.mk",
+          "line": "LIBUV_URL = https://dist.libuv.org/dist/v1.44.2/libuv-v1.44.2-dist.tar.gz"
+        }
+      ],
+      "target_roles": [
+        "OPTIONAL_WASM_LIBS += $(LIBUV_WASM_LIB)"
+      ]
+    },
+    {
+      "name": "lz4",
+      "files": [
+        {
+          "path": "libs/recipes/lz4/rules.mk",
+          "sha256": "222f2ce39c0744cfcda4e3d6f5d47ec02a52bac10ab13950a11e5be575ce2ce2"
+        },
+        {
+          "path": "libs/recipes/lz4/targets.mk",
+          "sha256": "123185fb2e100d60343e360385ee03f2a2c55d86b963ed1748a37641df383e9f"
+        }
+      ],
+      "declarations": [
+        {
+          "path": "libs/recipes/lz4/rules.mk",
+          "line": "LZ4_VERSION = 1.9.4"
+        },
+        {
+          "path": "libs/recipes/lz4/rules.mk",
+          "line": "LZ4_TARBALL = $(DOWNLOAD)/lz4-$(LZ4_VERSION).tar.gz"
+        },
+        {
+          "path": "libs/recipes/lz4/rules.mk",
+          "line": "LZ4_URL = https://github.com/lz4/lz4/archive/refs/tags/v$(LZ4_VERSION).tar.gz"
+        }
+      ],
+      "target_roles": [
+        "OPTIONAL_WASM_LIBS += $(LZ4_WASM_LIB)"
+      ]
+    },
+    {
+      "name": "mpfr",
+      "files": [
+        {
+          "path": "libs/recipes/mpfr/rules.mk",
+          "sha256": "2535418f8cf021c27a386ed684632b80015d340b44719e71b2825751a261b06b"
+        },
+        {
+          "path": "libs/recipes/mpfr/targets.mk",
+          "sha256": "3029c56d5eefc3ebb06bb1553527f3cf5085775671aa462fcf21c3b9063bd288"
+        }
+      ],
+      "declarations": [
+        {
+          "path": "libs/recipes/mpfr/rules.mk",
+          "line": "MPFR_VERSION = 4.2.1"
+        },
+        {
+          "path": "libs/recipes/mpfr/rules.mk",
+          "line": "MPFR_TARBALL = $(DOWNLOAD)/mpfr-$(MPFR_VERSION).tar.gz"
+        },
+        {
+          "path": "libs/recipes/mpfr/rules.mk",
+          "line": "MPFR_URL = https://ftp.gnu.org/gnu/mpfr/mpfr-$(MPFR_VERSION).tar.xz"
+        }
+      ],
+      "target_roles": [
+        "OPTIONAL_WASM_LIBS += $(MPFR_WASM_LIB)"
+      ]
+    },
+    {
+      "name": "nghttp2",
+      "files": [
+        {
+          "path": "libs/recipes/nghttp2/rules.mk",
+          "sha256": "6aabfe0a66b8703c74637a8eed68c3cda647327c71c47a7d833de275f53a2455"
+        },
+        {
+          "path": "libs/recipes/nghttp2/targets.mk",
+          "sha256": "41336c11dfd34c8f9ec4149c6b44036e836a7416af26600f83d0302deca8daf8"
+        }
+      ],
+      "declarations": [
+        {
+          "path": "libs/recipes/nghttp2/rules.mk",
+          "line": "NGHTTP2_VERSION = 1.65.0"
+        },
+        {
+          "path": "libs/recipes/nghttp2/rules.mk",
+          "line": "NGHTTP2_TARBALL = $(DOWNLOAD)/nghttp2-$(NGHTTP2_VERSION).tar.gz"
+        },
+        {
+          "path": "libs/recipes/nghttp2/rules.mk",
+          "line": "NGHTTP2_URL = https://github.com/nghttp2/nghttp2/releases/download/v$(NGHTTP2_VERSION)/nghttp2-$(NGHTTP2_VERSION).tar.gz"
+        }
+      ],
+      "target_roles": [
+        "OPTIONAL_WASM_LIBS += $(NGHTTP2_WASM_LIB)"
+      ]
+    },
+    {
+      "name": "openssl",
+      "files": [
+        {
+          "path": "libs/recipes/openssl/rules.mk",
+          "sha256": "74d491204ac86145e0a65a7726ef64d5c41ce3a09bc460109ece60f77c750f34"
+        },
+        {
+          "path": "libs/recipes/openssl/targets.mk",
+          "sha256": "f14489962e9a71da2513c6b88af686d811a54ef8f16722a44eda8564ac58322e"
+        }
+      ],
+      "declarations": [
+        {
+          "path": "libs/recipes/openssl/rules.mk",
+          "line": "OPENSSL_VERSION = 3.5.1"
+        },
+        {
+          "path": "libs/recipes/openssl/rules.mk",
+          "line": "OPENSSL_TARBALL = $(DOWNLOAD)/openssl-$(OPENSSL_VERSION).tar.gz"
+        },
+        {
+          "path": "libs/recipes/openssl/rules.mk",
+          "line": "OPENSSL_URL = https://github.com/openssl/openssl/archive/refs/tags/openssl-$(OPENSSL_VERSION).tar.gz"
+        }
+      ],
+      "target_roles": [
+        "OPTIONAL_WASM_LIBS += $(OPENSSL_WASM_LIB)",
+        "OPTIONAL_WASM_BINS += c_rehash"
+      ]
+    },
+    {
+      "name": "pango",
+      "files": [
+        {
+          "path": "libs/recipes/pango/rules.mk",
+          "sha256": "b18e77e6f091477f6ec41a8dbd5bc82606caa9345c2cc384dee18a8803214161"
+        },
+        {
+          "path": "libs/recipes/pango/targets.mk",
+          "sha256": "10380bd117edcc41f6ef5387326b8858e181a9df7ffbb165ae378842c957bbe6"
+        }
+      ],
+      "declarations": [
+        {
+          "path": "libs/recipes/pango/rules.mk",
+          "line": "PANGO_VERSION = 1.40.14"
+        },
+        {
+          "path": "libs/recipes/pango/rules.mk",
+          "line": "PANGO_SHORT := $(word 1,$(PANGO_WORDS)).$(word 2,$(PANGO_WORDS))"
+        },
+        {
+          "path": "libs/recipes/pango/rules.mk",
+          "line": "PANGO_TARBALL = $(DOWNLOAD)/pango-$(PANGO_VERSION).tar.xz"
+        },
+        {
+          "path": "libs/recipes/pango/rules.mk",
+          "line": "PANGO_URL = https://download.gnome.org/sources/pango/$(PANGO_SHORT)/pango-$(PANGO_VERSION).tar.xz"
+        },
+        {
+          "path": "libs/recipes/pango/rules.mk",
+          "line": "LDFLAGS=\"$(LDFLAGS) --use-port=freetype -sUSE_PTHREADS=0\" \\"
+        }
+      ],
+      "target_roles": [
+        "OPTIONAL_WASM_LIBS += $(PANGO_WASM_LIB)"
+      ]
+    },
+    {
+      "name": "pcre",
+      "files": [
+        {
+          "path": "libs/recipes/pcre/rules.mk",
+          "sha256": "4c6152eac8d528586bdd2fa5f1ca2901994de14d3c92c091a33aa767559250e2"
+        },
+        {
+          "path": "libs/recipes/pcre/targets.mk",
+          "sha256": "637c58127cc7012b46e16d97a85012538d98dc7960c356e3a604cdb6dbf738e4"
+        }
+      ],
+      "declarations": [
+        {
+          "path": "libs/recipes/pcre/rules.mk",
+          "line": "PCRE_VERSION = 10.39"
+        },
+        {
+          "path": "libs/recipes/pcre/rules.mk",
+          "line": "PCRE_TARBALL = $(DOWNLOAD)/pcre2-$(PCRE_VERSION).tar.gz"
+        },
+        {
+          "path": "libs/recipes/pcre/rules.mk",
+          "line": "PCRE_URL = https://github.com/PhilipHazel/pcre2/releases/download/pcre2-${PCRE_VERSION}/pcre2-$(PCRE_VERSION).tar.gz"
+        }
+      ],
+      "target_roles": [
+        "DEFAULT_WASM_LIBS += $(PCRE_WASM_LIB)",
+        "DEFAULT_WASM_BINS += pcre2-config"
+      ]
+    },
+    {
+      "name": "pixman",
+      "files": [
+        {
+          "path": "libs/recipes/pixman/rules.mk",
+          "sha256": "5849ddd5706d3e88c43179e1bc64790b066b12a602fe8180982bcaeb23d1700d"
+        },
+        {
+          "path": "libs/recipes/pixman/targets.mk",
+          "sha256": "f179359b00d5831e8b226109c14cf28bb0ecf4398d0fb071c6288ed8441dc371"
+        }
+      ],
+      "declarations": [
+        {
+          "path": "libs/recipes/pixman/rules.mk",
+          "line": "PIXMAN_VERSION = 0.38.4"
+        },
+        {
+          "path": "libs/recipes/pixman/rules.mk",
+          "line": "PIXMAN_TARBALL = $(DOWNLOAD)/pixman-$(PIXMAN_VERSION).tar.gz"
+        },
+        {
+          "path": "libs/recipes/pixman/rules.mk",
+          "line": "PIXMAN_URL = https://cairographics.org/releases/pixman-$(PIXMAN_VERSION).tar.gz"
+        }
+      ],
+      "target_roles": [
+        "OPTIONAL_WASM_LIBS += $(PIXMAN_WASM_LIB)"
+      ]
+    },
+    {
+      "name": "png",
+      "files": [
+        {
+          "path": "libs/recipes/png/rules.mk",
+          "sha256": "6aa21dc0c11b51620fc39f00d5cd3dc471edf1839e0531fbc9c61e20287c6ac0"
+        },
+        {
+          "path": "libs/recipes/png/targets.mk",
+          "sha256": "a66bc3f9030e202ec65729101ac25c451db7356c6b1361649fe1477fbb8faca9"
+        }
+      ],
+      "declarations": [
+        {
+          "path": "libs/recipes/png/rules.mk",
+          "line": "LIBPNG_VERSION = 1.6.38"
+        },
+        {
+          "path": "libs/recipes/png/rules.mk",
+          "line": "LIBPNG_TARBALL = $(DOWNLOAD)/libpng-$(LIBPNG_VERSION).tar.gz"
+        },
+        {
+          "path": "libs/recipes/png/rules.mk",
+          "line": "LIBPNG_URL = http://prdownloads.sourceforge.net/libpng/libpng-$(LIBPNG_VERSION).tar.xz?download"
+        }
+      ],
+      "target_roles": [
+        "OPTIONAL_WASM_LIBS += $(LIBPNG_WASM_LIB)",
+        "OPTIONAL_WASM_BINS += libpng-config libpng16-config"
+      ]
+    },
+    {
+      "name": "poppler",
+      "files": [
+        {
+          "path": "libs/recipes/poppler/rules.mk",
+          "sha256": "5dd485dca1a6296cfc7acb98e380dacae027abcf17d02150fb0bc8a68c020aaf"
+        },
+        {
+          "path": "libs/recipes/poppler/targets.mk",
+          "sha256": "e82845b7264b060999ab2f57d3909587aa10ec85718370b38c6ec2c6cce4ab79"
+        }
+      ],
+      "declarations": [
+        {
+          "path": "libs/recipes/poppler/rules.mk",
+          "line": "POPPLER_VERSION = 24.12.0"
+        },
+        {
+          "path": "libs/recipes/poppler/rules.mk",
+          "line": "POPPLER_TARBALL = $(DOWNLOAD)/poppler-$(POPPLER_VERSION).tar.xz"
+        },
+        {
+          "path": "libs/recipes/poppler/rules.mk",
+          "line": "POPPLER_URL = https://poppler.freedesktop.org/poppler-$(POPPLER_VERSION).tar.xz"
+        },
+        {
+          "path": "libs/recipes/poppler/rules.mk",
+          "line": "LDFLAGS=\"$(LDFLAGS) --use-port=freetype\" \\"
+        }
+      ],
+      "target_roles": [
+        "OPTIONAL_WASM_LIBS += $(POPPLER_WASM_LIB)"
+      ]
+    },
+    {
+      "name": "proj",
+      "files": [
+        {
+          "path": "libs/recipes/proj/rules.mk",
+          "sha256": "2f10c611e3a27a290c39ac82293f144b2138087b7b0884b296316f0b6176717f"
+        },
+        {
+          "path": "libs/recipes/proj/targets.mk",
+          "sha256": "8a00389652b9c31b1137191f5920cb46d364bdf48a1507ec925a0e3f03387920"
+        }
+      ],
+      "declarations": [
+        {
+          "path": "libs/recipes/proj/rules.mk",
+          "line": "PROJ_VERSION = 9.2.0"
+        },
+        {
+          "path": "libs/recipes/proj/rules.mk",
+          "line": "PROJ_TARBALL = $(DOWNLOAD)/proj-$(PROJ_VERSION).tar.gz"
+        },
+        {
+          "path": "libs/recipes/proj/rules.mk",
+          "line": "PROJ_URL = https://github.com/OSGeo/PROJ/releases/download/$(PROJ_VERSION)/proj-$(PROJ_VERSION).tar.gz"
+        },
+        {
+          "path": "libs/recipes/proj/rules.mk",
+          "line": "# https://github.com/OSGeo/PROJ/blob/master/docs/source/install.rst"
+        }
+      ],
+      "target_roles": [
+        "OPTIONAL_WASM_LIBS += $(PROJ_WASM_LIB)",
+        "WASM_LAZY_VFS += -i \"$(WASM)/share/proj@/usr/share/proj\""
+      ]
+    },
+    {
+      "name": "protobuf",
+      "files": [
+        {
+          "path": "libs/recipes/protobuf/rules.mk",
+          "sha256": "1608b57c0c5218816fb727e26608fe3b49d1edf55299f6a3f435db0e0f07c574"
+        },
+        {
+          "path": "libs/recipes/protobuf/targets.mk",
+          "sha256": "53ed2f6447b531b9a3e5fa49bb181d8664c76e063a39655f93b041d18750c538"
+        }
+      ],
+      "declarations": [
+        {
+          "path": "libs/recipes/protobuf/rules.mk",
+          "line": "PROTOBUF_VERSION = 3.21.12"
+        },
+        {
+          "path": "libs/recipes/protobuf/rules.mk",
+          "line": "PROTOBUF_TARBALL = $(DOWNLOAD)/protobuf-cpp-$(PROTOBUF_VERSION).tar.gz"
+        },
+        {
+          "path": "libs/recipes/protobuf/rules.mk",
+          "line": "PROTOBUF_URL = https://github.com/protocolbuffers/protobuf/releases/download/v21.12/protobuf-cpp-$(PROTOBUF_VERSION).tar.gz"
+        }
+      ],
+      "target_roles": [
+        "OPTIONAL_WASM_LIBS += $(PROTOBUF_WASM_LIB)"
+      ]
+    },
+    {
+      "name": "sodium",
+      "files": [
+        {
+          "path": "libs/recipes/sodium/rules.mk",
+          "sha256": "615907d1429a538a0b62b161007695c8855dc4552e0c217ca4e6c5771b1c8cd7"
+        },
+        {
+          "path": "libs/recipes/sodium/targets.mk",
+          "sha256": "cf84654aa36d759441676f76a963571620dd266a4d40a8e9914ec0dc11d9f125"
+        }
+      ],
+      "declarations": [
+        {
+          "path": "libs/recipes/sodium/rules.mk",
+          "line": "LIBSODIUM_VERSION = 1.0.22"
+        },
+        {
+          "path": "libs/recipes/sodium/rules.mk",
+          "line": "LIBSODIUM_TARBALL = $(DOWNLOAD)/libsodium-$(LIBSODIUM_VERSION).tar.gz"
+        },
+        {
+          "path": "libs/recipes/sodium/rules.mk",
+          "line": "LIBSODIUM_URL = https://download.libsodium.org/libsodium/releases/libsodium-${LIBSODIUM_VERSION}.tar.gz"
+        }
+      ],
+      "target_roles": [
+        "OPTIONAL_WASM_LIBS += $(LIBSODIUM_WASM_LIB)"
+      ]
+    },
+    {
+      "name": "sqlite3",
+      "files": [
+        {
+          "path": "libs/recipes/sqlite3/rules.mk",
+          "sha256": "34b413ec07107e564d8fd89f6a89c6fb43133050aebd40af3f5d3ad537f1ec2a"
+        },
+        {
+          "path": "libs/recipes/sqlite3/targets.mk",
+          "sha256": "14f0ce6b3d01f3dfc10ba00a8e5368773756cee65cc798db8ce324bc888bf6e4"
+        }
+      ],
+      "declarations": [
+        {
+          "path": "libs/recipes/sqlite3/rules.mk",
+          "line": "SQLITE3_VERSION = 3.41.2"
+        },
+        {
+          "path": "libs/recipes/sqlite3/rules.mk",
+          "line": "SQLITE3_FILE_NAME = sqlite-autoconf-$(SQLITE3_VERSION2)"
+        },
+        {
+          "path": "libs/recipes/sqlite3/rules.mk",
+          "line": "SQLITE3_TARBALL = $(DOWNLOAD)/$(SQLITE3_FILE_NAME).tar.gz"
+        },
+        {
+          "path": "libs/recipes/sqlite3/rules.mk",
+          "line": "SQLITE3_URL = https://sqlite.org/2023/$(SQLITE3_FILE_NAME).tar.gz"
+        }
+      ],
+      "target_roles": [
+        "OPTIONAL_WASM_LIBS += $(SQLITE3_WASM_LIB)"
+      ]
+    },
+    {
+      "name": "tiff",
+      "files": [
+        {
+          "path": "libs/recipes/tiff/rules.mk",
+          "sha256": "8052675d8830e297e268262dc9712e2496230f46fc608927e0532965bebbf558"
+        },
+        {
+          "path": "libs/recipes/tiff/targets.mk",
+          "sha256": "2c90762df7ceb0dff7ad8b0059ea3cd23989886a15a8f4a0dfdf9b61a0d8573a"
+        }
+      ],
+      "declarations": [
+        {
+          "path": "libs/recipes/tiff/rules.mk",
+          "line": "LIBTIFF_VERSION = 4.7.1"
+        },
+        {
+          "path": "libs/recipes/tiff/rules.mk",
+          "line": "LIBTIFF_TARBALL = $(DOWNLOAD)/libtiff-$(LIBTIFF_VERSION).tar.gz"
+        },
+        {
+          "path": "libs/recipes/tiff/rules.mk",
+          "line": "LIBTIFF_URL = http://download.osgeo.org/libtiff/tiff-$(LIBTIFF_VERSION).tar.gz"
+        }
+      ],
+      "target_roles": [
+        "OPTIONAL_WASM_LIBS += $(LIBTIFF_WASM_LIB)"
+      ]
+    },
+    {
+      "name": "udunits",
+      "files": [
+        {
+          "path": "libs/recipes/udunits/rules.mk",
+          "sha256": "57d89d8d1a58ae4461faba38f9edce28ddba97b2440bd9296eb99f0b2546104d"
+        },
+        {
+          "path": "libs/recipes/udunits/targets.mk",
+          "sha256": "da7a077eec5a1ec5ddefe1dbae5618b931be3b0235e7623759648b4d371e6da8"
+        }
+      ],
+      "declarations": [
+        {
+          "path": "libs/recipes/udunits/rules.mk",
+          "line": "UDUNITS_VERSION = 2.2.28"
+        },
+        {
+          "path": "libs/recipes/udunits/rules.mk",
+          "line": "UDUNITS_TARBALL = $(DOWNLOAD)/udunits-$(UDUNITS_VERSION).tar.gz"
+        },
+        {
+          "path": "libs/recipes/udunits/rules.mk",
+          "line": "UDUNITS_URL = https://downloads.unidata.ucar.edu/udunits/2.2.28/udunits-$(UDUNITS_VERSION).tar.gz"
+        }
+      ],
+      "target_roles": [
+        "OPTIONAL_WASM_LIBS += $(UDUNITS_WASM_LIB)",
+        "WASM_LAZY_VFS += -i \"$(WASM)/share/udunits@/usr/share/udunits\""
+      ]
+    },
+    {
+      "name": "webp",
+      "files": [
+        {
+          "path": "libs/recipes/webp/rules.mk",
+          "sha256": "dd697f280f7f599cc545c17858960cf578e9619a830090b4be960e458236dec3"
+        },
+        {
+          "path": "libs/recipes/webp/targets.mk",
+          "sha256": "6784814ba2557d1f557e4c30c23c8bf1d38d8fc8b300988779ae8414b18738b3"
+        }
+      ],
+      "declarations": [
+        {
+          "path": "libs/recipes/webp/rules.mk",
+          "line": "LIBWEBP_VERSION = 1.3.2"
+        },
+        {
+          "path": "libs/recipes/webp/rules.mk",
+          "line": "LIBWEBP_TARBALL = $(DOWNLOAD)/libwebp-$(LIBWEBP_VERSION).tar.gz"
+        },
+        {
+          "path": "libs/recipes/webp/rules.mk",
+          "line": "LIBWEBP_URL = https://github.com/webmproject/libwebp/archive/v$(LIBWEBP_VERSION).tar.gz"
+        }
+      ],
+      "target_roles": [
+        "OPTIONAL_WASM_LIBS += $(LIBWEBP_WASM_LIB)"
+      ]
+    },
+    {
+      "name": "xml2",
+      "files": [
+        {
+          "path": "libs/recipes/xml2/rules.mk",
+          "sha256": "0904fac2cf1145e9f8330048775dd03c5750fe0062c8db79009ce100a36c1d4c"
+        },
+        {
+          "path": "libs/recipes/xml2/targets.mk",
+          "sha256": "42f4a6577ae460b2395110b3356c7955fcd8174ca50d12463c132515e6ddaa39"
+        }
+      ],
+      "declarations": [
+        {
+          "path": "libs/recipes/xml2/rules.mk",
+          "line": "LIBXML2_VERSION = 2.15.3"
+        },
+        {
+          "path": "libs/recipes/xml2/rules.mk",
+          "line": "LIBXML2_SHORT := $(word 1,$(LIBXML2_WORDS)).$(word 2,$(LIBXML2_WORDS))"
+        },
+        {
+          "path": "libs/recipes/xml2/rules.mk",
+          "line": "LIBXML2_TARBALL = $(DOWNLOAD)/libxml2-$(LIBXML2_VERSION).tar.xz"
+        },
+        {
+          "path": "libs/recipes/xml2/rules.mk",
+          "line": "LIBXML2_URL = https://download.gnome.org/sources/libxml2/$(LIBXML2_SHORT)/libxml2-$(LIBXML2_VERSION).tar.xz"
+        }
+      ],
+      "target_roles": [
+        "OPTIONAL_WASM_LIBS += $(LIBXML2_WASM_LIB)",
+        "OPTIONAL_WASM_BINS += xml2-config"
+      ]
+    },
+    {
+      "name": "xslt",
+      "files": [
+        {
+          "path": "libs/recipes/xslt/rules.mk",
+          "sha256": "5478731b9fccdd26da6c96a6c81121ccc632cd6dba6f8355149c3e19a4c2ea31"
+        },
+        {
+          "path": "libs/recipes/xslt/targets.mk",
+          "sha256": "a773f034765d810cf06fb074ae84de6a0ac93fd68a258af1d114879ac43da84a"
+        }
+      ],
+      "declarations": [
+        {
+          "path": "libs/recipes/xslt/rules.mk",
+          "line": "LIBXSLT_VERSION = 1.1.45"
+        },
+        {
+          "path": "libs/recipes/xslt/rules.mk",
+          "line": "LIBXSLT_SHORT := $(word 1,$(LIBXSLT_WORDS)).$(word 2,$(LIBXSLT_WORDS))"
+        },
+        {
+          "path": "libs/recipes/xslt/rules.mk",
+          "line": "LIBXSLT_TARBALL = $(DOWNLOAD)/libxslt-$(LIBXSLT_VERSION).tar.xz"
+        },
+        {
+          "path": "libs/recipes/xslt/rules.mk",
+          "line": "LIBXSLT_URL = https://download.gnome.org/sources/libxslt/$(LIBXSLT_SHORT)/libxslt-$(LIBXSLT_VERSION).tar.xz"
+        }
+      ],
+      "target_roles": [
+        "OPTIONAL_WASM_LIBS += $(LIBXSLT_WASM_LIB) $(LIBEXSLT_WASM_LIB)",
+        "OPTIONAL_WASM_BINS += xslt-config"
+      ]
+    },
+    {
+      "name": "xz",
+      "files": [
+        {
+          "path": "libs/recipes/xz/rules.mk",
+          "sha256": "770b10c5a62aba7ec53ea9df7d7fadb266c60c052a5b0d07f24048f7d356a139"
+        },
+        {
+          "path": "libs/recipes/xz/targets.mk",
+          "sha256": "53ef9b283ac32c803213a9867759eb86a9404e9ae8d69af200c3fdce6f60827a"
+        }
+      ],
+      "declarations": [
+        {
+          "path": "libs/recipes/xz/rules.mk",
+          "line": "XZ_VERSION = 5.2.5"
+        },
+        {
+          "path": "libs/recipes/xz/rules.mk",
+          "line": "XZ_TARBALL = $(DOWNLOAD)/xz-$(XZ_VERSION).tar.gz"
+        },
+        {
+          "path": "libs/recipes/xz/rules.mk",
+          "line": "XZ_URL = https://tukaani.org/xz/xz-$(XZ_VERSION).tar.gz/download"
+        }
+      ],
+      "target_roles": [
+        "DEFAULT_WASM_LIBS += $(XZ_WASM_LIB)",
+        "DEFAULT_WASM_BINS += lzcmp lzdiff lzegrep lzfgrep lzgrep lzless lzmore",
+        "DEFAULT_WASM_BINS += xzcmp xzdiff xzegrep xzfgrep xzgrep xzless xzmore"
+      ]
+    },
+    {
+      "name": "zlib",
+      "files": [
+        {
+          "path": "libs/recipes/zlib/zlib.pc",
+          "sha256": "4dbfeb2a8d4711b2f9e63f9d9b402f0acded46e2d319099015e3d4362f775eaa"
+        }
+      ],
+      "declarations": [],
+      "target_roles": []
+    },
+    {
+      "name": "zstd",
+      "files": [
+        {
+          "path": "libs/recipes/zstd/rules.mk",
+          "sha256": "9bea9f58adfc06ef33a444983b07d0a0c87bbeffca2eeb8ce12cda06aad5bf31"
+        },
+        {
+          "path": "libs/recipes/zstd/targets.mk",
+          "sha256": "8a5e07bc8a11e73a733744202c32cc92b81b7614d80f61b7d138230a864d5b6f"
+        }
+      ],
+      "declarations": [
+        {
+          "path": "libs/recipes/zstd/rules.mk",
+          "line": "ZSTD_VERSION = 1.5.5"
+        },
+        {
+          "path": "libs/recipes/zstd/rules.mk",
+          "line": "ZSTD_TARBALL = $(DOWNLOAD)/zstd-$(ZSTD_VERSION).tar.gz"
+        },
+        {
+          "path": "libs/recipes/zstd/rules.mk",
+          "line": "ZSTD_URL = https://github.com/facebook/zstd/archive/refs/tags/v$(ZSTD_VERSION).tar.gz"
+        }
+      ],
+      "target_roles": [
+        "OPTIONAL_WASM_LIBS += $(ZSTD_WASM_LIB)"
+      ]
+    }
+  ],
+  "patches": [
+    {
+      "component": "R-4.6.0",
+      "series": [
+        "emscripten-configure.diff",
+        "emscripten-xhr-download.diff",
+        "emscripten-sigsuspend.diff",
+        "emscripten-lazyload.diff",
+        "emscripten-input.diff",
+        "emscripten-system.diff",
+        "emscripten-dataviewer.diff",
+        "emscripten-avoid-testing-issues.diff",
+        "emscripten-r-home-stderr.diff"
+      ],
+      "files": [
+        {
+          "path": "patches/R-4.6.0/emscripten-avoid-testing-issues.diff",
+          "sha256": "a6bbc68ee28bb55153b87f89e3939dd6505a4ca5c8cceadc8de832a5cf9d7f9b"
+        },
+        {
+          "path": "patches/R-4.6.0/emscripten-configure.diff",
+          "sha256": "451425b4341230a2f456ccb7ab7be35ec709c4f1d0577dde70dcee8a0fe5f7c9"
+        },
+        {
+          "path": "patches/R-4.6.0/emscripten-dataviewer.diff",
+          "sha256": "0b3aecf07e37906438736dcbe02da23a68161a194138a8763537ec20dff7b12d"
+        },
+        {
+          "path": "patches/R-4.6.0/emscripten-input.diff",
+          "sha256": "deb9cdef70e39df7bcf693222b773d91737d25dc37d0febfbd481e283b6afba7"
+        },
+        {
+          "path": "patches/R-4.6.0/emscripten-lazyload.diff",
+          "sha256": "fb9144c47e4683a43ee7bb50712b994373286d05bc208f9afaa0687413c8e4cd"
+        },
+        {
+          "path": "patches/R-4.6.0/emscripten-r-home-stderr.diff",
+          "sha256": "5db57a19387d8c2809961d2d224c87c44a7977a8fbab2dc95e8b8254693258a2"
+        },
+        {
+          "path": "patches/R-4.6.0/emscripten-sigsuspend.diff",
+          "sha256": "80bcb87033c4f0ae5c0baf8b0d28d73ced46d1204301638c0cc6557e250bc100"
+        },
+        {
+          "path": "patches/R-4.6.0/emscripten-system.diff",
+          "sha256": "0e8e02d3c9877249045cb0e0928dcda95ea93da0f096488d1c63240fe2a3b189"
+        },
+        {
+          "path": "patches/R-4.6.0/emscripten-xhr-download.diff",
+          "sha256": "110d6acbee3b5d190073760483ee62a1e482c3c2515344b161751a92927f761f"
+        },
+        {
+          "path": "patches/R-4.6.0/series",
+          "sha256": "278a04a9e271d5a9783ce24335576e0bd02f138b4329df6eafbac4e305a603de"
+        }
+      ]
+    },
+    {
+      "component": "cairo-1.14.12",
+      "series": [
+        "null-surface.diff",
+        "path-fill.diff",
+        "incompatible-pointer-types.diff"
+      ],
+      "files": [
+        {
+          "path": "patches/cairo-1.14.12/incompatible-pointer-types.diff",
+          "sha256": "1308ea8cb55973abcfcc366fd8af653a544345db525067ef7ca7b29b095420bb"
+        },
+        {
+          "path": "patches/cairo-1.14.12/null-surface.diff",
+          "sha256": "02a97c532c8d693035ecece12d597198863df8eac5ea5a3a1c449ef2547eec3f"
+        },
+        {
+          "path": "patches/cairo-1.14.12/path-fill.diff",
+          "sha256": "5077ca4e2a0cdbd8256aa8fb6f9305559ccc829fec8e68cfe0df57db5e11c71f"
+        },
+        {
+          "path": "patches/cairo-1.14.12/series",
+          "sha256": "e89d1af4a22ac2bd05465a3f649a2b901fe49747030f11f86bb593af1a3797a7"
+        }
+      ]
+    },
+    {
+      "component": "fontconfig-2.15.0",
+      "series": [
+        "syscache-always-valid.diff",
+        "fix-double-sysroot.diff"
+      ],
+      "files": [
+        {
+          "path": "patches/fontconfig-2.15.0/fix-double-sysroot.diff",
+          "sha256": "acdab4b6cf09481c30c3fdc80faf137e2286433c175d0e8da7097a7d5199b63d"
+        },
+        {
+          "path": "patches/fontconfig-2.15.0/series",
+          "sha256": "4c7cf4d7df9c24ac2187b62916a70992dadb01c8ab0b5c7452775cd0d2c572b2"
+        },
+        {
+          "path": "patches/fontconfig-2.15.0/syscache-always-valid.diff",
+          "sha256": "52c65a4d05821dfeb3d7818932661b9cabacc3364a424e3ef275e57f5a96a670"
+        }
+      ]
+    },
+    {
+      "component": "glib-2.56.4",
+      "series": [
+        "emscripten-configure.diff",
+        "emscripten-function-ptr.diff",
+        "emscripten-wasm.diff",
+        "emscripten-disable-pcre.diff",
+        "fix-python12.diff"
+      ],
+      "files": [
+        {
+          "path": "patches/glib-2.56.4/emscripten-configure.diff",
+          "sha256": "b4be92ae558526b36df2476ec4f4ac51805e223d5381d7a16716be00845419bd"
+        },
+        {
+          "path": "patches/glib-2.56.4/emscripten-disable-pcre.diff",
+          "sha256": "33c5045bd1d0f5594b997ed46206ca74fa7efb8915b815255a240b692a061988"
+        },
+        {
+          "path": "patches/glib-2.56.4/emscripten-function-ptr.diff",
+          "sha256": "3ae13f1a0b9031097b55b5f2bca87a37aa60b798c8c49c125896cdcbe025b4b7"
+        },
+        {
+          "path": "patches/glib-2.56.4/emscripten-wasm.diff",
+          "sha256": "c9f49de823ef0b79f0be17b6ffcda861e0fdb1d883869ec6a9bd44809edd40ff"
+        },
+        {
+          "path": "patches/glib-2.56.4/fix-python12.diff",
+          "sha256": "a2c1522906d63d63c5188313cf23320aee145e2feab4d1a9a2287e071da52087"
+        },
+        {
+          "path": "patches/glib-2.56.4/series",
+          "sha256": "506a766b9721324b69c4091d9be5d91a5acc60a5ff4dc18b2b4614a63beaf819"
+        }
+      ]
+    },
+    {
+      "component": "libuv-1.44.2",
+      "series": [
+        "wasm.patch"
+      ],
+      "files": [
+        {
+          "path": "patches/libuv-1.44.2/series",
+          "sha256": "374ce0b91c852432247005a7bfac0b4b0cedce3f6fdf2764507df74f403b69f3"
+        },
+        {
+          "path": "patches/libuv-1.44.2/wasm.patch",
+          "sha256": "b70ff078f63c046279374350fd620e5aab8a5e688728710ee62da0d4560cde8b"
+        }
+      ]
+    },
+    {
+      "component": "pango-1.40.14",
+      "series": [
+        "cairo-font-interface-wrappers.diff"
+      ],
+      "files": [
+        {
+          "path": "patches/pango-1.40.14/cairo-font-interface-wrappers.diff",
+          "sha256": "bd2a3fcd79fb3b55bb58335602a06be57821b26e5cc594c1753deb5c080d6b01"
+        },
+        {
+          "path": "patches/pango-1.40.14/series",
+          "sha256": "a2158b898ba9d4b8a182e9b58bcd0682f792cfa9ea6ea28dc96f55b295554176"
+        }
+      ]
+    }
+  ],
+  "toolchain": [
+    {
+      "path": "configure",
+      "sha256": "e93c10915f75277702faedee6eaeaee15958f75940063655f6c99c837e6d4e60",
+      "declarations": [
+        "--with-flang)",
+        "rm -f tools/fortran.mk",
+        "if [ -f \"${FORTRAN_WASM_LIB-}\" ]; then",
+        "EMFC_FLIB=${FORTRAN_WASM_LIB}",
+        "elif [ -f \"${EMFC_ROOT}/../../wasm/lib/libFortranRuntime.a\" ]; then",
+        "EMFC_FLIB=`realpath ${EMFC_ROOT}/../../wasm/lib/libFortranRuntime.a`",
+        "echo \"Error: Can't find Fortran runtime library.\"",
+        "echo \"Set FORTRAN_WASM_LIB to the location of libFortranRuntime.a,\"\\",
+        "\"or unset EMFC to build LLVM flang from source.\"",
+        "echo \"Found Fortran runtime library: ${EMFC_FLIB}\"",
+        "cat << EOF > tools/fortran.mk",
+        "FORTRAN_WASM_LIB = ${EMFC_FLIB}",
+        "FORTRAN_WASM_LDADD = ${EMFC_FLIB}",
+        "ln -s fortran-dragonegg.mk tools/fortran.mk",
+        "echo \"Found Fortran compiler: ${EMFC}\"",
+        "echo \"Error: Can't find Fortran compiler, check EMFC value.\"",
+        "# Build LLVM flang from source",
+        "ln -s fortran-flang.mk tools/fortran.mk"
+      ]
+    },
+    {
+      "path": "Dockerfile",
+      "sha256": "45bcdf7870028d64ba1e8122542d25020c46bf8ef0ee8a72ac6ec52873d94838",
+      "declarations": [
+        "ARG BASE=ghcr.io/r-wasm/flang-wasm:main",
+        "# Setup environment for Emscripten",
+        "ENV PATH=\"/opt/emsdk:/opt/emsdk/upstream/emscripten:${PATH}\"",
+        "ENV EMSDK=\"/opt/emsdk\"",
+        "ENV EMFC=\"/opt/flang/host/bin/flang\"",
+        "ENV RUSTUP_HOME=/usr/local/rustup",
+        "wget \"https://static.rust-lang.org/rustup/archive/1.26.0/x86_64-unknown-linux-gnu/rustup-init\"; \\",
+        "echo \"0b2f6c8f85a3d02fde2efc0ced4657869d73fccfce59defb4e8d29233116e6db *rustup-init\" | sha256sum -c -; \\",
+        "chmod +x rustup-init; \\",
+        "./rustup-init -y \\",
+        "--target wasm32-unknown-emscripten \\",
+        "rm rustup-init; \\",
+        "chmod -R a+w $RUSTUP_HOME $CARGO_HOME; \\",
+        "rustup --version; \\",
+        "# Download webR and configure for LLVM flang",
+        "ARG WEBRCI_SHA=HEAD",
+        "RUN git checkout ${WEBRCI_SHA}",
+        "ARG MAKE_LIBS_TARGET=\"all\"",
+        "make ${MAKE_LIBS_TARGET} && exit 0; \\",
+        "ENV RUSTUP_HOME=/usr/local/rustup"
+      ]
+    },
+    {
+      "path": "Makefile",
+      "sha256": "bd15886e6d23fcad728948922b2dec4e2b9a64c084fa03015bcdf6cf0cb83f2e",
+      "declarations": [
+        "include $(TOOLS)/fortran.mk",
+        "webr: $(EMFC) $(FORTRAN_WASM_LIB) libs ## Build webR and install the web app in `./dist`",
+        "@printf \"\\033[32m%-18s\\033[0m %s\\n\" \"FORTRAN_WASM_LIB\" \"$(FORTRAN_WASM_LIB)\""
+      ]
+    },
+    {
+      "path": "libs/Makefile",
+      "sha256": "c65dd4090f8933d0398784c3a038230d8bad09d430772c6efc6b1538eb5e9449",
+      "declarations": [
+        "DEFAULT_WASM_BINS_INST = $(patsubst %, $(HOST)/bin/%, $(DEFAULT_WASM_BINS))",
+        "OPTIONAL_WASM_BINS_INST = $(patsubst %, $(HOST)/bin/%, $(OPTIONAL_WASM_BINS))",
+        "default: $(DEFAULT_WASM_LIBS) $(DEFAULT_WASM_BINS_INST)",
+        "all: default $(OPTIONAL_WASM_LIBS) $(OPTIONAL_WASM_BINS_INST) fonts cacert",
+        "$(DEFAULT_WASM_BINS_INST): $(DEFAULT_WASM_LIBS)",
+        "$(OPTIONAL_WASM_BINS_INST): $(OPTIONAL_WASM_LIBS)",
+        "rm -rf $(DEFAULT_WASM_BINS_INST) $(OPTIONAL_WASM_BINS_INST)",
+        "rm -f $(DEFAULT_WASM_LIBS)",
+        "rm -f $(OPTIONAL_WASM_LIBS)"
+      ]
+    },
+    {
+      "path": "R/Makefile",
+      "sha256": "59d8ffa673c0765e4474f57a9d0d360247be202e5f16a3d7bab027db6ae32fac",
+      "declarations": [
+        "STAGE1_FC ?= gfortran",
+        "# Stage 2: Reconfigure and build for wasm32-unknown-emscripten target",
+        "STAGE2_FFLAGS += --target=wasm32-unknown-emscripten",
+        "include $(TOOLS)/fortran.mk",
+        "$(BUILD)/state/R-$(R_VERSION)/r-stage2-configured: $(BUILD)/state/R-$(R_VERSION)/r-patched $(FORTRAN_WASM_LIB)",
+        "FCLIBS=\"$(FORTRAN_WASM_LDADD)\" \\",
+        "--host=wasm32-unknown-emscripten \\",
+        "# Remove repeated link flags, leads to duplicate symbol error with Emscripten",
+        "# Patch Emscripten library to redirect a warning message to console.warn()"
+      ]
+    },
+    {
+      "path": "R/R-VERSION",
+      "sha256": "656cd3a27fe3b73475a1fc9becaf4a4d06d25b482904d8dab14429787a23657d",
+      "declarations": []
+    },
+    {
+      "path": ".github/workflows/deploy.yml",
+      "sha256": "96285349cd2417d7631645fb391142fc130ace725ef41f7a33814d7fe1735b9d",
+      "declarations": [
+        "container: ghcr.io/r-wasm/flang-wasm:main",
+        "- name: Configure webR for flang",
+        "EMFC: /opt/flang/host/bin/flang",
+        "- name: Setup Emscripten PATH",
+        "run: echo \"/opt/emsdk:/opt/emsdk/upstream/emscripten\" >> $GITHUB_PATH",
+        "- name: Set Emscripten EM_NODE_JS",
+        "EMSDK: /opt/emsdk",
+        "EMSDK: /opt/emsdk",
+        "WEBRCI_SHA=${{ github.sha }}",
+        "MAKE_LIBS_TARGET=all"
+      ]
+    },
+    {
+      "path": ".github/workflows/test-libs.yml",
+      "sha256": "6b4db8f44bcaa9d0690a7ca7aea44b0a1e93d0d49081601d96869331009feb40",
+      "declarations": [
+        "container: ghcr.io/r-wasm/flang-wasm:main",
+        "- name: Configure webR for flang",
+        "EMFC: /opt/flang/host/bin/flang",
+        "- name: Setup Emscripten PATH",
+        "run: echo \"/opt/emsdk:/opt/emsdk/upstream/emscripten\" >> $GITHUB_PATH",
+        "- name: Set Emscripten EM_NODE_JS",
+        "EMSDK: /opt/emsdk"
+      ]
+    }
+  ],
+  "limitation": "Recipe declarations and patch series in candidate archive. Six files match official Git blobs. Not proof of all archive bytes, actual build flags, external archive versions, inclusion or static linkage in APK. Image tags and nightly toolchains can be mutable."
+}
