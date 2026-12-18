@@ -1,0 +1,471 @@
+{
+  "schema": 1,
+  "apk_sha256": "51afadabc67ed7bb15ff2c881db8c03e0c79c3d4ddef1d20fe620cd83f794384",
+  "webR_version": "0.6.1-android1",
+  "files": {
+    "R.js": {
+      "sha256": "e56f63e2959e542ed96357600b3d9608c999e7d1b406f5cc57de2160d71c8287",
+      "bytes": 785875
+    },
+    "R.wasm": {
+      "sha256": "1d7a9c7727086ced734b07a1aca6b6b2c2aeec5b43079106815ddafa89eaec79",
+      "bytes": 18653856
+    },
+    "VERSION": {
+      "sha256": "316e80061c04dde3fdc287bbc17170c3dc483fdf07ba87342c470747af960a79",
+      "bytes": 15
+    },
+    "libRblas.so": {
+      "sha256": "5060c070575f163489faf36314ee73ba4c10969673e02895db6145fec11b0487",
+      "bytes": 384626
+    },
+    "libRlapack.so": {
+      "sha256": "b25f6a1c0e079bba6d2d42d6599c9d78bcac0810d53bf1d019b6383a8cd122c3",
+      "bytes": 1895716
+    },
+    "vfs/etc/fonts/fonts.conf": {
+      "sha256": "a93efbf9eec83d72a463f1d52f54043a8afa6ae7cc05609deda73232525e7bc0",
+      "bytes": 1089
+    },
+    "vfs/etc/ssl/cert.pem": {
+      "sha256": "a41b5d356aea97a529fe27e0f7316d2f9d946d75927476cf9cf1b90637d00505",
+      "bytes": 188900
+    },
+    "vfs/usr/lib/R/doc.data": {
+      "sha256": "cc422056b1eefa2cd8311f2e86e25b2c63fc6cac1ef1ba1ce1b7d86a23d6a9d4",
+      "bytes": 6710462
+    },
+    "vfs/usr/lib/R/doc.js.metadata": {
+      "sha256": "489bf44a6bb35ed4da2aa541008b2a321a90e9e7108585bf23d566a46408d6f0",
+      "bytes": 9395
+    },
+    "vfs/usr/lib/R/library/base/demo.data": {
+      "sha256": "4e11f30054b30bb8746479b92bf5a34a6ce556e2f3b786a3bfd7f0169a3a6781",
+      "bytes": 11815
+    },
+    "vfs/usr/lib/R/library/base/demo.js.metadata": {
+      "sha256": "f81fbb3854ee2bb91e78cae34e1814b075cc9d1083bbffa1549a2a65195f85be",
+      "bytes": 291
+    },
+    "vfs/usr/lib/R/library/base/help.data": {
+      "sha256": "df9885f9fc7fad48a3b3f29d22d7a9b65de54a62d2be9c22e62461bccbdb2c53",
+      "bytes": 2552298
+    },
+    "vfs/usr/lib/R/library/base/help.js.metadata": {
+      "sha256": "a8033aa1a90687314f457b52d2353917b2daf9ab516521624d689e8851676c13",
+      "bytes": 352
+    },
+    "vfs/usr/lib/R/library/base/html.data": {
+      "sha256": "05347d90549b857eafbde191a28e2566bdb9b23887181b5af8417802a6c1a13a",
+      "bytes": 154498
+    },
+    "vfs/usr/lib/R/library/base/html.js.metadata": {
+      "sha256": "138c1c3aecaf0ba4a30d43dfe62968fbb4c6a4a9bc5f4ddc5a2fc0b12e69efba",
+      "bytes": 171
+    },
+    "vfs/usr/lib/R/library/compiler/help.data": {
+      "sha256": "2af2a1bbc3e73d5c7d086d9de3dfdd8243f93f3f27bdb3ff2ff43fd17aac338c",
+      "bytes": 9766
+    },
+    "vfs/usr/lib/R/library/compiler/help.js.metadata": {
+      "sha256": "7f7c54cd0c27db8fe6af2c1c2ae7143b167e6f4fcc5f2dd2f9f403608768597a",
+      "bytes": 334
+    },
+    "vfs/usr/lib/R/library/compiler/html.data": {
+      "sha256": "d4a2aa1436cb29138ff02ce61158a9edbf1e2938657dfff72a01e69a2ae3713f",
+      "bytes": 3994
+    },
+    "vfs/usr/lib/R/library/compiler/html.js.metadata": {
+      "sha256": "dec6905fc7c5cab4c84c9578b73f0c700b91515d70ea0c834ec489ced37813db",
+      "bytes": 163
+    },
+    "vfs/usr/lib/R/library/datasets/help.data": {
+      "sha256": "4b0bffcf6aa9b497a7e6bf5fdd46bc03a26ce702f45e1994c7289f292326fa0a",
+      "bytes": 275240
+    },
+    "vfs/usr/lib/R/library/datasets/help.js.metadata": {
+      "sha256": "4054a5b8f78b6f00cd174370956c3647439445274b143b4c94dd57789991fde6",
+      "bytes": 350
+    },
+    "vfs/usr/lib/R/library/datasets/html.data": {
+      "sha256": "8fd3a5d474206474e66d046afda046b948ef85133e6d0eb95d04fcf849e46481",
+      "bytes": 18875
+    },
+    "vfs/usr/lib/R/library/datasets/html.js.metadata": {
+      "sha256": "8a63540eb2aa3d7200b8eb078bf0122696818a9bf54e5f921c966083a8177fa5",
+      "bytes": 167
+    },
+    "vfs/usr/lib/R/library/grDevices/afm.data": {
+      "sha256": "2bd571107f5a8aea9761a8ec4dadb1a6b27a35716f5d6bebdd07ab415669b935",
+      "bytes": 970340
+    },
+    "vfs/usr/lib/R/library/grDevices/afm.js.metadata": {
+      "sha256": "79ad1360538f8d41744b775ff59cbe5958d82ee666cff822331b93e1eb581161",
+      "bytes": 7474
+    },
+    "vfs/usr/lib/R/library/grDevices/demo.data": {
+      "sha256": "8202f1abe0c06e973ec7329c3191534f6c7e030d4064f67784c966f166ff4981",
+      "bytes": 6376
+    },
+    "vfs/usr/lib/R/library/grDevices/demo.js.metadata": {
+      "sha256": "89610752ce6ada4c0f377516f223a8c71fcfd8b456b5483bf584c24b62fac16a",
+      "bytes": 165
+    },
+    "vfs/usr/lib/R/library/grDevices/enc.data": {
+      "sha256": "42df7e5787df79c1a87485dce7baeee25059debd26630b3ced3a4e70956cbe42",
+      "bytes": 38259
+    },
+    "vfs/usr/lib/R/library/grDevices/enc.js.metadata": {
+      "sha256": "95582d9d19ef9b9a1795f9b061262dd6e4db5d624c30e20b6aa897b05391cfcf",
+      "bytes": 1066
+    },
+    "vfs/usr/lib/R/library/grDevices/fonts.data": {
+      "sha256": "126f3d0c906841784316c88dfb3799182532bdf0e4f298e6e0664ab21bacd4ea",
+      "bytes": 580800
+    },
+    "vfs/usr/lib/R/library/grDevices/fonts.js.metadata": {
+      "sha256": "cd750d654f116e705d6efbb62830a3fa2fb27d9a063c2ded5d313aca5013c6fe",
+      "bytes": 380
+    },
+    "vfs/usr/lib/R/library/grDevices/help.data": {
+      "sha256": "b02ad403d7dcde2cdbb12d66ad3fbe0df80b4e8ed45791ba634f83fb671d2d28",
+      "bytes": 430751
+    },
+    "vfs/usr/lib/R/library/grDevices/help.js.metadata": {
+      "sha256": "bfa3d03b116a88afbf808a6de5a610d89dd72d2d17138b612dc97b23050e8699",
+      "bytes": 352
+    },
+    "vfs/usr/lib/R/library/grDevices/html.data": {
+      "sha256": "5479e8cbc74ebb18cfad77d57592580d61f90bc6f67cae0e5bb0c908e5b390c1",
+      "bytes": 26347
+    },
+    "vfs/usr/lib/R/library/grDevices/html.js.metadata": {
+      "sha256": "7b1ee198fdb97b8295e31c63354d8e6d8a43c66972c813f7f5ccf0a11d51ba20",
+      "bytes": 167
+    },
+    "vfs/usr/lib/R/library/grDevices/libs.data": {
+      "sha256": "be3610e9b904aae10ec6adf8bd9f12729b84d734d5f75a74ce3d56c5377ad2bc",
+      "bytes": 4358811
+    },
+    "vfs/usr/lib/R/library/grDevices/libs.js.metadata": {
+      "sha256": "1ee9a6f263cf9070030e595f3c4f793386e3ddc7b21eff839b6d9bfd9688689b",
+      "bytes": 113
+    },
+    "vfs/usr/lib/R/library/graphics/demo.data": {
+      "sha256": "c9c9d00542a701a9636c69af4392824eb046e1b8ed3b7312a3150f092e9a5aba",
+      "bytes": 72138
+    },
+    "vfs/usr/lib/R/library/graphics/demo.js.metadata": {
+      "sha256": "f396b3c486b75f09e931401f3d4b14ddd7ccabe2156f20cd31902d9fb1921fde",
+      "bytes": 399
+    },
+    "vfs/usr/lib/R/library/graphics/help.data": {
+      "sha256": "e14b70ef58a3abf98f516f7b8f37321e7c7e3e9a18905baca8811a2a3cc4ef4b",
+      "bytes": 567942
+    },
+    "vfs/usr/lib/R/library/graphics/help.js.metadata": {
+      "sha256": "c84aad5f51deaedf90aa48edcfd0cd086b9cd0d51f87ebfa3972e028fc80438e",
+      "bytes": 796
+    },
+    "vfs/usr/lib/R/library/graphics/html.data": {
+      "sha256": "6896690287a4eaea3d08cf4802b0f2e41b926e962de4cb216c914e202fa5f6ec",
+      "bytes": 14311
+    },
+    "vfs/usr/lib/R/library/graphics/html.js.metadata": {
+      "sha256": "5941b554811d0c80fe9d52d858d5a39557eb1f2e90eef96d408c09475841e799",
+      "bytes": 167
+    },
+    "vfs/usr/lib/R/library/grid/doc.data": {
+      "sha256": "5b80d22f927521345fd6480ea1e11aac77819d528da4e39fc9ebf7b1ceaadbbc",
+      "bytes": 671625
+    },
+    "vfs/usr/lib/R/library/grid/doc.js.metadata": {
+      "sha256": "1453e34c990fb7d7dea8a371da279fadac98c3a8434e475cf84d5f5bb601575f",
+      "bytes": 990
+    },
+    "vfs/usr/lib/R/library/grid/help.data": {
+      "sha256": "afbc027e128dc3a37bd427c40c5360f88beb160b106c10645d7fc9b4ce475e14",
+      "bytes": 336926
+    },
+    "vfs/usr/lib/R/library/grid/help.js.metadata": {
+      "sha256": "e3f81024d4a91939a8a35d5394a44a3f9a49c93811a6b48d87564af1ba19dd86",
+      "bytes": 342
+    },
+    "vfs/usr/lib/R/library/grid/html.data": {
+      "sha256": "c1ac78a310a90fd010b115084591cc770bc66d7a385dd80a4435655a82e377d5",
+      "bytes": 34936
+    },
+    "vfs/usr/lib/R/library/grid/html.js.metadata": {
+      "sha256": "4205e6840066ccd04879f8949af817dc97b6bd6aec6495a0d20cbdc5c89d79e4",
+      "bytes": 167
+    },
+    "vfs/usr/lib/R/library/methods/help.data": {
+      "sha256": "def3635b62650dc4248984177371abd926d815d3d42f09d998a2424025ffdd57",
+      "bytes": 548138
+    },
+    "vfs/usr/lib/R/library/methods/help.js.metadata": {
+      "sha256": "6885c5eaa24ea13cece7460cd18119863914653f8e112b8c2fa49c6a0e293c5a",
+      "bytes": 352
+    },
+    "vfs/usr/lib/R/library/methods/html.data": {
+      "sha256": "cb4c59a2f0527f085633d07a06c43122af773ab474d8209b32b9d560aa8161bd",
+      "bytes": 43542
+    },
+    "vfs/usr/lib/R/library/methods/html.js.metadata": {
+      "sha256": "ae5b8985829386d2908cd166d4208f741b86c4b8b9b953948b2aff1e7b6b7b18",
+      "bytes": 167
+    },
+    "vfs/usr/lib/R/library/parallel.data": {
+      "sha256": "4275dc1433a7c3204678537d48445a0b0f8ec46017412dc1972a63fab59ba16c",
+      "bytes": 364695
+    },
+    "vfs/usr/lib/R/library/parallel.js.metadata": {
+      "sha256": "b67ab0302c4c4ef49da49f8da58985f47744def54413bd3e49f8ab754420de9b",
+      "bytes": 1368
+    },
+    "vfs/usr/lib/R/library/splines/help.data": {
+      "sha256": "e62a0a67eb502462b3471ce55c2a5b8b067671351c93ca2039891b81c793179e",
+      "bytes": 43326
+    },
+    "vfs/usr/lib/R/library/splines/help.js.metadata": {
+      "sha256": "a1ed8853aaae8640cb8d5f67de51db60d83dcebf6021939d762250201e05877b",
+      "bytes": 336
+    },
+    "vfs/usr/lib/R/library/splines/html.data": {
+      "sha256": "2030f21e34a02452501be60f3ca70adc0b03222ac05729f1440f3d73d67f06af",
+      "bytes": 5851
+    },
+    "vfs/usr/lib/R/library/splines/html.js.metadata": {
+      "sha256": "c76f750c82e73f26d8f4bafdad76713beaab5c1cfd4cff5dfe36961709bce0a8",
+      "bytes": 163
+    },
+    "vfs/usr/lib/R/library/stats/demo.data": {
+      "sha256": "c7b7e88d3cb1afaf4caa1010ed1e2a6e0dc568f87f3af18ebdd316ba4de60bb0",
+      "bytes": 10281
+    },
+    "vfs/usr/lib/R/library/stats/demo.js.metadata": {
+      "sha256": "7ee01e03f610a07971744203b995ab87d50695fda25441fea33143511f334f8a",
+      "bytes": 269
+    },
+    "vfs/usr/lib/R/library/stats/doc.data": {
+      "sha256": "dbd0e8366e7f30856ff75dbbe6133b2d50ccc04e207880fc69a709c41f983316",
+      "bytes": 51903
+    },
+    "vfs/usr/lib/R/library/stats/doc.js.metadata": {
+      "sha256": "ceffff4f9a16fc385fab21da883c71f743c6ede9e5fe8e1f1b6e353b98d50850",
+      "bytes": 112
+    },
+    "vfs/usr/lib/R/library/stats/help.data": {
+      "sha256": "e8ccd1de48527cd708eb3e8bd9863091ca844b60e133939b02cf6fb74f234eb2",
+      "bytes": 1785307
+    },
+    "vfs/usr/lib/R/library/stats/help.js.metadata": {
+      "sha256": "e3dc46323d1b56e587c7d089a1b7a18c4ab6e5bdb904784f56742d54b0cc30be",
+      "bytes": 350
+    },
+    "vfs/usr/lib/R/library/stats/html.data": {
+      "sha256": "220e31954e30307a9814b762d6e40433b666f99b696571321bee3d58fda02706",
+      "bytes": 78207
+    },
+    "vfs/usr/lib/R/library/stats/html.js.metadata": {
+      "sha256": "305f012124c718989d8256720aecb89881f4966b5f7f00a1ebeddeb09f52481e",
+      "bytes": 167
+    },
+    "vfs/usr/lib/R/library/stats4/help.data": {
+      "sha256": "8b4ee7ce31dd63e4d8a1affa2d733ae6346ed43e3cbe6b373232f042f6c8a296",
+      "bytes": 37178
+    },
+    "vfs/usr/lib/R/library/stats4/help.js.metadata": {
+      "sha256": "e23f310449a6cb2a4f310686f89f52b89b6c2c6388f4f734b3e0665233c7fef4",
+      "bytes": 338
+    },
+    "vfs/usr/lib/R/library/stats4/html.data": {
+      "sha256": "9e7a47a4308033eeb76c21cc6b14477a1c698c5d99e97a5a0d262dfa752e18ec",
+      "bytes": 6650
+    },
+    "vfs/usr/lib/R/library/stats4/html.js.metadata": {
+      "sha256": "c70066ca72349522afcec5936922b7e711a4379c9ace7c86e94faccf9fa44c5f",
+      "bytes": 163
+    },
+    "vfs/usr/lib/R/library/tcltk.data": {
+      "sha256": "5b00d1565312db5d9486f4c6b5e86e6fa798e0ae6099ad437cd2d4f71222e206",
+      "bytes": 339906
+    },
+    "vfs/usr/lib/R/library/tcltk.js.metadata": {
+      "sha256": "3e0a9916d037e01a1a37ea5cae83fdb5d370c639dca93556f756ea8e3b480cc3",
+      "bytes": 2227
+    },
+    "vfs/usr/lib/R/library/tools/help.data": {
+      "sha256": "38df59dc7530cc1746b4e4fddeb5bb7c68248474d9f4969e0a0e8859f1bd20d6",
+      "bytes": 314150
+    },
+    "vfs/usr/lib/R/library/tools/help.js.metadata": {
+      "sha256": "33db55da6f84f0634c9da7cf3aab12f9098587dfaabc4b9d0b20c6a4b582f435",
+      "bytes": 340
+    },
+    "vfs/usr/lib/R/library/tools/html.data": {
+      "sha256": "e99606eafc79a196a1c3797a65709a3be16ac9ccbf0be9f96f1d3c4d9fda7823",
+      "bytes": 25733
+    },
+    "vfs/usr/lib/R/library/tools/html.js.metadata": {
+      "sha256": "ecf367b0a3c98aeec39d6767e7ee912f9290cde4727c5b04178b7834e3312053",
+      "bytes": 167
+    },
+    "vfs/usr/lib/R/library/tools/misc.data": {
+      "sha256": "5f7f3d0428d47f2345171e4138687c6cbe77b96636d2dd25aec4bb18d5923508",
+      "bytes": 14207
+    },
+    "vfs/usr/lib/R/library/tools/misc.js.metadata": {
+      "sha256": "9b2bd9c49eca6dfc838ed5df4f39c1e42451627ab9c1dee9c963c7248b2d9e3d",
+      "bytes": 158
+    },
+    "vfs/usr/lib/R/library/translations.data": {
+      "sha256": "bba4b70cd6e3f5747d90666118bf7a84555542497eaafdbdd8b24e5c1d74e65f",
+      "bytes": 9314890
+    },
+    "vfs/usr/lib/R/library/translations.js.metadata": {
+      "sha256": "e3409e33281dfad7c6d29f365b5de32a9d627c16111f1f5fbd773f38d40fa2ac",
+      "bytes": 38110
+    },
+    "vfs/usr/lib/R/library/translations/DESCRIPTION": {
+      "sha256": "ba7da3ac60466f5f466c4f706f50bcafbb924f94b0888d333bb410451b41afd2",
+      "bytes": 238
+    },
+    "vfs/usr/lib/R/library/utils/doc.data": {
+      "sha256": "08054e63f9720a6354f42731402b1dd6c3e47613d12c4416adfc53990970d68a",
+      "bytes": 228244
+    },
+    "vfs/usr/lib/R/library/utils/doc.js.metadata": {
+      "sha256": "5c894c1971cecff2bf0bbdeef30b3a99aa101a988212089d955c6e104c1db53e",
+      "bytes": 113
+    },
+    "vfs/usr/lib/R/library/utils/help.data": {
+      "sha256": "01cb250127ce9f44114b14918b44a1a32dd98bbb0f91c8823e3fa204a223efc7",
+      "bytes": 862168
+    },
+    "vfs/usr/lib/R/library/utils/help.js.metadata": {
+      "sha256": "8140e0ce5562339ecb48a9b44bc29284c8433b6b44f45eef0b28001b5bd87a52",
+      "bytes": 344
+    },
+    "vfs/usr/lib/R/library/utils/html.data": {
+      "sha256": "389f3050a6536e4624dcc3207c21a2578c51aae85178049bb620a9755718cbe6",
+      "bytes": 45082
+    },
+    "vfs/usr/lib/R/library/utils/html.js.metadata": {
+      "sha256": "494bd640b781658f84b68e7e84e9f3eb25e19c9119fb439a754c44cf919f508c",
+      "bytes": 167
+    },
+    "vfs/usr/lib/R/library/utils/misc.data": {
+      "sha256": "be079b9f18e6823c09ef4d560d5541541110acd4bff696662c2ec9f3e3ae4192",
+      "bytes": 280
+    },
+    "vfs/usr/lib/R/library/utils/misc.js.metadata": {
+      "sha256": "9655a8ae8cf823fba1187669ad9a4016f3425dbe948852ac7207f879b4ec4cd8",
+      "bytes": 158
+    },
+    "vfs/usr/lib/R/library/webr/help.data": {
+      "sha256": "a3f653ab0f301003cbba648577b76ab12bf9d9087f6e5be95464ffd97b1185d0",
+      "bytes": 57588
+    },
+    "vfs/usr/lib/R/library/webr/help.js.metadata": {
+      "sha256": "8acdb9111a574addb25bb7348f608b42a6bb083568d6c04107750aa3655d6560",
+      "bytes": 397
+    },
+    "vfs/usr/lib/R/library/webr/html.data": {
+      "sha256": "a135bb441d0a04377ce27e0c3ae9cc9d2731cc970530336ef0aeb7617c3f6098",
+      "bytes": 5753
+    },
+    "vfs/usr/lib/R/library/webr/html.js.metadata": {
+      "sha256": "203520aef5379d9f2ecbfeb64087e81be50e3f9dd716b2197e6da81d0a47696c",
+      "bytes": 163
+    },
+    "vfs/usr/lib/R/share.data": {
+      "sha256": "63036fe94520cb7df96382db618381c4c3da0f312a38aad1cb203293e864eaad",
+      "bytes": 1549294
+    },
+    "vfs/usr/lib/R/share.js.metadata": {
+      "sha256": "de688e200cf7063dc918b755a37cee7d5599a9258991023c2f4fe872fa357ccc",
+      "bytes": 50037
+    },
+    "vfs/usr/share/fonts/NotoSans-Bold.ttf": {
+      "sha256": "87cb2d84472a7d66da659ee47b6cdb9552326e8c128245231f191b6ac72529d9",
+      "bytes": 432376
+    },
+    "vfs/usr/share/fonts/NotoSans-BoldItalic.ttf": {
+      "sha256": "3d367743f371f28671d2764e911a53d7c20ec9b6aa8791d059e7090389fc52a5",
+      "bytes": 441936
+    },
+    "vfs/usr/share/fonts/NotoSans-Italic.ttf": {
+      "sha256": "678288f868807d4d64a6f3b51466871d117d915780381ce9d0ed4b3bcbd06d37",
+      "bytes": 446880
+    },
+    "vfs/usr/share/fonts/NotoSans-Regular.ttf": {
+      "sha256": "f3961a9cde016d41a4879aecda1474d3a36d6bf54fa0e4643de029cc2248b0e8",
+      "bytes": 431364
+    },
+    "vfs/usr/share/fonts/NotoSansMono-Bold.ttf": {
+      "sha256": "1100772b2f79c102402a1011df5e2226517d0f40ac553a25fb12fdbad8c11b85",
+      "bytes": 387484
+    },
+    "vfs/usr/share/fonts/NotoSansMono-Regular.ttf": {
+      "sha256": "87f8ce0522a6c99b743ee5fc75b4073cfdd575639119672828b7b9944b65b4f4",
+      "bytes": 388660
+    },
+    "vfs/usr/share/fonts/NotoSerif-Bold.ttf": {
+      "sha256": "24ad531e6b05ddad8c3d89572d2c93eb86a6b74e652ce7ee3c3e171de68e84c3",
+      "bytes": 481892
+    },
+    "vfs/usr/share/fonts/NotoSerif-BoldItalic.ttf": {
+      "sha256": "1bc4f86502eaa368718f6192bee022ea9a703d5af1c18b7d291212657b63074a",
+      "bytes": 513280
+    },
+    "vfs/usr/share/fonts/NotoSerif-Italic.ttf": {
+      "sha256": "c4b3c971741ecdb40f5a443bce754e8fe91efe761b6ea10c92be7c3597cdadc4",
+      "bytes": 513428
+    },
+    "vfs/usr/share/fonts/NotoSerif-Regular.ttf": {
+      "sha256": "a15cfbbc1539d707115111d672d590a3d70d4f74b4c0a315956da20ae19a14e1",
+      "bytes": 482540
+    },
+    "vfs/usr/share/gdal.data": {
+      "sha256": "b9a70a27cce3d423546684a56b9e625262f6d339e192a978fcb732075e7d3aa3",
+      "bytes": 2749858
+    },
+    "vfs/usr/share/gdal.js.metadata": {
+      "sha256": "5adc2520b87f30825a912e69f296be0a5e5c5e45c323a796ce94a0539bd373ef",
+      "bytes": 11122
+    },
+    "vfs/usr/share/proj.data": {
+      "sha256": "e22f90adffea974aaf327f38df8e10b257332c3946424d40ee23cf61104fa0c4",
+      "bytes": 8639907
+    },
+    "vfs/usr/share/proj.js.metadata": {
+      "sha256": "dec923fc7298e352b907180e399d0d40881ebd3183f5e63043acf3c93a1eeb82",
+      "bytes": 951
+    },
+    "vfs/usr/share/udunits.data": {
+      "sha256": "abd70ce7e01f6d58c13bcaf61eeae89b9ee5890e2684cbcaa3859eb97692e52f",
+      "bytes": 111579
+    },
+    "vfs/usr/share/udunits.js.metadata": {
+      "sha256": "295fd16fabbc61266c85567d40bf789585f1e0f83ef23fdb5eca88936e4c0c45",
+      "bytes": 464
+    },
+    "vfs/var/cache/fontconfig/3830d5c3ddfd5cd38a049b759396e72e-le32d8.cache-9": {
+      "sha256": "b6104258bf20ce179212466ca86ebb1c1e145323c59f59b53d69abacb0db8f58",
+      "bytes": 16008
+    },
+    "vfs/var/cache/fontconfig/CACHEDIR.TAG": {
+      "sha256": "05e7633fb31bf1f6f8d89020c16b9f24587fdf7638e951c9745b192f5fc3b682",
+      "bytes": 200
+    },
+    "webr-worker.js": {
+      "sha256": "0eed71964987fac61c9111d0ebc6d10ad6976d330ece5dd56ef8377bd5705d02",
+      "bytes": 134057
+    },
+    "webr.mjs": {
+      "sha256": "991886c16dae2aa583b8d004dec840324f69dbae3f6c62c1056d239bb5cace5e",
+      "bytes": 66758
+    }
+  }
+}

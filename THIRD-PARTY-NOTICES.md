@@ -44,3 +44,12 @@ El [registro complementario](docs/componentes-apk-0.2.0.json) se obtuvo sobre el
 Los marcadores de Android no son un grafo Maven resuelto; el lockfile no prueba que cada módulo aparezca efectivamente en el bundle. Los avisos candidatos deben revisarse y no necesariamente son textos de licencia. No se incluyen dependencias estáticamente enlazadas ni todos los archivos internos de los paquetes R .tgz. Queda recuperar y comprobar los textos y fuentes correspondientes, las recetas y modificaciones de compilación y la cobertura de avisos, antes de distribuir públicamente el binario.
 
 Reproducción: `python3 scripts/auditar_componentes_apk.py Quarto-Lab-0.2.0.apk --lock web/package-lock.json --output componentes.json`. Prueba sintética: `python3 scripts/test_auditar_componentes_apk.py`.
+
+
+## Verificación del binario oficial webR y paquetes npm
+
+El [registro de los 116 archivos webR de la APK](docs/webr-apk-0.2.0.json) y el [cotejo del release oficial](docs/cotejo-webr-0.2.0.json) acreditan coincidencia byte a byte de **116/116** archivos, sin excedentes ni faltantes, al aplicar las transformaciones de `scripts/fetch_webr.sh` de la etiqueta original (descomprimir VFS, cambiar gzip=false, versión android1). El archivo de distribución oficial corresponde al SHA-256 publicado por GitHub para el release webR 0.6.1: `4835b6fe8b7955774a20b97313bb2e64bec28bc2c15ef15a63502be25b9def70`. Esto identifica el release binario de origen, no sustituye el código fuente correspondiente y su toolchain; las dependencias R adicionales siguen auditándose por separado.
+
+Se recuperaron los **45/45** archivos npm candidatos no exclusivamente de desarrollo del lockfile original idéntico al de este repositorio; verificadas integridad SRI, identidad y versión de package.json y SHA-256 del archivo. El [manifiesto](docs/fuentes-npm-0.2.0.json) registra las huellas y ubicaciones. Cada candidato tenía un archivo de licencia localizado por nombre (45/45), cuyos textos originales se conservaron en [avisos-npm-0.2.0.txt](docs/avisos-npm-0.2.0.txt). No prueba inclusión de cada módulo en el JS compilado, ni cubre automáticamente todas las fuentes tipográficas, dependencias embebidas o componentes Android y Python. Las copias de los archivos npm y release binario webR se conservan en artefactos privados de auditoría temporales; no se ofrece descarga pública del APK aún.
+
+Reproducción mediante `scripts/cotejar_fuentes_web.py`, prueba `python3 scripts/test_cotejar_fuentes_web.py`. No instala ni ejecuta dependencias ni publica el binario.
